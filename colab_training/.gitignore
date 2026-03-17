@@ -1,0 +1,7 @@
+# Data and outputs (don't commit large files)
+*.parquet
+training_data/
+output/
+*.pt
+__pycache__/
+.ipynb_checkpoints/

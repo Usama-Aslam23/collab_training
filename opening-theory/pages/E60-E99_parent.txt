@@ -1,0 +1,14 @@
+3. f3 · Anti-Grünfeld
+
+3. f3 is an Anti-Grünfeld move that was popularized by Alekhine.
+
+It prepares e4 with a pawn to secure a big center. However, it weakens White's kingside and allows Black a larger lead in development. White usually castles queenside and starts a pawn storm on the kingside, similar to the Sämisch variation.
+
+Black can choose to go into the mainline with '', playing in more of a Grünfeld fashion. Black is however free to go for one of the transpositional moves:
+
+- ' transposes into a variation of the Benoni defence' where White has already played f3, eliminating some of White's usual options.
+- ' and  transpose into the Sämisch variation' of the King's Indian.
+
+Therefore, it is important for White to be comfortable in these openings as well if they want to avoid the Grünfeld with this move.
+
+Theory table

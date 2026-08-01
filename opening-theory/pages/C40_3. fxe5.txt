@@ -1,0 +1,25 @@
+King's Gambit declined
+
+3.fxe5??
+
+This move is a well known blunder, since black can now win a whole rook. Qh4+ g3 (Ke2 Qxe4#) Qe4+ picking up a whole rook and the game.
+
+Theory table
+
+{
++
+!
+!1
+!2
+!3
+!
+-
+King's Gambit declined
+Qh4+
+g3
+Qe4+
+Qe2
+Qxh1
+Qxe5+
+-/+
+}

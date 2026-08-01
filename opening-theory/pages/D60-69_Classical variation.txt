@@ -1,0 +1,14 @@
+6...Nbd7 · Classical variation
+
+With this move Black enters the Classical variation. This is an older and well-studied variation that has stood the test of time, as it is still played to this day. Due to its age, White has developed many responses to it over time.
+
+- '' is the main line, developing the rook to the to-be-opened c-file.
+- '' is the Rubinstein attack. White develops the queen to watch over the b1-h7 diagonal.
+- '' releases the tension from the center and transposes into an exchange variation.
+- '' is the Botvinnik variation, in which Black gains a few tempi on White's bishop with 7...cxd5 and, later on, Nb6.
+
+History
+
+The classical variation has been played all the way back in the late 1800's and has been deployed by and against the likes of Capablanca, Lasker, Alekhine, Kasparov and many more.
+
+See also

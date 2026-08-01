@@ -1,0 +1,14 @@
+St. George Defence
+
+To get back the material, White must play 4. Qh5+
+
+Theory table
+
+.
+
+'1.e4 a6 2.Bc4 b5 3.Bxf7+ Kxf7'
+
+4
+Qh5+ - | +/-
+
+References

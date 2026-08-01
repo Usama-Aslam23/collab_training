@@ -1,0 +1,11 @@
+Ruy Lopez: Four Knights Game
+
+If Bxc6 dxc6 Nxe5? is a mistake after Bxf2 targeting the weak f2 square by sacrificing the bishop. After Kxf2, Qd4+ forks the King and the Knight. After Ke2 Qxe5, White has a king which cannot castle in a relatively open position.
+
+Theory table
+
+1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Bb4 Bc5
+
+O-O O-O | +=
+
+References

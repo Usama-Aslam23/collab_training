@@ -1,0 +1,15 @@
+Giuoco Piano
+
+4. O-O
+
+White chooses a quiet path, that tends to transpose to the Giuoco Pianissimo after white plays 5. d3.
+
+Theory table
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O
+
+4 | 5
+... Nf6 | d3 | =
+... d6 | c3 | =
+... d6 | d4 Nxd4 | Nxd4 Bxd4 | c3 Bb6 | Qf3 Qf6 | Qxf6 Nxf6 | Bd3 Be6 | Bg5 h6 | Bxf6 gxf6 | =/+=
+... Bb6 | d3 | =

@@ -1,0 +1,18 @@
+Portsmouth Gambit
+
+A variant of the Wing gambit. White sacrifices the b4-pawn for a semi-open b-file and sometimes an open c-file, along with control of the center and quick development. This also frees up the a1–h8 diagonal. If Black declines the gambit, White has the threat of bxc5, or even sometimes b5.
+
+In contrast to the regular Wing gambit, after ', White will play 4. d4'. In many positions d5 is a threat, forcing the knight to either go to a5 or back to b8.
+
+If Black captures with the knight, White will attack it with 4. c3. After 4...Nc6, White will attack the center with 5. d4.
+
+Theory table
+
+.
+
+1. e4 c5 2. Nf3 Nc6 3. b4
+
+4 | 5 | 6 | 7
+... cxb4 | d4 d5 | exd5 Qxd5 | c4 bxc4
+... Nxb4 | c3 Nc6 | d4 cxd4 | cxd4 e6
+... e5 | b5 Nd4 | Nxe5 Qe7 | Nc4 Qxe4+

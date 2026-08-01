@@ -10,7 +10,7 @@ from typing import Optional
 import numpy as np
 import pandas as pd
 import torch
-from torch.utils.data import Dataset, Subset, WeightedRandomSampler
+from torch.utils.data import Dataset, Subset, WeightedRandomSampler, get_worker_info
 
 from encode_board import fen_to_tensor, NUM_PLANES
 from labels import build_label_vocab_from_list, load_final_labels
@@ -84,17 +84,25 @@ def _global_index_to_shard_local(cumulative: list[int], idx: int) -> tuple[int, 
 
 
 class PrecomputedShardDataset(Dataset):
-    def __init__(self, precomputed_dir: Path):
+    def __init__(self, precomputed_dir: Path, shard_ids: Optional[list[int]] = None, cache_max_size: int = 8):
         self.dir = Path(precomputed_dir)
         self.meta = load_precomputed_metadata(self.dir)
-        self.num_samples = self.meta["num_samples"]
         self.label_list = self.meta["label_vocab"]
         self.vocab = {lbl: i for i, lbl in enumerate(self.label_list)}
+        shard_samples_all: list[int] = self.meta["shard_samples"]
+        self.num_shards = len(shard_samples_all)
+        self.shard_ids = list(range(self.num_shards)) if shard_ids is None else list(shard_ids)
+        self.shard_samples = [int(shard_samples_all[i]) for i in self.shard_ids]
         self.cumulative = [0]
-        for n in self.meta["shard_samples"]:
-            self.cumulative.append(self.cumulative[-1] + n)
+        for n in self.shard_samples:
+            self.cumulative.append(self.cumulative[-1] + int(n))
+        self.num_samples = self.cumulative[-1]
         self._cache: dict = {}
-        self._cache_max_size = 1
+        # Important: in DataLoader worker processes, caching shards multiplies memory usage.
+        # So we keep cache tiny in workers to avoid OOM-killed workers in Colab.
+        self._cache_max_size = cache_max_size
+        if get_worker_info() is not None:
+            self._cache_max_size = 1
 
     def __len__(self) -> int:
         return self.num_samples
@@ -111,19 +119,26 @@ class PrecomputedShardDataset(Dataset):
         return X, y
 
     def __getitem__(self, idx: int) -> tuple[torch.Tensor, torch.Tensor]:
-        shard_id, local_idx = _global_index_to_shard_local(self.cumulative, idx)
+        shard_pos, local_idx = _global_index_to_shard_local(self.cumulative, idx)
+        shard_id = self.shard_ids[shard_pos]
         X, y = self._load_shard(shard_id)
-        return X[local_idx].clone(), y[local_idx].clone()
+        return X[local_idx], y[local_idx]
 
 
 def train_val_split_precomputed(precomputed_dir: Path, val_ratio: float = 0.2, seed: int = 42) -> SplitDatasets:
-    full = PrecomputedShardDataset(precomputed_dir)
-    n = len(full)
-    n_val = int(n * val_ratio)
-    perm = torch.randperm(n, generator=torch.Generator().manual_seed(seed))
-    train_ds = Subset(full, perm[n_val:].tolist())
-    val_ds = Subset(full, perm[:n_val].tolist())
-    return SplitDatasets(train=train_ds, val=val_ds, label_list=full.label_list, vocab=full.vocab)
+    meta = load_precomputed_metadata(Path(precomputed_dir))
+    shard_samples_all: list[int] = meta["shard_samples"]
+    num_shards = len(shard_samples_all)
+    n_val_shards = max(1, int(num_shards * val_ratio))
+    n_train_shards = num_shards - n_val_shards
+    train_shard_ids = list(range(0, n_train_shards))
+    val_shard_ids = list(range(n_train_shards, num_shards))
+    print(f"Precomputed shards: {num_shards}")
+    print(f"Train shards: {len(train_shard_ids)}  Val shards: {len(val_shard_ids)}")
+    print(f"Shard sizes: {shard_samples_all}")
+    train_ds = PrecomputedShardDataset(precomputed_dir, shard_ids=train_shard_ids)
+    val_ds = PrecomputedShardDataset(precomputed_dir, shard_ids=val_shard_ids)
+    return SplitDatasets(train=train_ds, val=val_ds, label_list=train_ds.label_list, vocab=train_ds.vocab)
 
 
 def compute_pos_weight_from_metadata(metadata: dict) -> torch.Tensor:

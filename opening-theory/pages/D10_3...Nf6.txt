@@ -1,0 +1,13 @@
+3...Nf6
+
+Black develops a knight to f6, and puts pressure on the e4-square. From here White has multiple good responses, although 4. Bf4 and 4. Bg5 should be avoided as Black can play 4...dxc4 and retain the pawn without giving White any compensation.
+
+'' develops the White's knight to f3, increasing control over the d4 and e5 squares.  This is considered the mainline and it gives Black many responses to choose from.
+
+'' is similar to the Quiet variation, which occurs after 3. Nf3 instead. It disallows the Slav accepted with 4...dxc4 and forces Black into a different variation like the Semi-Slav or the Chebanenko Slav. It is however possible for Black to play 4...Bf5 and sacrifice a pawn. This move is usually followed up by 5. Nf3, although occasionally Nf3 is delayed in favour of other developing moves such as Qc2.
+
+'' is occasionally played, relieving tension in the center, and play transposes to exchange Slav variations.
+
+Theory table
+
+References

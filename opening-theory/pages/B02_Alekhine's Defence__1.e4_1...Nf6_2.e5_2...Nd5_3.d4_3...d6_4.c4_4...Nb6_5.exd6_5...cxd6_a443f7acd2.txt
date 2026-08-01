@@ -1,0 +1,17 @@
+Alekhine's Defence
+
+White still has a space advantage, but Black is intending to attack the c- and d-pawns with moves like ...Nc6 and ...Bg7. Meanwhile, White has not yet moved any pieces and needs to develop. Most modern masters prefer to delay playing Nf3, since such a knight can quickly become a target to ...Bg4, so the most common move is 6.Nc3.
+
+Theory table
+
+.
+
+'1.e4 Nf6 2.e5 Nd5 3.d4 d6 4. c4 Nb6'
+
+6
+Nc3 - | =
+Nf3 - | =
+Be3 - | =
+Be2 - | =
+
+References

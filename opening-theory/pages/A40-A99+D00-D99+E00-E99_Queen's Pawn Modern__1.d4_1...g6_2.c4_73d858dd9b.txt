@@ -1,0 +1,19 @@
+Queen's Pawn: Modern
+
+2. c4
+
+Playing the standard Queen's pawn formation controlling the center.
+
+Black's options are still many, but likely to be a King's Indian or Grunfeld Defence, but possible is a transposition into the Dutch Defense.
+
+Theory table
+
+.
+
+1. d4 g6 2. c4
+
+2 | 3 | 4 | 5
+c4 Nf6 | =
+c4 Bg7 | =
+c4 d6 | =
+c4 f5 | +=

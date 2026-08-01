@@ -1,0 +1,13 @@
+Two Knights Defence:Fritz variation
+
+8. Ne4. A testing move.
+Now Black's Knight on d4 is at risk while the White Knight aids to the defence of the King side.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 b5 6.Bf1! Nd4 7.c3 Nxd5 8.Ne4
+
+8 | 9 | 10
+... Qh4 | Ng3 Nc6 | ∞
+Ne4 Ne6 | Bxb5+ Bd7 | Bxd7+ Qxd7 | +/=

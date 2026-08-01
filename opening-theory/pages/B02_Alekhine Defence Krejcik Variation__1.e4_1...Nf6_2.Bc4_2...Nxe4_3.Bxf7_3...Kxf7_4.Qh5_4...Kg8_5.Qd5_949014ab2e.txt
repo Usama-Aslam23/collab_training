@@ -1,0 +1,16 @@
+Alekhine Defence:Krejcik Variation
+
+White forks the Black king and knight, regaining their lost material.
+
+Black has only one legal move, 5...e6.
+
+Theory table
+
+.
+
+'1.e4 Nf6 2.Bc4 Nxe4 3.Bxf7+ Kxf7 4.Qh5+ Kg8 5.Qd5+'
+
+5...
+... e6 | +/=
+
+References

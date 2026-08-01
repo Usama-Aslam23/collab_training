@@ -1,0 +1,13 @@
+Queen's Pawn Game: Colle System
+
+3...d5
+
+Theory table
+
+.
+
+1. d4 Nf6 2. Nf3 e6 3. e3 d5
+
+4 | 5
+Rubinstein Opening | Bd3 c5 | b3 Nc6
+c4

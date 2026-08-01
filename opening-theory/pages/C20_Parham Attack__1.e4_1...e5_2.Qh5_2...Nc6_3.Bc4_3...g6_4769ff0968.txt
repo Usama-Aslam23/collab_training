@@ -1,0 +1,14 @@
+Parham Attack
+
+3...g6
+
+Black counterattacks the White queen, and blocks 4. Qxf7#. White then moves the queen to safety on f3 and attacks f7 from a different angle.
+
+Theory table
+
+.
+
+1. e4 e5 2. Qh5 Nc6
+
+4 | 5 | 6 | 7
+Qf3 Nf6 | Ne2 Bg7 | Nbc3 d6 | d3 O-O | =/+

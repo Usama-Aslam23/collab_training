@@ -1,0 +1,30 @@
+2...d6
+
+This is the main line of the From's Gambit.
+
+Theory table
+
+{
++
+!3
+!4
+!5
+!
+-
+exd6
+Bxd6
+Nf3
+g5
+g3
++/=
+-
+Nf3!?
+dxe5
+Nxe5
+Bd6
+transposes to
+above variation
+
+move 4
++/=
+}

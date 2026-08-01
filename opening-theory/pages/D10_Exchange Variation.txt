@@ -1,0 +1,11 @@
+3. cxd5 · Exchange Variation
+
+After this move, the tension in the center is relieved often allowing Black equality due to the symmetrical position. Because of this, this variation often ends in a draw.
+
+Black's only good move is to complete the exchange of pawns with ', and accept a symmetrical position. However, Nf6!? might be interesting as the position transposes to QGD, Marshall defence, Tan Gambit although this is rarely seen in high-level games.  3...Qxd5?!' should be avoided as 4. Nc3 gains a lot of tempo, and allows White a crushing spacial advantage in the center.
+
+After 3...cxd5, either side will find it difficult to win unless the other is over-ambitious.
+
+Theory table
+
+References

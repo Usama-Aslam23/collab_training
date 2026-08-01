@@ -1,0 +1,13 @@
+Two Knights Defence: Morphy Variation
+
+Retreats the knight to a safer square.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.d3 h6
+
+7 | 8 | 9 | 10
+Nf3 e4 | Qe2 Nxc4 | dxc4 Bc5 | Nfd2 O-O
+
+References

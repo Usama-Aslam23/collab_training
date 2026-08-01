@@ -1,0 +1,9 @@
+4...Nf6
+
+4...Nf6 is the most common response to the Central variation.
+
+This invites 5. d4, attacking the bishop. Black can take the pawn, 5...exd4, and after 6. cxd4 Black can get their bishop out of trouble with check and then take the e4 pawn (e.g. 6...Bb4+ 7. Nc3 Nxe4). (6...Bb3+ . However, White has the intermezzo 6. e5!, protecting the e4 pawn and kicking Black's knight.
+
+Alternatively, 5. O-O transposes into the Zukertort gambit. Black can take the e4 pawn but White can recover it after Qe2.
+
+Theory table

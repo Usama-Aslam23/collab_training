@@ -1,0 +1,38 @@
+3...d5
+
+With 3...d5 Black threatens ...dxe4, taking advantage of the fact that, if 4. exd5 Qxd5, Nc3 is not an option to chase the queen away because White has played c3. 3...d5 is most chess engines' preferred move and the second most common response to the Ponziani by masters, behind the Jaenisch Counterattack with 3...Nf6.
+
+Here 4. d4? would be a mistake, as White's e pawn is hanging. After 4...dxe4 5. Nxe5 Nxe5 6. dxe5 Qxd1+ 7. Kxd1 ∓, White's king is stranded in the centre and Black has the initiative.
+
+Therefore 4. Qa4 is White's best option. By pinning Black's knight on c6 to their king, they have undefended Black's e pawn and threaten Nxe5. After 4. Qa5, Black has choices for how to protect the e5 pawn.
+
+White's alternative 4th move to pin the c6 knight, 4. Bb5? the so-called Spanish variation, loses to 4...dxe4 5. Nxe5 Qg5! ∓ forking the knight and g2 pawn and x-raying the bishop.
+
+Theory table
+
+1.e4 e5 2. Nf3 Nc6 3. c3 d5
+{| border="0" cellspacing="0" cellpadding="4"
+-
+!
+! align="left" | 4
+! align="left" | 5
+! align="left" | 6
+! align="left" | 7
+! align="left" | 8
+! align="left" | 9
+! align="left" | 10
+! align="left" | 11
+-
+
+! align="right" | Caro gambit
+Qa4Bd7 ||  exd5Nd4 ||  Qd1Nxf3+ || Qxf3f5 (Nf6) || d4e4 || Qd1Bd6 || c4b6 || Nc3Nf6
+=/∞
+-
+! align="right" | Steinitz variation
+...f6 ||  Bb5 (d3)Nge7 || exd5Qxd5 || d4e4  || c4Qd7 || d5exf3 || gxf3Qh3 || dxc4b6
+∞
+-
+! align="right" | Leonhardt variation
+...Nf6 || Nxe5Bd6 || Nxc6bxc6 || d4Nxe4 || Qxc6+Bd7 || Qxd5O-O || |
+=
+}

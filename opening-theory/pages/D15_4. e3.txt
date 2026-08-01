@@ -1,0 +1,13 @@
+4. e3
+
+This is considered to be the best move for White:
+
+- Keeps the e4-square free for the c3-knight to retreat to in case of a b7-b5-b4 advance.
+- Gains control of the centre with pawns on e3 and d4.
+- Prepares to capture the c4 pawn with Bxc4.
+
+Black should prevent the capture of the c-pawn with ''. This usually leads to very complicated variations on the queenside where White attempts to undermine Black's defence of the c-pawn with moves like a4. If White can successfully recapture the pawn, White should be better.
+
+Theory table
+
+See also

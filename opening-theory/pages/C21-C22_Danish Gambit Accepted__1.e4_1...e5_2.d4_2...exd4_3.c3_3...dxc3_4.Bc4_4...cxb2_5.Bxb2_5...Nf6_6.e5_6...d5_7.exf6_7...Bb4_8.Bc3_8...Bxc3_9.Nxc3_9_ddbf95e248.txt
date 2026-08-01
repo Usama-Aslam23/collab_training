@@ -1,0 +1,9 @@
+Danish Gambit Accepted, Classical Defence
+
+10...Rg8
+
+Black  is now threatening to trade queens on d1 with a winning advantage, as once the rook has captured on g7, White's Nd5 doesn't come with the threat of a fork on  f6, so Black can simply defend c7 with ...Na6.
+
+So to limit the damage, White's queen usually makes tracks, with either  11. Qf3 or 11. Qa4+.
+
+Another possibility is for White to voluntarily get the queens off with  11. Qxd8+, followed by castling queenside, hoping that an  all-out attack on Black's still underdeveloped forces will be enough  compensation for the two pawns.

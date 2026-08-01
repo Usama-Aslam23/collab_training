@@ -1,0 +1,13 @@
+English Opening
+
+2...Nc6
+
+Theory Table
+
+.
+
+1.c4 e5 2.g3 Nc6
+
+3 | 4
+English | Nc3 g6 | to 2.Nc3 Nc6 3.g3
+English | Bg2 g6

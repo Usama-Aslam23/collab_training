@@ -1,0 +1,8 @@
+Fool's Mate
+
+2...Qh4#
+
+White has played a very poor move and allowed Black the quickest possible checkmate in the opening game of chess. Mate in two moves.
+The mate almost never occurs in practice but is commonly known among chess players because it is the fastest possible.
+
+References

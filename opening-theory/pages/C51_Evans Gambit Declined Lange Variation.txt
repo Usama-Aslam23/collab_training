@@ -1,0 +1,5 @@
+Evans Gambit Declined: Lange Variation
+
+6...Nh6
+
+Black defends f7 with their knight and potentially preparing to castle. Most often in amateur play White plays , threatening to remove the defender of f7 with Bxh6, however according to Stockfish,  is the best move.

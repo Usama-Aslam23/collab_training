@@ -1,0 +1,35 @@
+London System Indian Setup with 2. Bf4 e6
+
+After 3. e3, White aims for a solid, unbreakable center and potential queenside expansion, while Black seeks to challenge the center and develop harmoniously, keeping multiple pawn breaks and piece maneuvers in mind. After the moves 1. d4 Nf6 2. Bf4 e6 3. e3, both sides have committed to certain pawn structures and plans:
+
+White's Position and Plans:
+
+- Pawn Structure & Central Control:
+- White's pawn chain (d4-e3) is solid and tough to break. This setup supports the dark-squared bishop on f4 and restricts Black's pawn breaks.
+- Piece Activity:
+- The Bf4 targets the d6 square and is also out of the pawn chain, ensuring its active participation in the game.
+- Plans:
+- Development and King Safety: Nf3 and Bd3 are natural moves, followed by O-O.
+- Queenside Play: With the center secure, White can consider a queenside expansion with c4 (often after Nbd2), possibly followed by Qb3, Rc1, and a3-b4.
+- Center Control: Maintaining the pawn on d4 and preventing ...e5 or ...c5 breaks.
+- King's Side Attack: If Black fianchettoes the king's side, h2-h3 followed by g2-g4 can be a pawn storm plan.
+
+Black's Position and Plans:
+
+- Pawn Structure & Central Control:
+- Black's ...e6 provides support for a potential ...d5 pawn break, directly challenging White's center.
+- Piece Activity:
+- The Nf6 is well placed, pressurizing the e4 square.
+- Plans:
+- Central Breaks: ...d5 is the most straightforward plan to challenge White's central structure.
+- Bishop Development: The dark-squared bishop can be developed to d6, challenging White's Bf4, or to e7. An alternative plan involves a fianchetto setup with ...b6 and ...Bb7.
+- Queenside Play: ...c5 can be an effective pawn break to challenge the center and open lines for the rooks and queen.
+- King's Side Play: If White overextends on the kingside, counterplay with ...Nh5 can challenge the Bf4 or ...f5 can be considered in some setups.
+- Knight Maneuvers: The knight on b8 can be developed to d7 or c6 based on the requirements of the position.
+
+Theory table
+
+.
+1. d4 Nf6 2. Bf4 e6 3. e3
+3
+(to) London System Main Position with e6 | ... d5 | =

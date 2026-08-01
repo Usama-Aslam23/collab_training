@@ -1,0 +1,31 @@
+5. Nc3
+
+This is the Nimzowitch Attack of the Petrov's defense, often played if White wants to imbalance the position in the otherwise dull and symmetrical Petrov.
+
+Usually Black takes the knight on c3 with 5...Nxc3, to compromises the White pawn structure, though if Black insists on keeping symmetry, he may also retreat the knight with 5...Nf6 instead.
+
+Theory table
+
+{| class="wikitable"
++
+!5
+!6
+!7
+!
+-
+...
+Nxc3
+dxc3
+Be7
+Be3
+O-O
+=
+-
+...
+Nf6
+d4
+d5
+Bd3
+Bd6
++/=
+}

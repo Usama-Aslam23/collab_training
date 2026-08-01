@@ -1,0 +1,15 @@
+St. George Defence/Three Pawns Attack
+
+In this variation, defending with 4. Bd3 is bad, as 4...bxc4 wins a pawn. Instead,  is perfect because 4...b4 can be answered with 5. Qb3.  is also an interesting option. The knight blocks the bishop, but his defensive potential is increased as both the c-pawn and the e-pawn are protected.
+
+Theory table
+
+For explanation of notation, see Chess Opening Theory Table.
+
+1.e4 a6 2.d4 b5 3.c4 Bb7
+
+4
+Nc3 - | =
+Nd2 - | =
+
+References

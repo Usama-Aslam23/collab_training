@@ -1,0 +1,13 @@
+3. Nc3 · Queen's knight variation
+
+3. Nc3 develops a piece and increases White's control over the e4 and d5 squares.
+
+3...e6 leads to the Classical or Stonewall systems.
+
+3...d6 prepares to develop the king's bishop to b4, pinning White's knight.
+
+3...g6: prepares to fianchetto the king's bishop instead.
+
+Preparing to fianchetto the queen's bishop, 3...b6, is uncommon.
+
+Theory table

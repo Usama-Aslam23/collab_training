@@ -1,0 +1,19 @@
+Falkbeer Countergambit: Modern Transfer
+
+3...exf4
+
+Theory table
+
+{
++
+!
+!4
+!
+!
++
+!King's gambit accepted: Modern defence
+Nf3
+=
+-
+-
+}

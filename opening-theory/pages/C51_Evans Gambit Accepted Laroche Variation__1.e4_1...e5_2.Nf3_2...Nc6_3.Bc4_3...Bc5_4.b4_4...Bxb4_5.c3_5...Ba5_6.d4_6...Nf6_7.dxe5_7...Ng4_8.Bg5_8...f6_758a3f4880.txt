@@ -1,0 +1,3 @@
+8...f6
+
+Black blocks the attack on their queen. White should now capture the pawn with .

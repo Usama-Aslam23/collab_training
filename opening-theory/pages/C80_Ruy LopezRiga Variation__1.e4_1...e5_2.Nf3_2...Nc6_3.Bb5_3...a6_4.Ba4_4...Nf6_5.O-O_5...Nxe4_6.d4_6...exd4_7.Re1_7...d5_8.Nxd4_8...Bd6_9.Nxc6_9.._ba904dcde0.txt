@@ -1,0 +1,13 @@
+Ruy Lopez, Riga Variation, Main Line
+
+Black plays 14...Be6, attempting to limit white's light squared bishop.
+
+From this point, theory diverges sharply and many plausible continuations exist. The most commonly suggested of these are 15. c3, 15. Be3, and 15. Bf4.
+
+The endgame is about equal, with some commentators giving a slight edge to white. Black has a rook and two pawns for white's bishop, knight and bishop pair. Black will usually try to trade off light squared bishops and a rook while white will try to preserve his material and the bishop pair. White's king will try to move forward and blockade black's kingside pawns and black will try to have his rooks infiltrate and undermine white's position.
+
+Black often plays f5 at some point, and white often will reply with Bb3, f3 and g4, attempting to cut black's pawn chain. Black's king will usually head to the queenside (Kc8, Kb7) to support his pawns there.
+
+Note that 15. Nc3 is to be avoided, as black can follow up with 15...c5! This boxes in white's light squared bishop, and black will play b5 and c4 to trap it. Down this line, white must surrender a minor piece for at most three pawns, which is thought to be advantageous for black.
+
+References

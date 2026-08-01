@@ -1,0 +1,16 @@
+Closed Sicilian
+
+This move is a perfectly reasonable move, often favored by Najdorf players to avoid some move-order tricks like 2...Nc6 3.Nf3 when White firmly avoids the Najdorf, but has the downside that ...d5 would cost a tempo since Black has already played ...d6.
+
+Theory table
+
+.
+
+1.e4 c5 2.Nc3 d6
+
+3
+Sicilian | Nf3 Nc6 | to 2.Nf3 d6 3.Nc3
+Sicilian, Closed | f4 Nc6
+Sicilian, Closed, 6.Be3 | g3 Nc6
+
+References

@@ -1,0 +1,3 @@
+9...Bf5 is a useful developing move. 9...O-O is also a useful developing move.
+
+Why is ...Bf5 more popular than ...O-O? It comes down to a general principle of opening theory: postpone the hard decisions for as long as you can. Black in this position no longer has to decide where to put the c8-bishop. The White knight is hitting d7 and g4, and on e6 the bishop will be vulnerable to tactics like Nxc6 as soon as White gets a rook to the e-file. So it has to go to f5. That's an easy decision. Whether Black wants to castle queenside or kingside is a hard decision. Make the easy decision first!

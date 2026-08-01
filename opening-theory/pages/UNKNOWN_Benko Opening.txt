@@ -1,0 +1,19 @@
+Benko Opening
+
+1...Nf6
+
+Black responds to White’s hypermodern idea with a hypermodern idea of their own. By developing the knight to f6, Black is playing a flexible move that allows for many transpositions to occur, while also attacking the centre from afar.
+
+Statistics
+
+Theory table
+
+.
+
+1.g3 Nf6
+
+King's Indian Attack | Nf3 d5 | to 1.Nf3 Nf6 2.g3
+English | c4 e5 | to 1.c4 Nf6 2.g3
+Uncommon Opening | Bg2 d5
+
+References

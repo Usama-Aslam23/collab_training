@@ -1,0 +1,15 @@
+There isn't much to say about this as it is very dubious. The only upside of sacrificing the B pawn is potentially fianchettoing the bishop.
+
+All possible White's moves after 1. a4 b5
+
+{| cellspacing="0" cellpadding="10"
+style="text-align:left; vertical-align:top;"|QuickNavigation
+a5Ra3Na3Ra2
+style="vertical-align:top;"|axb5b4b3
+style="vertical-align:top;"|c4c3Nc3
+style="vertical-align:top;"|d4d3
+style="vertical-align:top;"|e4e3
+style="vertical-align:top;"|f4f3Nf3
+style="vertical-align:top;"|g4g3
+style="vertical-align:top;"|h4h3Nh3
+}

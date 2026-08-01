@@ -1,0 +1,67 @@
+Gusev Countergambit (3...Nf6!?)
+
+Arising from the Austrian Defense, the Gusev Countergambit, named after the Soviet Master of Sports Nikolai Nikolaevich Gusev, is represented by the gambit of a pawn on c5 with 3...Nf6. In distinction to traditional openings that prioritize immediate control, Black elects to relinquish central pawns for active piece play. By offering the pawn on c5 as a gambit, Black aims to swiftly develop their pieces and pinch the action from White. The position's dynamic nature places emphasis on sharpness and quick development.
+
+White's responses
+
+White will probably reply with one of the following options:
+
+- - The critical approach for White.
+- - Accepting the gambit and the further complications.
+- - Inviting a transposition to one of the main Austrian Defense lines.
+- - Trying to consolidate the position while keeping the central tension.
+
+Theory table
+
+1. d4 d5 2. c4 c5 3. cxd5 Nf6
+{| cellpadding="4" cellspacing="0" border="0"
+!
+! align="left" |4
+! align="left" |5
+! align="left" |6
+! align="left" |7
+-
+! align="right"
+e4
+Nxe4
+dxc5
+Nxc5
+Nc3
+e5
+Nf3
+Bd6
+∞
+-
+! align="right"
+dxc5
+Qxd5
+Qxd5
+Nxd5
+e4
+Nb4
+Na3
+e5
+∞
+-
+! align="right"
+Nf3
+cxd4
+Qxd5
+Qxd5
+Nc3
+Qxd4
+Nxd4
+a6
+=
+-
+! align="right"
+Nc3
+Nxd5
+e4
+Nxc3
+bxc3
+cxd4
+cxd4
+e5
+∞
+}

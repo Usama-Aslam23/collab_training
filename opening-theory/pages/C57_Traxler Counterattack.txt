@@ -1,0 +1,18 @@
+Traxler Counterattack
+
+4...Bc5
+
+- The move that signifies the Traxler Counterattack, sometimes known as the Wilkes-Barre Variation. This can quickly lead to mate with the queen.
+- This bold move ignores White's attack on f7 and can lead to wild play as Black can try a bishop sacrifice on f2 if White plays Nxf7. Instead, White will often prefer Bxf7+.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5
+
+4 | 5 | 6 | 7 | 8
+1 | ... Bc5 | Bxf7+! Ke7 | Bd5 Rf8 | O-O d6 | +/=
+2 | ... ... | Nxf7 Bxf2+ | Kxf2 Nxe4+ | Kg1 Qh4 | g3 Nxg3 | ∞
+3 | ... ... | d4 d5 | Bxd5 Nxd4 | Bxf7+ Ke7
+
+References

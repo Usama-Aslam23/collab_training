@@ -1,0 +1,11 @@
+4. Nc3
+
+White doesn't reveal their intentions yet and simply develops the knight to its most natural square, putting pressure on d5.
+
+Black's main response is '', overprotecting the d5 pawn and developing the kingside.
+
+Black can also play ', often transposing to the same lines as 4...Nf6. However, this move does give White additional options. One of those options being 5. e4, which would have been prevented by 4...Nf6, transposing into a position resembling the French defence'.
+
+Theory table
+
+References

@@ -1,0 +1,5 @@
+Caro-Kann - Botvinnik-Carls Defense - 4. c3
+
+White’s most popular response to the Botvinnik-Carls Defense according to the Lichess database, accounting for more than half of white’s moves in the preceding position. While the move is neither the engine’s top choice, nor that of most grandmasters, it still leaves white with a small advantage. The objective of the move is to strengthen the center and enable a recapture with the pawn in the event of 4... cxd4. It is best for black to put more pressure on the d4 pawn before taking the pawn, which can best be done with the move 4... Nc6.
+
+References

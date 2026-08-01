@@ -1,0 +1,18 @@
+Rybasov Gambit
+
+8... Bg4!
+
+Black has attacked White's queen.
+
+9. f3?? isn't the best move for White in this position as Black can safely take the bishop on d5. The bishop on g4 can't be captured because after 10. fxg4?? Black will go 10... Qxe4! with a forced checkmate.
+
+9. Qd3! is a much better option. But after that the bishop on d5 will be captured.
+So Black often chooses 9. Bf7! to remove their bishop from the danger with check. Black has to go 9... Kf8! and after 10. Qd3 Be2 11. Qh3 Qxe4 (or 11. Qg3 Nxe4) Black has got an overwhelming position.
+
+Theory table
+
+.
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.d4 Nxd4 5.Nxe5 Qe7 6. Nxf7 d5 7. Bxd5 Nf6 8. Nxh8 Bg4
+
+References

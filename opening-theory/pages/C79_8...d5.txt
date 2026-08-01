@@ -1,0 +1,7 @@
+Ruy Lopez, Marshall Gambit
+
+Black is attacking e4 twice and in general threatening to overrun the centre of the board. White has no better option than to accept the proffered pawn with
+- 9. exd5
+followed by capturing twice on e5. Skip ahead to the end of that forcing variation if you like: 9. exd5 Nxd5 10. Nxe5 Nxe5 11. Rxe5.
+
+However, White can also decline the gambit with 9.d4.

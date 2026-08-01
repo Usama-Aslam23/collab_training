@@ -1,0 +1,17 @@
+Queen's Pawn Opening: Krause Variation
+
+2...c5
+
+Theory table
+
+.
+
+- 1.d4 d5 2.Nf3 c5
+
+3
+Queen's Gambit Declined, Tarrasch | c4 e6
+Queen's Pawn Game | e3 Nf6
+Krause Variation | g3 cxd4
+
+- Nunn's Chess Openings. 1999. John Nunn (Editor), Graham Burgess, John Emms, Joe Gallagher. .
+- Modern Chess Openings: MCO-14. 1999. Nick de Firmian, Walter Korn. .

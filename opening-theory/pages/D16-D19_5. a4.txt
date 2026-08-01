@@ -1,0 +1,15 @@
+5. a4 · Alapin variation
+
+The advance of the a-pawn prevents Black from playing 5...b5, which in turn leaves the c4 pawn available for capture. This is White's most popular and ambitious response. Over the last century, there have been four major lines played by Black.
+
+'', the Czech variation, is by far the most testing and theoretical line. The bishop eyes at the center and makes it harder for White to play e4.
+
+'' is the Steiner variation. It is played quite often at the amateur level, but requires Black to understand the positions well to be played successfully. White's knight isn't pinned and can move to e5 with a tempo on the bishop.
+
+'' is the Smyslov variation. While it looks odd at first sight, the goal of the move is quite understandable: Black wants to maneuver the knight to b4, where it can't be chased away by pawns.
+
+'' is the Soultanbeieff variation. Black opts to play in more of a Semi-Slav style and temporarily locks the light-squared bishop behind the pawn chain.
+
+Theory table
+
+References

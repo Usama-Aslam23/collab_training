@@ -1,0 +1,1 @@
+10...Nxd7 preserves castling rights for Black. Thanks to the precarious position of the a7-knight, it doesn't matter that it unprotects e4. The alternative 10...Kxd7? would allow the exchange of queens with 11.Qb5+ and the knight is saved.

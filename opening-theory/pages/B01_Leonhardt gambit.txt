@@ -1,0 +1,11 @@
+4. b4!? · Leonhardt gambit
+
+White gambits a pawn for tempo. The gambit is nearly sound (with best play Black is equal or slightly better) but there are several sharp lines.
+
+After 4...Qxb4, there are two tries for White. 5. Rb1 Qd6 6. Nf3 and White has developed three pieces and has control of the half-open b-file, and its up to White to prove they can capitalise on this in the middle game.
+
+The other try is 5. Nb5, threatening Nxc7+. 5...Qa5 6. Bc4 sets a trap, where the natural move 6...c6?? loses the queen for two minors: 7. Bxf7+ Kxf7 8. Qh5+ g6 9. Nd6+ exd6 10. Qxa5.
+
+Declining the gambit with 4...Qb6 avoids complications, but by letting White off the hook they don't have to prove their sacrifice was worth it.
+
+Theory table

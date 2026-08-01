@@ -1,0 +1,17 @@
+Accelerated Panov Attack
+
+3. cxd5
+
+Theory Table
+
+.
+
+1.e4 c6 2.c4 d5
+{| border="0" cellspacing="0" cellpadding="4"
+!
+! align="left" |3
+-
+! align="right" |Accelerated Panov Attack
+cxd5
+cxd5
+}

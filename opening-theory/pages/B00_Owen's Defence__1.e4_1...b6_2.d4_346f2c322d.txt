@@ -1,0 +1,14 @@
+Owen's Defence
+
+2. d4
+
+A logical developing move. Black almost always responds with 2...Bb7, completing the fianchetto and putting pressure on e4. The alternative 2...Ba6, known as the Guatemala defence, is considered weak as white emerges with an advantage after 3.Bxa6 Nxa6.
+
+Theory table
+
+1.e4 b6 2. d4
+
+2 | 3 | 4
+... Bb7 | Bd3 Nf6 | Qe2 e6 | +/=
+
+References

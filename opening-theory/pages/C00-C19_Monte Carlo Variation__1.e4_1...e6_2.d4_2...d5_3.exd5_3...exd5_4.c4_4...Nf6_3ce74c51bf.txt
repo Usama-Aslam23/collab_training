@@ -1,0 +1,16 @@
+Monte Carlo Variation
+
+With Nf6, black defends the pawn with the knight, refusing to capture on c4 (Which after Bxc4 would recapture and develop the bishop at the same time). This position is similar to the Marshall Defense when it comes to the Queen's Gambit, but unlike the Queen's Gambit, there's are no pawns on the e-file.
+
+The most common move for white in this position is Nc3, developing a knight and adding pressure on the pawn on d4. Nf3 tries to accelerate short castling instead.
+
+Theory table
+
+.
+
+1.e4 e6 2.d4 d5 3.exd5 exd5 4.c4 Nf6
+5 | 6
+Nc3 Be7 | =
+Nf3 Bb4+ | Nc3 Nc6 | =
+
+References

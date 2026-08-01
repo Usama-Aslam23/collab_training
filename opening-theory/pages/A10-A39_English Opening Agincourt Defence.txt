@@ -1,0 +1,14 @@
+English Opening: Agincourt Defence
+
+1...e6
+
+1.c4 e6 is the Agincourt Defence (named for the Battle of Agincourt, fought between the English and the French). Black fights for control of d5 and plans to put a pawn there. Common replies to this opening are 2.Nf3, 2.Nc3, and 2.g3.
+
+Theory table
+
+1.c4 e6
+1
+1 | d4 | See 1. d4 e6 2. c4
+2 | Nf3 d5 | =
+3 | Nc3 Nf6 | =
+3 | g3 d5 | =

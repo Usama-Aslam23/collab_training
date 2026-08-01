@@ -1,0 +1,14 @@
+Two Knights Defence 4. d3
+
+If 4...Bc5, then this opening transposes to the Giuoco Pianissimo.
+
+Theory table
+
+.
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.d3
+
+4 | 5 | 6
+... Bc5 | c3 d6 | O-O O-O
+... Be7 | O-O O-O | Re1 d6
+References

@@ -1,0 +1,5 @@
+4...Ke7
+
+Black thinks he avoided the loss of his rook, but white now has .
+
+1.e4 e5 2.Nf3 c5? 3.Nxe5! f6? 4.Qh5+! Ke7

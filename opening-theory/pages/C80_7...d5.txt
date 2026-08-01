@@ -1,0 +1,11 @@
+7...d5
+
+Black's position is now reasonable. If White allows them, Black is now ready to take twice on d4 and so cement their extra pawn of material. Therefore White must reclaim the lost pawn now, or have nothing to show for it.
+
+8. dxe5 is by far the main way to do this. This exposes an attack on d5, which Black defends with 8...Be6.
+
+8. Nxe5 is playable but uncommon. Black exchanges off the knight that is currently obstructing his c-pawn. 8...Nxe5 9. dxe5 c6.
+
+8. Re1 would grant Black equality.
+
+Theory table

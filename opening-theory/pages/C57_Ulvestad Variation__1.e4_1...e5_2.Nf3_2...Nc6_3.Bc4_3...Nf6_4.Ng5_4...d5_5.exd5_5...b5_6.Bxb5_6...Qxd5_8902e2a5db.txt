@@ -1,0 +1,19 @@
+Ulvestad Variation
+
+6 ... Qxd5.
+Attacking the Bishop on b5 and the pawn on g2.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 b5 6.Bxb5 Qxd5
+
+6 | 7 | 8 | 9 | 10
+Ulvestad Variation | Bxb5 Qxd5 | Bxc6 Qxc6 | O-O Bb7 | Qf3 h6
+... ... | Nc3 Qxg2 | Qf3 Qxf3 | Nxf3 Bd7 | O-O Bd6 | =
+
+Estimated next move likelihood
+
+Nc3 58%, Bxc6 17%, Be2 12%, Bf1 8%, Qe2 5%
+
+References

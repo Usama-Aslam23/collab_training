@@ -1,0 +1,11 @@
+Caro-Kann
+
+2...g6
+
+Theory Table
+
+1.e4 c6 2.d4 g6
+
+3 | 4
+Robatsch | Nc3 Bg7
+Robatsch | Nf3 Bg7

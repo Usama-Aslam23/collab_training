@@ -1,0 +1,17 @@
+Benko Gambit: Mutkin Countergambit
+
+If Black accepts the free g-pawn, White can gain center control with 5. e4 while Black's knight remains in an unfavorable position. If Black ignores the gambit, 5. g5 will also force Black's knight away from the center.
+
+Theory table
+
+.
+
+1. d4 Nf6 2. c4 c5 3. d5 b5 4. g4
+
+4 | 5 | 6 | 7
+cxb5 a6 | bxa6 Bxa6 | Nc3 d6 | Nf3 g6 | ∞
+Nf3 g6 | cxb5 a6 | Nc3 axb5 | e4 b4 | ∞
+a4 b4 | Nd2 g6 | e4 d6 | Ngf3 Bg7 | ∞
+Nd2
+
+References

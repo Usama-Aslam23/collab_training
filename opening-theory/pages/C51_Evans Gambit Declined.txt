@@ -1,0 +1,5 @@
+Evans Gambit Declined
+
+5. b5
+
+White pushes their b-pawn forward to attack the black knight on c6, aiming to win the black pawn on e5. This is not as accurate as 5. a4, as Black has , saving the knight and counterattacking the white bishop on c4. Black may also try to be tricky with , encouraging 6. Nxe5??, although 6. Nxd4 would be better.

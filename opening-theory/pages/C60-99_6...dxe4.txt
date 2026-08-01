@@ -1,0 +1,1 @@
+White ties the minor piece count at 3 with 7. Nxc6. It's a free knight because if Black recaptures with the b-pawn, Bxc6+ followed by Qh5+ gives Black big problems.

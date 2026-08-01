@@ -1,0 +1,17 @@
+2...Bc5 · Bishop's Opening Classical Defence
+
+The position remains symmetrical.  This does not work well for Black as White's move d4 can always be played first.
+
+Theory table
+
+.
+
+- 1. e4 e5 2. Bc4 Bc5
+
+3
+d3 Nf6 | =
+Nf3 Nc6 | =
+Nc3 Nf6 | d3 Nc6 | =
+Qh5 Qe7 | Nf3 Nc6 | =
+Qh5 Nc6?? | Qxf7# N/A | 1-0
+c3 Nf6 | d4 exd4 | =

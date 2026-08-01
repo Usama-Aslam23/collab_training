@@ -1,0 +1,14 @@
+7...Kxf7
+
+This move captures the bishop, but drops the queen with check. Unfortunately, it is his only legal move.
+
+Theory table
+
+{
++
+!8
+!
+-
+Nxd8+
++-
+}

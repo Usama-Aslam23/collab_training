@@ -1,0 +1,16 @@
+Paris Defence
+
+3... d6
+
+Similar to the Philidor's Defence, but here the e5-pawn is already defended. Black's kingside bishop is now blocked in behind the pawn chain. White has a spatial advantage.
+
+Theory table
+
+.
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 d6
+
+4
+d4 Bg4 | h3 | +=
+c3 Bg4 | d4 Qe7 | +=
+h3 | Be7 | +=

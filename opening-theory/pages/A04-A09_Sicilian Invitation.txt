@@ -1,0 +1,13 @@
+2. g3
+
+White plans to fianchetto the light-squared bishop.
+
+Theory table
+
+.
+
+1. Nf3 c5 2. g3
+
+2
+... Nc6 | =
+... g6 | =

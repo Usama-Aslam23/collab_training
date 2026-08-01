@@ -1,0 +1,13 @@
+1.e4 e5 2.Qh5 g6
+
+Wayward Queen Attack
+
+This move is a blunder as it allows 3. Qxe5+! creating a deadly fork to the king and the rook and thus loses that h8 rook. If, however, White blunders and Black plays well, the Queen may be trapped near h8, but this is unlikely.
+
+Instead of playing 2…g6??, 2…Nc6 defends the e-pawn and gives Black a very slight edge due to White’s misplaced queen.
+
+2…Nf6 attacking the Queen thus preventing the famous Scholar's Mate is another idea, though less common. Although this gives White the opportunity to capture on e5, Black in return gains tempos as White’s queen is far from her home and doesn’t have a clear way to get to safe squares such as e2 and d1 safely.
+
+Black also has the ability to play Qe7 attempting to defend the pawn, but it somewhat blunders a whole queen as white can open the bishop to attack the queen on e7 (3. d3/d4, g6 4. Bg5, ...) The queen still has the ability to take, but if the white queen can protect the bishop, the queen will have to go somewhere else, thus it displaces the queen and black is vulnerable to other attacks, if white plays well that is.
+
+If black plays Nc6, then white can play Bc4. The bishop would be vulnerable to attacks, but if black attempts to do any other move than guard the f-pawn, black loses. (3. Bc4, g6 4. Qf3, d6 (or any other move that doesn't protect the f-pawn) ?? 5. Qf7#, 1-0). If g6 is played, white can retreat to f3, and deliver a checkmate that way.

@@ -1,0 +1,72 @@
+Bishop's Opening: Ponziani-Urusov Gambit
+
+4. Nf3
+
+White has placed the knight on f3, supporting the idea of the pawn in e5 to expand in the centre and attack Black’s knight.
+
+Theory table
+
+.
+
+1. e4 e5 2. Bc4 Nf6 3. d4!? exd4! 4. Nf3
+{| class="wikitable" cellspacing="0" cellpadding="4"
+!
+! style="text-align: left" |4
+! style="text-align: left" |5
+! style="text-align: left" |6
+! style="text-align: left" |7
+! style="text-align: left" |8
+! style="text-align: left" |9
+! style="text-align: left"
+-
+! rowspan="2" align="right" |Two Knights Defence
+by transposition
+Nf3
+Nc6
+e5
+=
+-
+...
+...
+O-O
+=
+-
+! rowspan="2" |Keidansky Gambit
+...
+Nxe4
+Qxd4
+Nf6
+Nc3
+Nc6
+Qh4
+=
+-
+...
+...
+...
+...
+...
+Be7
+Bg5
+c6
+O-O-O
+d5
+Rhe1
+Be6!
+=
+-
+!Panov Variation
+...
+d5
+exd5
+Bb4+
+c3
+Qe7+
+Be2
+dxc3
+Nxc3
+O-O
+O-O
+Re8
+=
+}

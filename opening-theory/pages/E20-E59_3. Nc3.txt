@@ -1,0 +1,12 @@
+3. Nc3
+
+With 3. Nc3, White develops a piece and continues to fight for the center of the board. On c3, the knight controls the important d5 and e4 squares. Black can choose from four main continuations.
+
+- '' the Nimzo-Indian Defence, fighting for the center by pinning White's knight.
+- '' transposing into the Queen's Gambit Declined.
+- '' transposing into the Modern Benoni.
+- '' transposing into a variation of the Black Knights' Tango.
+
+Theory table
+
+References

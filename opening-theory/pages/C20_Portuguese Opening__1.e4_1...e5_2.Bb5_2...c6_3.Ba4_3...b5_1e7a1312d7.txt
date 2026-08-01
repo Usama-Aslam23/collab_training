@@ -1,0 +1,7 @@
+Portuguese Opening
+
+3...b5
+
+With this move, black attacks the passive bishop again with tempo. The only move that saves the bishop is 4. Bb3.
+
+1.e4 e5 2.Bb5 c6 3.Ba4 b5

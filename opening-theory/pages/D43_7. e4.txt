@@ -1,0 +1,11 @@
+7. e4
+
+White takes control of the center, opening up the light-squared bishop to recapture the c pawn.
+
+The immediate ' allows White to play 8. e5, transposing into the Botvinnik variation'.
+
+Black's main response is to first play the in-between move '', forcing White to drop back the dark-squared bishop to g3.
+
+Theory table
+
+References

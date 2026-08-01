@@ -1,0 +1,28 @@
+King's Gambit Declined 4.Ke2??
+
+This is a blunder on white's part. The only other legal move would be to play 4. g3, which would force Black's queen to retreat. This move leads to checkmate if Black plays 4...Qxe4#.
+
+Statistics
+
+Next move probability
+
+4...Qxe4# 100%
+
+Win probability
+
+Black 100%, White 0%, Draw 0%. (Note: the sample size for this is very small as players rarely make this blunder).
+
+Theory Table
+
+{
++
+!
+!4
+!5
+!6
+!7
+-
+King's Gambit Declined
+Ke2 Qxe4#
+0-1
+}

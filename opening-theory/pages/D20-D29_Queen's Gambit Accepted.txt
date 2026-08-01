@@ -1,0 +1,14 @@
+2...dxc4 · Queen's Gambit Accepted
+
+The Queen's Gambit Accepted has a rich heritage in chess, both sides played by many of the world champions through the years. It is not really much of a gambit since White can recover the pawn immediately with 3. Qa4+, though unless White wants the queen placed on c4, this is unnecessary.
+
+Black does better not to hold on to the pawn. Attempts to immediately support it with either 3...b5 or 3...Be6 are not advisable. 3...b5 is countered by 4. a4, threatening Black's pawn chain at its base, and 3...Be6 allows 4. e4, with White grabbing a large share of the center and threatening a later d5 to kick away the bishop.
+
+Black's biggest concern is to take advantage of the time it takes White to recover the pawn to get the pieces active and prepare for key pawn breaks in the center (usually ...c5 or ...e5). White usually has better control of the center and has an easier time developing an advantage, but must play well to achieve this. Major continuations:
+- '' - The classical main line. White develops while maintaining some flexibility and preventing 3...e5.
+- '' - Making use of the fact that Black no longer controls any central squares. This is the oldest and most ambitious response for White.
+- '' - Not as aggressive as 3. e4, but otherwise similar in intention. This often transposes into 3. Nf3 lines since White ends up playing e2-e3 anyway.
+- '' - This is a more modern continuation. While classical theory shied away from developing the queen early, this line aims at posting the queen in an active role, similar to lines of the Catalan. This also avoids any monkey business in trying to hold on to c4.
+- '' - This move looks misguided, as d4 and e5 are not controlled, and the knight is vulnerable to a ...b5 advance.
+
+Theory table

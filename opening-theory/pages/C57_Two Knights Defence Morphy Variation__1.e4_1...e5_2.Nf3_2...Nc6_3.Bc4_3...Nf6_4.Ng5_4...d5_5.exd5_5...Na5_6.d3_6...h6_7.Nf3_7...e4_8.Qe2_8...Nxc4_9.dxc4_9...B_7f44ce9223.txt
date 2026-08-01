@@ -1,0 +1,13 @@
+Two Knights Defence: Morphy Variation
+
+Brings the king to safety.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.d3 h6 7. Nf3 e4 8. Qe2 Nxc4 9. cxd4 Bc5 10. Nfd2 O-O
+
+10 | 11
+1 | Nb3 Bg4 | Qf1 Bb4+
+
+References

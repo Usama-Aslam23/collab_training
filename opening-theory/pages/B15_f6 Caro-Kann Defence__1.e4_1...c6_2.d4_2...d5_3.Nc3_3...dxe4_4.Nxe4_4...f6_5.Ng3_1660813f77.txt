@@ -1,0 +1,7 @@
+Caro-Kann f6
+
+This refutes the f6 line.
+
+Epilogue
+
+Ng3 is an interesting but important move that allows the e5 pawn push, but gains a huge lead in development after 5...e5 6. Nf3.

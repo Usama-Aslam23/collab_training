@@ -1,0 +1,13 @@
+Queen's Pawn Game
+
+2...f5
+
+Theory Table
+
+.
+
+1.d4 e6 2.Nf3 f5
+
+3 | 4
+Queen's Pawn Game | g3 Nf6
+Dutch | c4 Nf6 | to 2.c4 f5 3.Nf3

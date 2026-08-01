@@ -1,0 +1,14 @@
+Fried Liver Attack
+
+8. Nb4
+
+Defending d5 with tempo and preparing c6.  White can either sacrifice the rook with 9. a3, with unclear compensation, or defend c2 with 9. Bb3. White should be able to gain back some material and has a strong initiative, but is down a knight and black has survived the attack.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6. Nxf7 Kxf7 7. Qf3+ Ke6 8. Nc3 Ncb4
+
+9 | 10 | 11 | 12 | 13
+a3 Nxc2 | Kd1 Nxa1 | Nxd5 Kd7 | b4 c6 | Bb2 cxd5 | ∞
+Bb3 c6 | a3 Na6 | Nxd5 cxd5 | d4 | ∞

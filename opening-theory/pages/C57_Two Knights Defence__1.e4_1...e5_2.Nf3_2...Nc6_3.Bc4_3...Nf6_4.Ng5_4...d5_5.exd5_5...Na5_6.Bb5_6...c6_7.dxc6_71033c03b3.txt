@@ -1,0 +1,15 @@
+Two Knights Defence
+
+7. dxc6
+
+This inflicts isolated pawns on Black after the usual response 7...bxc6. 7...Nxc6 is playable but very rare as it does not gain a tempo on White's bishop.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.Bb5+
+
+7
+dxc6 bxc6
+
+References

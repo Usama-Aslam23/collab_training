@@ -1,0 +1,7 @@
+7. Bxb4
+
+White takes Black's dark-squared bishop. White's dark-squared bishop is now placed on a very active diagonal, cutting through d6, e7 and f8. Black should play 7...Qxe4+ to not be down a piece.
+
+Theory table
+
+See also

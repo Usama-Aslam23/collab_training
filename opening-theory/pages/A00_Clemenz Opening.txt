@@ -1,0 +1,12 @@
+1. h3 · Clemenz Opening
+
+This opening move achieves nothing in terms of development or control of the center. However, this can actually be used as an effective waiting move, though 1. Nf3 is clearly better. Also, if White knows a lot of theory for both sides, this can be useful. 1. h3 also blocks a possible …Bg4 by Black. This may be quite a playable opening despite being inferior to many other openings (like 1. e4, 1. d4, etc). Because it is inferior, and most players want to exploit their first move advantage, however small it may be, as White, this is rarely played. Transpositions are possible, albeit not usual. Black can now exploit the fact that White has wasted time by playing in the centre, or by gaining a slight lead in development.
+
+Black's responses
+
+- 1... e5 is a solid, sensible move, which places pressure on d4 and f4. Now the strange 2. a3?! is called the Global variation, and if 2... d5 is played after that, it transposes to the "creepy-crawly" formation of the Anderssen opening (1. a3). However, the best follow-up for White after 1... e5 is 2. c4, transposing into the King's English Variation of the English opening. 2. d4 can be tried too, transposing into a "reversed" Scandinavian defence, also playable.
+- 1... d5 is another fine move, with similar ideas to the previous one. This is best followed by 2. d4, 2. f4, or 2. c4, all moves that give White a portion of the centre. 2. b4 is unusual but interesting. Another interesting (though inferior) option is 2. g4?.
+- 1... f5 is not recommended, as White can play 2. d4, transposing into the Korchnoi attack of the Dutch defence (another way to try to exploit kingside weaknesses created by Black, but Black has enough resources to withstand it after 3. g4 [the original plan after h3, especially after 3... d5. Black gets at least their fair share of the chances, so White has to exploit the weaknesses later on in the game]). Nevertheless, it is playable as long as Black is careful.
+- 1... c5 is an unexplored option. It would lead to uncharted territory in the Sicilian defence after 2. e4.
+- 1... Nf6 is a good response. If White plays 2. d4 or 2. c4, the game could take upon a character typical of the King's Indian defence.
+- 1... Nc6 is an interesting option, simply developing a piece. This is probably playable as well.

@@ -1,0 +1,9 @@
+2. Nc3 · Queen's knight
+
+This move has very little independent value, as it transposes into different opening lines.
+
+After ' this will transpose into a proper French defence. White can then play 3. d4, transposing into the Paulsen variation, or 3. Nf3, going into the Two-knights variation'. 3. exd5 exd5 4. d4 is also possible, transposing into an exchange French. This is not that great for White however, since they usually want to defend the d4-pawn with c3 instead.
+
+Black can also deviate from the French defence by playing ', transposing into the Closed Sicilian' instead.
+
+Theory table

@@ -1,0 +1,49 @@
+2... b5?! · Anderssen Attack
+
+This ancient move from the romantic era was Adolf Anderssen’s favourite. Black tries to emulate an Evan’s gambit in reverse, but White can refute the risky gambit by acting early.
+
+White can snap up the pawn 3. Bxb5 and it's not transparent what Black is getting. Anderssen played both 3...f5 and 3...c6.
+
+After 3...f5, either 4. exf5 or 4. d4 seem pleasant for White. With the Bishop on b5, Black can't play Nc6 so there is no tempo gain if Qxd4, hence:
+- 4. exf5 Nf6 5. d4 exd4 6. Qxd4 and Nc6 isn't possible
+- 4. d4 exd4 5. Qxd4 and Nc6 still isn't possible.
+
+If Black meets 4. d4 with 4...fxe4?, then 5. Qh5+ g6 6. Qxe5+ and "Black can put the pieces back in the box."
+
+3...c6 can be met by 4. Ba4 or 4. Bc4 and the game resumes with Black being down a pawn, and it's up to them to prove an advantage.
+
+Theory table
+
+.
+
+1. e4 e5 2. Bc4 b5?!
+{| cellspacing="0" cellpadding="4"
+!
+! style="text-align: left" |3
+! style="text-align: left" |4
+! style="text-align: left" |5
+! style="text-align: left" |6
+! style="text-align: left" |7
+! style="text-align: left" |8
+! style="text-align: left" |9
+! style="text-align: left"
+-
+!
+Bxb5c6 ||Ba4!Nf6 ||Nc3Bc5 ||Nf3d6 ||O-OO-O || |
+±
+-
+...... ||...... ||d3d5 ||exd5Bg4 ||Ne2  || |
+±
+-
+...... ||Be2Nf6 ||Nf3d5 ||O-ONxe4 ||d3Nf6 ||Nxe5Bd6 ||d4 
+±
+-
+!Thorold gambit
+...f5 || d4exd4 || Qxd4a6 || Ba4Nc6 || || |
+±
+-
+...... || ...fxe4?? || Qh5+g6 || Qxe5+  || || |
+-
+...... || exf5Nf6 || d4exd4 || Qxd4 || || |
+±
+}

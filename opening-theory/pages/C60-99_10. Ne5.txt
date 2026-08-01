@@ -1,0 +1,3 @@
+Black needs to defend against the check while keeping the knight on f6 to deny the White queen access to h5.
+
+10...c6 is a sensible move that leaves two White pieces hanging.

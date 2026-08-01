@@ -1,0 +1,5 @@
+Queen’s Gambit Declined, Blackburne Variation, Main Line
+
+7...Bxc5
+
+Black recaptures the pawn. Now White can play the unambitious 8. cxd5 and saddle black with an isolani, or continue going down the rabbit hole with the mainline 8. Qc2, where the queen points towards the black kingside. It should be noted that 8. a3 transposes into the mainline.

@@ -1,0 +1,5 @@
+Polugaevsky Variation
+
+Moves: 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 e6 7. f4 b5 8. e5 dxe5 9. fxe5 Qc7 10. exf6 Qe5+ 11. Be2 Qxg5 12. 0-0 Qe5 13. Kh1
+
+Now the only move seems to be 13...Ra7 but after 14 Nf3! Qxf6 15 Ne4, Black's position seems to be collapsing.

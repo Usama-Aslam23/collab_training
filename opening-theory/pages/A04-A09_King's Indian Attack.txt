@@ -1,0 +1,15 @@
+King's Indian Attack
+
+2. g3
+
+A sound, but very unambitious opening move where white almost certainly intends to fianchetto his bishop and enable castling.  Black has the choice to continue to mirror white's move once more with g6 or begin a more aggressive attempt to control the center.
+
+Theory table
+
+.
+
+1. Nf3 Nf6 2.g3
+
+2 | 3 | 4 | 5 | 6
+g3 d5 | Bg2 c6 | O-O Bg4 | d3 Nbd7 | Nbd2 e5 | =
+g3 g6 | Bg2 Bg7 | O-O O-O | d3 d5 | Nbd2 Nc6 | =

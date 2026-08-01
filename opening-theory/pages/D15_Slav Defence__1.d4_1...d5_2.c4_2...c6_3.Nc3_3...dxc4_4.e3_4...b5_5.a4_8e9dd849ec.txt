@@ -1,0 +1,5 @@
+5.a4
+
+This move tries to attack Black's queenside and lure it to it's doom. b4 is almost universally played after this, as if Qa5, the queen is exposed. b4 tries to boot the knight into oblivion and disrupt White's queenside.
+
+Theory table

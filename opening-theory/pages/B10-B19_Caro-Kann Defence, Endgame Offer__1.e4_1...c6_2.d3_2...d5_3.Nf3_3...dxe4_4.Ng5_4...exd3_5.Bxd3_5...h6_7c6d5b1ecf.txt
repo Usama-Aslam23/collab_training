@@ -1,0 +1,15 @@
+5...h6?? - Caro-Kann Defence, Endgame Offer
+
+Black fails to consider that 6. Nf7! is a valid fork on the Black queen and rook. Furthermore, the g6 square is no longer protected and White gains checkmate threats with their bishop and queen.
+
+Theory table
+
+.
+- 1.e4 c6 2.d3 d5 3. Nf3 dxe4 4. Ng5 dxe3 5. Bxe3 h6
+
+.. d5
+.. e5
+.. g6
+.. d6
+
+References

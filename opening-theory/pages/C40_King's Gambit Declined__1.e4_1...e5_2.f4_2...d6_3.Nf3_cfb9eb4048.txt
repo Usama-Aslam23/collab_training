@@ -1,0 +1,30 @@
+King's Gambit Declined
+
+3. Nf3
+
+White develops their knight to its most active square.
+
+Theory table
+
+{
+!
+!3
+!4
+!
+-
+!King's Gambit Accepted: Fischer Defence
+...
+exf4
+d4
+g5
+=
+-
+!
+...
+Nc6
+Bc4
+Nf6
+=
+-
+!
+}

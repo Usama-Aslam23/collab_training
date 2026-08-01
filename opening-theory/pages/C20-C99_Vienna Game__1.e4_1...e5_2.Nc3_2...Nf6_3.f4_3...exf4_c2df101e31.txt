@@ -1,0 +1,14 @@
+Vienna Game
+
+Black's move is a mistake. White should now play , forcing Ng8 (4...Qe7 solves nothing because of 5. Qe2).
+
+Theory table
+
+.
+
+1. e4 e5 2. Nc3 Nf6 3. f4 exf4
+
+4
+e5 - | +/-
+
+References

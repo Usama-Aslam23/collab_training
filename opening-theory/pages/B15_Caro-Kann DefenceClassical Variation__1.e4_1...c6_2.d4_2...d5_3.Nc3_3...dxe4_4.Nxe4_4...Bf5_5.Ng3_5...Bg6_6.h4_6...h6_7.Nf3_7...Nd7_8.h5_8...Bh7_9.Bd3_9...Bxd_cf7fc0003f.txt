@@ -1,0 +1,15 @@
+Caro-Kann Defence:Classical Variation
+
+This line aims to avoid the main one 11...Ngf6 12.O-O Be7 12.Kb1 O-O 13.Ne2, when White and Black castle on the opposite side. Black will likely queenside castle on the next move.
+
+Nevertheless, White still can continue with the idea by playing 12.O-O.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4 h6 7. Nf3 Nd7 8. h5 Bh7 9. Bd3 Bxd3 10. Qxd3 e6 11. Bd2 Qc7
+
+12
+O-O-O
+O-O

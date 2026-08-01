@@ -1,0 +1,14 @@
+Shereshevsky Variation
+
+5. Nh3
+
+White plans on putting his knight on f4, to prevent d5 by black. Additionally, he'll fianchetto his dark squared bishop to b2.
+
+Theory table
+
+1. d4 Nf6 2.c4 e5 3.dxe5 Ng4 4.e3 Nxe5 5.Nh3
+
+6 | 7 | 8 | 9
+... d6 | Nf4 g6 | Nc3 Bg7 | Be2 O-O | =
+... d5 | cxd5 Bxh3 | gxh3 Bb4+ | Nc3 O-O | =
+... Bb4+ | Bd2 Bxd2 | Qxd2 d6 | Nf4 O-O | +=

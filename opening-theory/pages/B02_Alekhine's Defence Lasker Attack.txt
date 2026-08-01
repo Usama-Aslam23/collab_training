@@ -1,0 +1,12 @@
+Alekhine's Defence: Lasker Attack
+
+Theory table
+
+.
+
+'1.e4 Nf6 2.e5 Nd5 3.c4 Nb6 4.c5'
+
+4
+... Nd5 | =
+
+References

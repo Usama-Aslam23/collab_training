@@ -46,7 +46,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--patience", type=int, default=3)
     p.add_argument("--scheduler", type=str, default="plateau", choices=["none", "plateau"])
     p.add_argument("--sample-limit", type=int, default=None)
-    p.add_argument("--num-workers", type=int, default=None)
+    p.add_argument("--num-workers", type=int, default=0)
     p.add_argument("--pin-memory", action="store_true", dest="pin_memory", default=None)
     p.add_argument("--no-pin-memory", action="store_false", dest="pin_memory")
     p.add_argument("--persistent-workers", action="store_true", dest="persistent_workers", default=None)
@@ -65,8 +65,11 @@ def main() -> None:
         print("Using --precomputed-dir; --data ignored.")
     torch.manual_seed(args.seed)
 
-    num_workers = args.num_workers if args.num_workers is not None else (4 if use_precomputed else 0)
-    pin_memory = args.pin_memory if args.pin_memory is not None else torch.cuda.is_available()
+    # Colab RAM safety: for precomputed shards, too many workers can OOM because each worker loads shards.
+    # Start with 0-2 workers; increase if you have plenty of RAM.
+    num_workers = args.num_workers
+    # Colab stability: default pin_memory=False unless explicitly enabled
+    pin_memory = bool(args.pin_memory) if args.pin_memory is not None else False
     persistent_workers = args.persistent_workers if args.persistent_workers is not None else (num_workers > 0)
 
     t_start = time.time()
@@ -96,7 +99,13 @@ def main() -> None:
 
     t0 = time.time()
     print(f"[3/{total_stages}] DataLoaders (num_workers={num_workers})...")
-    sampler = make_weighted_sampler(train_ds) if args.use_sampler else None
+    if use_precomputed and args.use_sampler:
+        raise ValueError(
+            "--use-sampler is disabled for --precomputed-dir runs on large datasets. "
+            "Computing make_weighted_sampler() requires scanning all samples and is too expensive. "
+            "Use pos_weight (already enabled) and consider smaller subsets for sampling experiments."
+        )
+    sampler = make_weighted_sampler(train_ds) if (args.use_sampler and not use_precomputed) else None
     train_loader = DataLoader(train_ds, batch_size=args.batch_size, shuffle=(sampler is None), sampler=sampler, num_workers=num_workers, pin_memory=pin_memory, persistent_workers=persistent_workers if num_workers > 0 else False)
     val_loader = DataLoader(val_ds, batch_size=args.batch_size, shuffle=False, num_workers=num_workers, pin_memory=pin_memory, persistent_workers=persistent_workers if num_workers > 0 else False)
     print(f"  done in {time.time() - t0:.1f}s")

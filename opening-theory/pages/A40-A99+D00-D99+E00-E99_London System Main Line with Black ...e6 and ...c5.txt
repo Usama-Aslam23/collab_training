@@ -1,0 +1,14 @@
+London System Main Line with Black ...e6 and ...c5
+
+In the London System, following the moves 1. d4 Nf6 2. Bf4 e6 3. e3 d5 4. Nd2, White's strategy emphasizes proactive queenside development for defensive purposes and capitalizes on the activity of the dark-squared bishop to press for an advantage. White's strategy is based on the following core principles:
+
+- Queenside Development for Defense: By proactively developing pieces on the queenside, White ensures a robust defense of the b2 pawn. This pawn often becomes vulnerable to attacks, especially when Black aims for ...Qb6, putting direct pressure on it.
+- Leveraging the Active Bishop: The placement of the dark-squared bishop on f4 grants White a dynamic piece that can exert influence across the board. Its active positioning enhances White's prospects in both the middlegame and the endgame.
+- Counteracting the Queen’s Gambit Declined Approach: While Black can attempt to adopt the structure and plans of the Queen's Gambit Declined, this often turns favorable for White. With the dark-squared bishop already actively placed outside the pawn chain, White generally retains a minor advantage, especially as the game transitions into endgame scenarios.
+
+Theory table
+
+.
+1. d4 d5 2. Bf4 Nf6 3. e3 e6 4. Nd2
+4
+Main line with e6 | ... c5 | =

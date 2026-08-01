@@ -1,0 +1,10 @@
+Black captures the b4 pawn, deflecting it from the defence of d4. White will now play d4.
+
+Theory table
+
+.
+
+1. e4 c5 2. Nf3 Nc6 3. b4
+
+4 | 5 | 6 | 7
+d4 d5 | exd5 Qxd5 | c4 bxc4 | Nxc3 Qa5 | =

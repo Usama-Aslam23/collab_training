@@ -1,0 +1,5 @@
+Evans Gambit Declined: Hirschbach Variation
+
+7...Qxg2!
+
+Black's queen captures the pawn on g2 and attacks the white rook on h1. White will want to save their rook, so they will almost always play  (8. Ke2?? allows the queen on d1 to defend the rook but after 8...Qxe4+! White's king is forced to f1 where the queen can no longer see the rook)

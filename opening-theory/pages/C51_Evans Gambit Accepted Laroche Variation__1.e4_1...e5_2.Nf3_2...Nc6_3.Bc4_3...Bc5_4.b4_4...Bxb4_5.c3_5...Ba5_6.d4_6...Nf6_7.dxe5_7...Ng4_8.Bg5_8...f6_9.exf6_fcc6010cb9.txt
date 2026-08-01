@@ -1,0 +1,3 @@
+9. exf6
+
+White takes the pawn on f6. As 9...Nxf6? loses the knight after 10. e5!, Black should play .

@@ -1,0 +1,15 @@
+French Defence: Advance Variation, Euwe Variation
+
+With 5...Bd7, Black enters the Euwe Variation. This move is less committal than the main line 5...Qb6, as it allows Black to reserve the option of where to place their Queen. In some lines, Black may prefer an eventual ...Qc7, adding pressure to e5. This move also prepares Black's thematically weak light-square Bishop for a possible escape to b5 or a4.
+
+Theory Table
+
+.
+
+1.e4 e6 2.d4 d5 3.e5 c5 4. c3 Nc6 5. Nf3 Bd7
+
+6.
+1 | Be2 ...
+2 | a3 ...
+
+References

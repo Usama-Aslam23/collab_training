@@ -1,0 +1,15 @@
+5.Ngf6??
+
+This move looks like simple development, yet black is now doomed to a mate in 1. Can you see it?. This trap has ensnared countless amateurs.
+Much better is 5...Ndf6.
+
+Theory table
+
+{
+-
+!Caro-Kann defence
+Ngf6??
+Ne6#
+}
+
+References

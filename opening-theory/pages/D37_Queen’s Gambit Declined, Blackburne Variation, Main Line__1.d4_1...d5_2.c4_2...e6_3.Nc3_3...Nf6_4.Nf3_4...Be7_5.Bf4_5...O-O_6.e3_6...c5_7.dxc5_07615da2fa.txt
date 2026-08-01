@@ -1,0 +1,5 @@
+Queen’s Gambit Declined, Blackburne Variation, Main Line
+
+7. dxc5
+
+White captures the c-pawn with 7. dxc5, forcing the black bishop on e7 to waste a tempo with 7...Bxc5. Note that 7...dxc4 leads to a favorable endgame for white after 8. Bxc4 Qxd1+ 9. Rxd1, where white enjoys more active pieces.

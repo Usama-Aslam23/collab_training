@@ -1,0 +1,20 @@
+3.exd6
+
+After this, Black's only sensible move is Bxd6, developing with a threat. However, Nf6, the Langheld Gambit has also been tried with similar ideas to the mainline but with a Queen on c7 instead of a pawn.
+
+Theory table
+
+{
++
+!3
+!4
+!
+-
+...
+Bxd6
+Nf3
+g5
+-
+...
+Nf6!?
+}

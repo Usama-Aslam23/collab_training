@@ -1,0 +1,24 @@
+Queen's Indian Accelerated
+
+3. Nf3
+
+White develops their knight to the most active square.
+
+Theory table
+
+{
+!
+!3
+!
+-
+!
+...
+Bb7
+=
+-
+!Queen's Indian Defence
+(by transposition)
+...
+e6
+=
+}

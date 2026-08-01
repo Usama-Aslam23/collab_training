@@ -1,0 +1,10 @@
+7. Qg4
+
+By playing 7. Qg4, White immediately attacks Black's unprotected g7 pawn.
+Now it's Black's choice whether they want to defend the pawn, e.g. by playing ' or ', or whether they're
+going to sacrifice the g7-Pawn and prepare some counterplay on the queenside instead. For this purpose
+Black can try ', the Poisoned Pawn variation. This variation can also be transposed into via '.
+
+Theory table
+
+References

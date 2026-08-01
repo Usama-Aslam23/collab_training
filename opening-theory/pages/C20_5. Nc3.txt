@@ -1,0 +1,22 @@
+Parham Attack
+
+5. Nc3
+
+Moving the knight to c3 seems natural, since it develops the knight and prevents Black's d-pawn advance. However, this move can be considered a mistake. This is because Black can gain a tempo by playing Nd4!, moving to an outpost which threatens to win the queen while also threatening to fork white’s pieces at the same time.
+
+Theory table
+
+{
+!
+!5
+!6
+!7
+!
+-
+Main Line
+Nc3?
+Nd4!
+Qd1
+Bg7
+-/+
+}

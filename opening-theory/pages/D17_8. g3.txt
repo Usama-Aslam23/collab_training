@@ -1,0 +1,5 @@
+8. g3
+
+This move prepares to develop both bishops; the dark-squared bishop to f4 and the light-squared bishop to g2. This move doesn't deter Black from playing '' which has been prepared with Black's previous moves.
+
+Theory table

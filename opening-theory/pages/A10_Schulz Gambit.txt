@@ -1,0 +1,15 @@
+English Opening: Schulz Gambit
+
+White has a choice between protecting or ignoring the pawn.
+
+Theory table
+
+.
+
+1.c4 d5 2.cxd5 Nf6
+
+3 | 4 | 5 | 6
+Anglo-Indian Defence | Nf3 Nxd5 | d4 g6 | e4 Nb6 | h3 Bg7 | +=
+e4 c6 | dxc6 Nxc6 | Nc3 e5 | Bb5 Bc5 | =
+
+References

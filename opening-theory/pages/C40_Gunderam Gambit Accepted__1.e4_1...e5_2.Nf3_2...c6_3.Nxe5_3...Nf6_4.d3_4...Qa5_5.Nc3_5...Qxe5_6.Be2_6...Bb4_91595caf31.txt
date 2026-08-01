@@ -1,0 +1,15 @@
+__NOTOC__
+
+King's Knight Opening: Gunderam Gambit, Bishop Attack
+
+6...Bb4
+
+This is very good for black as it pins the knight and threatens to exchange it to ruin white's pawn structure.
+
+White now has:
+
+- '' Unpin Variation
+
+- '' Main Line
+
+The Main Line (7. O-O) is better as it unpins the knight and moves the king to safety.

@@ -1,0 +1,23 @@
+7...c5
+
+This pawn lever also tries to attack the center. Since the center is potentially opening, white is well advised to move his king out of danger with 8.Ne2 followed by O-O.
+
+Theory table
+
+{
++
+!7
+!8
+!9
+!
+-
+Ne2
+O-O
+O-O
+Nc6
+Be3
+Qc7
+=
+-
+-
+}

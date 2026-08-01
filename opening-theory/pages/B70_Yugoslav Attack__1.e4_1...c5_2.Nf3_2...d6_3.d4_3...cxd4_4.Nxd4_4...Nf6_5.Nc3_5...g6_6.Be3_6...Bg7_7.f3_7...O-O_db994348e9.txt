@@ -1,0 +1,34 @@
+Sicilian Defense, Dragon Variation, Yugoslav Attack
+
+The Yugoslav Attack continues with 7...O-O. In the Yugoslav, Black castles kingside while White castles queenside, leading to an opposite-side-castling game where speed is important. Black often pushes on the queenside with a5 and b5 and continues advancing those pawns, while White plays g4 and h4 and continues advancing those pawns. The fianchettoed bishop on g7 is a key piece in Black's attack on the queenside and what makes the Dragon the Dragon.
+
+White's most popular continuation is 8. Qd2, preparing for a queenside castle.
+
+Second is 8. Bc4, which often transposes to the main line.
+
+Theory Table
+
+{| class="wikitable"
++
+8
+9
+10
+-
+Main Line (towards Old Line)
+Qd2
+Nc6
+Bc4
+Bd7
+O-O-O
+Rc8
+∞
+-
+Panov Variation
+...
+...
+g4
+Be6
+O-O-O
+Nxd4
+∞
+}

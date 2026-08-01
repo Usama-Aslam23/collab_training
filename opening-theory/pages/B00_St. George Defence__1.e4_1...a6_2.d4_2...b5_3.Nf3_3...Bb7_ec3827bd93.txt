@@ -1,0 +1,14 @@
+St. George Defence
+
+The pawn is under attack. Nc3 is impossible, so the only good move is .
+
+Theory table
+
+.
+
+'1.e4 a6 2.d4 b5 3.Nf3 Bb7'
+
+4
+Main line | Bd3 - | =
+
+References

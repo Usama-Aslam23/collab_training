@@ -1,0 +1,7 @@
+5. Bf4 · Harrwitz Attack
+
+White develops the bishop to f4. This just looks like a standard developing move, but it is extremely aggressive. With the bishop on f4 instead of g5, White avoids piece exchanges, and often castles queenside while Black castles kingside, leading to sharp opposite-side castling positions.
+
+Black has nothing better to do than castle.
+
+Theory table

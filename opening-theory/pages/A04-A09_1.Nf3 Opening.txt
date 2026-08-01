@@ -1,0 +1,24 @@
+1.Nf3 Opening
+
+1...d5
+
+Black stakes a claim to the center. White has many options now and as so often with 1.Nf3 many transpositions. 2. g3, 2. d4, 2. c4 (Réti), 2. d3, 2. b3, 2. e3, and even 2. b4!? are sensible moves.
+
+White can also try the Tennison Gambit with 2. e4?!, usually reached with 1. e4 d5 2. Nf3?!, but it's considered dubious with best play.
+
+Statistics
+
+33% white wins, 45% draws, 23% black wins, for an overall score of 55.5% for white.
+
+Theory table
+
+.
+
+1.Nf3 d5
+
+2 | 3 | 4 | 5 | 6 | Evaluation
+King's Indian Attack | g3 Nf6 | Bg2 c6 | O-O Bg4 | d3 Nbd7 | Nbd2 e5 | =
+Reti Opening | c4 d4 | e3 c5 | b4 dxe3 | fxe3 cxb4 | d4 Nf6 | ∞
+Queen's Gambit | d4 e6 | c4 Nf6 | Nc3 dxc4 | e4 Bb4 | Bxc4 Nxe4 | = (Queen's Gambit Mainline)
+
+References

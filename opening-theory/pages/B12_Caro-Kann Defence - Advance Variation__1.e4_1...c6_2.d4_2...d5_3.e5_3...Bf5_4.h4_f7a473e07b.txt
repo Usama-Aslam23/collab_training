@@ -1,0 +1,19 @@
+Caro-Kann Defence - Advance Variation, Tal Variation
+
+White gains space on the kingside. Unlike in other variations of the Advance Caro-Kann, Black cannot play 4...e6 immediately, as 5. g4 would trap the bishop.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.e5 Bf5 4.h4
+
+4
+h5
+h6
+Qb6
+c5
+Na6
+a6
+Qd7
+f6

@@ -1,0 +1,5 @@
+Queen’s Gambit Declined, Blackburne Variation, Main Line
+
+9. a3
+
+This move is important to control the b4 square and support b2-b4. Black is forced to play 9...Qa5, which prevents b4 by pinning the a3 pawn to the rook and pins the c3 knight to the king. This also supports ...Nb4.

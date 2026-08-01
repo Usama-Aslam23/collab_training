@@ -1,0 +1,18 @@
+Queen's Indian Defence
+
+The Queen's Indian Defence is a popular and fairly modern opening whereby black quickly develops his queenside bishop, either by fianchettoing it on b7 to contest the long diagonal, or on a6 to put pressure on white's c-pawn.
+
+It has been employed regularly by a number of top players including former world champions like  Anatoly Karpov and Viswanathan Anand.
+
+Theory table
+
+1. d4 Nf6 2. c4 e6 3. Nf3 b6
+
+4 | 5 | 6
+Petrosian Variation | a3 Ba6 | Qc2 Bb7 | Nc3 c5 | =
+Romanishin Variation | g3 Ba6 | b3 Bb4+ | Bd2 Be7 | =
+Nc3 Bb7 | Bg5 h6 | Bh4 Bb4 | ∞
+e3 Bb7 | Bd3 Be7 | O-O O-O | =
+Miles Variation (London System) | Bf4 | =
+
+References

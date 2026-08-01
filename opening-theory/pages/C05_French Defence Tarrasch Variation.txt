@@ -1,0 +1,13 @@
+French Defence: Tarrasch Variation / 3....Nf6
+
+Here the only good way for White to defend their d4-Pawn is 6. c3. Note that 6.dxc5? blunders the pawn on e5.
+
+Theory table
+
+.
+
+1.e4 e6 2.d4 d5 3.Nd2 Nf6 4.e5 Nfd7 5.Bd3 c5
+6
+Main line | 6. c3 | =
+
+References

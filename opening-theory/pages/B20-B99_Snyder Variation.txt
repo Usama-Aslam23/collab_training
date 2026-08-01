@@ -1,0 +1,17 @@
+Snyder Variation
+
+This opening is an interesting variation of the Sicilian. The idea is to fianchetto the dark-squared bishop on b2. The main continuation is  although many moves are possible.
+
+Theory table
+
+.
+
+1.e4 c5 2.b3
+
+2
+... Nc6 | =
+... d6 | =
+... b6 | =
+... Nf6 | =
+... e6 | =
+... g6 | +/=

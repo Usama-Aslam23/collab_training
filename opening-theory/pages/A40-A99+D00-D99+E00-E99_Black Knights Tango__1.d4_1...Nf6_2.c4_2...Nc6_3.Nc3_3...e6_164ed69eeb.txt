@@ -1,0 +1,15 @@
+Black Knights Tango
+
+3...e6
+
+Opening the diagional for the Black Bishop to develop and supporting d5.
+
+Theory table
+
+.
+
+1. d4 Nf6 2. c4 Nc6 3. Nc3 e6
+
+4 | 5 | 6
+e4 Bb4 | f3 d5 | cxd5 exd5 | ∞
+Nf3 Bb4 | Qc2 d6 | Bd2 O-O | ∞

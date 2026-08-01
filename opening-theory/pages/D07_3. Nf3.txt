@@ -1,0 +1,9 @@
+3. Nf3
+
+White opts to defend the d-pawn. Black should respond by developing actively and posing practical problems for White.
+
+'' is the main line from this position. Usually this move wouldn't be very effective with White's e-pawn still on e2, but White can't respond with the usual Ne5 because Black controls that square with their own knight. White should therefore respond with either 4. Nc3 or 4. cxd5 instead.
+
+' is the slightly more esoteric Lazard gambit'. Ideas in this line are very similar to the Albin countergambit, with slight differences due to the knights on f3 and c6.
+
+Theory table

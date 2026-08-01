@@ -1,0 +1,10 @@
+3. Kf2?? · Tumbleweed gambit
+
+A joke continuation. Rather than provide for their king's defence, White moves it to a more vulnerable square, where it can be attacked by ...Qh4+ or ...Bc5+.
+
+Theory table
+
+1.e4 e5 2.f4 exf4 3. Kf2?
+
+3 | 4 | 5
+Tumbleweed | ... Qh4+! | g3 fxg3+ | Kg2 Qxe4+ | -/+

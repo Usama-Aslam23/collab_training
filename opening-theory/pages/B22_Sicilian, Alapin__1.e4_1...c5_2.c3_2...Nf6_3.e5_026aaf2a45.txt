@@ -1,0 +1,22 @@
+Sicilian, Alapin
+
+3. e5
+
+White’s move attacks the knight, and continues to push the centre. It forces Black to move their piece twice in the opening development, and removes the threat of Ng4 placement later in the opening.
+
+The main line of 3...Nd5 is rather forced, as 3...Ng8? is quite passive whilst 3...Ne4?? 4.d3! traps the knight.
+
+The other moves of Ng4 or Nh5 lead to immediate capture by the queen.
+
+Theory table
+
+.
+
+- 1.e4 c5 2.c3 Nf6 3.e5
+
+3 | 4 | 5
+Sicilian, Alapin | ... Nd5 | d4
+... Ng8 | d4
+... Ne4?? | f3 | +-
+
+- Modern Chess Openings: MCO-14. 1999. Nick de Firmian, Walter Korn. .

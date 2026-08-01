@@ -1,0 +1,17 @@
+3...Qh4+
+
+This simple move forks the king and the d4-pawn. Black will now regain his pawn with the advantage.
+
+Theory table
+
+{
++
+!4
+!
+-
+g3
+Qxd4
+-/+
+}
+
+References

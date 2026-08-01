@@ -1,0 +1,9 @@
+9...Bg6
+
+Black prevents e4 tactically. By retreating the bishop, 10. e4? is no longer played with tempo and in response Black plays 10...Bxc3! 11. bxc3 Nxe4 .
+
+Instead, White should chase Black's light-squared bishop with ''.
+
+Some players have played 10. Rd1?! in this position, since this move is played anyways. But this is inaccurate, because 10...Nbd7 now prevents the knight from jumping to e5 and trading off the bishop. While chess engines evaluate 10. Rd1 as approximately equal, Black outperforms White in practice.
+
+Theory table

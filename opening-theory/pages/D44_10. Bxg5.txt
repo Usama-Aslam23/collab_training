@@ -1,0 +1,7 @@
+10. Bxg5
+
+White recaptures the pawn, reestablishing the pin on the knight. Black can't avoid White gaining his piece back and should continue development. '' is the usual reply, representing the starting point of the Botvinnik variation.
+
+'' is another option, although it leads to many trades resulting in a very simplified position, which usually isn't the goal of players going into the Botvinnik.
+
+Theory table

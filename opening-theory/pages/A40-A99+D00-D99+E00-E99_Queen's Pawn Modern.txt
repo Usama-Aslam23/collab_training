@@ -1,0 +1,21 @@
+Queen's Pawn Opening: Modern Defence
+
+1...g6
+
+The Modern Defence is a solid, if not offbeat, response to White's 1. d4. Black gives up the centre in exchange for slower development on the kingside. White's most common reply is 2. e4, and Black usually responds with 3...Bg7 attacking the pawn and aiming at the d4-square.
+
+White's options are many. Here are the 2 most popular:
+- 2. e4 - Pirc (Robatsch) or Modern transposition
+- 2. c4 - Heading for various queen's pawn games (e.g. KID, OID, QGD)
+
+Theory table
+
+.
+
+1. d4 g6
+
+2 | 3 | 4 | 5
+Pirc Defence | e4 ... | See | 1. e4 | g6 | 2. d4 | =
+c4 Bg7 | Nc3 d6 | Nf3 Nd7 | g3 e5 | Bg2 Ne7 | =
+Beefeater defence | ... ... | ... c5 | d5 Bxc3+ | bxc3 f5 | =
+Queen's Pawn Modern | Nf3 | =

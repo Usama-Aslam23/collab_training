@@ -1,0 +1,28 @@
+2...f4 · Coca-Cola Gambit
+
+The Coca-Cola gambit is a highly unorthodox and aggressive "meme" chess opening
+
+After 2...gxf4 some theory has been developed⸺3.d4 e5 4.h4 d6 5. dxe5 dxe5 6. Qxd8+ Kxd8 7. g5 h6 8. Bg2 Nc6 9. e3 Bg4 10. c3 hxg5 11. hxg5 Rxh1 12. Bxh1 Nge7 13. exf4 Ng6 14. fxe5 Bc5 15. Kf1 is the so-called "main line".
+
+2...f5?! continues the chaos with the Pepsi Countergambit.
+
+History
+
+The origins of the name "Coca-Cola Gambit" are uncertain, with the first known online references to its name being a German forum post from 2008 by user Latvian Gambit and a chess.com forum post from September 2008.
+
+It has featured in numerous Youtube videos, such as as Anish Giri's 2020 video "They made me play the worst gambit ever"  and Fischy Stream's "Weirdest Chess Openings Explained", which gained over 600,000 views
+
+Theory table
+
+{| cellpadding="4" cellspacing="0" border="0"
+!1. g4 g5 2. f4
+-
+!
+! align="left" |2
+Eval
+-
+! align="right" |Pepsi Countergambit
+...
+f5?
++/-
+}

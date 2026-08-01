@@ -1,0 +1,13 @@
+Two Knights Defence: Morphy Variation
+
+Retreats the vulnerable knight to avoid capture after Black escapes the pin by castling.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.d3 h6 7. Nf3 e4 8. Qe2 Nxc4 9. cxd4 Bc5
+
+10 | 11
+1 | Nfd2 O-O | Nb3 Bg4
+
+References

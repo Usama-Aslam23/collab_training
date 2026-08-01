@@ -1,0 +1,17 @@
+Caro-Kann Defence - Advance Variation
+
+A sounder response than 4. Bd3, though less ambitious than 4. Nc3, 4. Nf3 was popularized by English Grandmaster Nigel Short.
+
+It is almost always met with 4...e6, with black aiming ultimately to play c5.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.e5 Bf5
+
+4
+e6
+h6
+Bg4
+Nd7

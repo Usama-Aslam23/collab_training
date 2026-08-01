@@ -1,0 +1,7 @@
+6...e6
+
+Black prepares to develop the dark-squared bishop to the b4-square, which was weakened by White's move 5. a4.
+
+White can now simply recapture the c-pawn with ''.
+
+Theory table

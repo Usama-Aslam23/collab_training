@@ -1,0 +1,12 @@
+Caro-Kann Defence - Advance Variation
+
+Debuted by Karpov against Anand in Tilburg in 1991, the game ended in defeat for Karpov, and 5...a6 has not been attempted in serious play again.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.e5 Bf5 4.Nf3 e6 5.Be2 a6
+
+6
+O-O

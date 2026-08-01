@@ -1,0 +1,9 @@
+5...c5
+
+Black strikes back at the center, potentially leaving White with an isolated queen's pawn after ...cxd4.
+
+White's main option is '', getting their king out of the center.
+
+An alternative is ', the Furman variation'. This supports the advance of the e-pawn and enables dxc5 without trading the queens.
+
+Theory table

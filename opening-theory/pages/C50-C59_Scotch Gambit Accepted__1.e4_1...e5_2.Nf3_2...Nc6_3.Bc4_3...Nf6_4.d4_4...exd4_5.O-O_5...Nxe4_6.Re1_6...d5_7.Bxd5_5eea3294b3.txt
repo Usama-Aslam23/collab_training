@@ -1,0 +1,29 @@
+Scotch Gambit Accepted
+
+7. Bxd5!!
+
+White plays the astounding Bxd5!! which seems to blunder a bishop. However, after Qxd5, Nc3! takes advantage of the two heavy piece pins and wins back the piece with a fork.
+
+The only (natural) followup is 7...Qxd5.
+
+Theory table
+
+.
+
+- 1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4.d4 exd4 5. O-O Nxe4 6. Re1 d5 7. Bxd5
+
+{| border="0" cellspacing="0" cellpadding="4"
+!
+! align="left" |7
+! align="left" |8
+!9
+-
+! align="right" |Main Line
+...
+Qxd5
+Nc3
+Qa5
+Nxe4
+Be6
+∞
+}

@@ -1,0 +1,26 @@
+6.Bxf7+!!
+
+This move is a crushing sacrifice. Black loses his queen whether he accepts it or declines it.
+
+Theory table
+
+{
+!6
+! 7
+! 8
+!
+-
+Kxf7
+Ne6
+Kxe6
+Qd5+
+Kf6
+Qf5#
+1-0
+-
+Kf8
+Ne6+
+Kxf7
+Nxd8+
++-
+}

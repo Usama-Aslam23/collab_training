@@ -1,0 +1,5 @@
+4...Bg3#
+
+This unexpected move checkmates the white king along the e1-h4 diagonal in a resounding fashion.
+
+1.f4 e5 2.fxe5 d6 3.exd6 Bxd6 4.h4?? Bg3#

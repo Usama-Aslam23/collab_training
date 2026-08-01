@@ -1,0 +1,18 @@
+5...Nxc3
+
+This is forced, as Nb6 and Nf6 lost time, and Nb4 lost to Qa4+ Nc6 d5. Now, Black appears to have improved White's center, but weakened the long diagonal when Black plays Bg7. Black will play ...Bg7 and ...c5 soon after.
+
+Theory table
+
+{
++
+!6
+!7
+!
+-
+bxc3
+Bg7
+Nf3
+c5
+=
+}

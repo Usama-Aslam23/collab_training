@@ -1,0 +1,5 @@
+Bishop's Opening: Classical Defence
+
+3...Qe7
+
+Black defends against mate by protecting the pawn on f7. 3...Qf6 could cause a few problems with Nc3 and Nd5 in the future. 3...Qe7 also leaves the f6-square free for the knight.

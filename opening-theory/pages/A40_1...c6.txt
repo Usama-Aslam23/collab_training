@@ -1,0 +1,17 @@
+1...c6
+
+1...c6 is a transpositional tool. Black gives White the option of changing their mind and playing an e4 opening instead.
+
+After 2. c4, Black can play 2...d5 and transpose into a Slav defence, as if they had played 1. d4 d5 2. c4 c6.
+
+With this move order, White has the option of 2. e4, where 2...d4 will transpose into a Caro-Kann, as if they had played 1. e4 c6 2. d4 d5.
+
+However, if White plays something else, like 2. Bf4, going for a Accelerated London-style set-up where Black might like to play ...c5 at some point, they may regret having given up a tempo on ...c6 now.
+
+Theory table
+
+1. d4 c6
+
+2 | 3 | 4 | 5 | 6 | 7
+Slav Defence | c4 d5 | Nf3 Nf6 | Nc3 dxc4 | a4 Bf5 | e3 e6 | Bxc4 Bb4 | =
+Caro-Kann Defence | e4 d5 | Nc3 dxe4 | Nxe4 Bf5 | Ng3 Bg6 | Nf3 Nd7 | h4 h6 | =

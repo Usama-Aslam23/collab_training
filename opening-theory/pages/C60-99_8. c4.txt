@@ -1,0 +1,3 @@
+8...Qd6 is necessary to preserve the attack on the White knight. It's true that Black could have played 7...Qd6 in one move, but the move 8.c4 is hopefully going to prove to be a concession by White.
+
+Horizontal queen moves like 8...Qg5 are inferior because the queen won't be hitting an undefended piece on b5 the way it would after 7...Qg5.

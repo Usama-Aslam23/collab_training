@@ -1,0 +1,9 @@
+White does not take the rook!
+
+The reason White does not take the rook
+
+Because the queen gets trapped in the corner after 13.Qxh8 Nf6, after which Black can leisurely play ...Rd8, move the bishop, and force White to trade queen for rook. That wouldn't be a disaster for White, who would have two rooks and two pawns for the queen, in fact it's quite possibly a winning advantage still. But White's rooks would be stuck in the corners, and the Black queen would be running around in the middle of the board, and accidents can happen.
+
+The move White plays instead
+
+Is the simple 13. Nb5, saving the knight and hitting c7.

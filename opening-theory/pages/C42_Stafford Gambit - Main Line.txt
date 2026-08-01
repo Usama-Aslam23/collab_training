@@ -1,0 +1,9 @@
+Stafford Gambit - Main Line
+
+7.Bxd8??
+
+The Stafford Gambit player's dream. White mistakenly accepts their queen sacrifice and now will be checkmated in 2 moves.
+
+Black checks with Bxf2 and after the White king moves up, Bg4 is Black's win.
+
+References

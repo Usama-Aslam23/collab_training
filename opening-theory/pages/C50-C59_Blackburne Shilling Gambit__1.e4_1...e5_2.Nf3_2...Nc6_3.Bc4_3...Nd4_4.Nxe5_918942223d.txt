@@ -1,0 +1,42 @@
+4. Nxe5?!
+
+This looks natural, but it is not a good move as there is a strong double attack! After Qg5!, White is in a lot of trouble and has to give up a piece to have a playable game. This is known as the Blackburne-Shilling gambit. After Qg5, both e5 and g2 are attacked by the queen.
+
+Theory table
+
+{| class="wikitable"
++
+!4
+!5
+!6
+!7
+!
+-
+...
+Qg5
+Bxf7
+Kd8
+Ng4
+Nh6
+∞
+-
+…
+…
+Nxf7??
+Qxg2
+Rf1
+Qxe4+
+Qe2
+Nxe2
+-/+
+-
+…
+…
+…
+…
+…
+…
+Be2??
+Nf3#
+0-1
+}

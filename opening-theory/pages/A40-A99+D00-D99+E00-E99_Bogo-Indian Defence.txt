@@ -1,0 +1,16 @@
+Bogo-Indian Defence
+
+Black plays Bb4+ and White must block against the check. If White plays Nc3, the opening transposes into a Nimzo-Indian Defence. If instead White decides to block the check with Bd2, the resulting complications are likely to cause an exchange of pieces. Positions tend to be roughly equal, with trades (and, consequently, draws) being very common.
+
+Theory table
+
+.
+
+1. d4 Nf6 2. c4 e6 3. Nf3 Bb4+
+
+4 | 5 | 6
+Bd2 Qe7 | g3 Nc6 | Nc3 Bxc3 | +=
+Nbd2 b6 | a3 Bxd2+ | Qxd2 O-O | =
+Nimzo-Indian Defence | Nc3 b6 | Qb3 c5 | a3 Ba5 | =
+
+References

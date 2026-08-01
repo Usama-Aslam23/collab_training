@@ -1,0 +1,15 @@
+Neo-Indian Attack
+
+The pinning of the f6 knight looks similar to the Torre Attack, but here White cannot force the doubling of pawns.
+
+Theory table
+
+.
+
+1. d4 Nf6 2. c4 e6 3.Bg5
+
+3 | 4 | 5 | 6
+Bg5 h6 | Bh4 c5 | d5 d6 | Nc3 Be7 | =
+... Bb4+ | Nd2 h6 | Bh4 c5 | a3 Bd2+ | =
+
+References

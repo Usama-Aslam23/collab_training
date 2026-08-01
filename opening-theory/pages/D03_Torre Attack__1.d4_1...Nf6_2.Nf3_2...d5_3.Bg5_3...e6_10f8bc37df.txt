@@ -1,0 +1,19 @@
+Torre Attack
+
+e6 is the most common response, and a solid, though perhaps insipid move. It does leave the knight pinned, and play into white's plans, leaving e5 as a prime destination for white's knight. Black's will almost certainly have to play Be7 at some point too.
+
+Theory table
+
+.
+
+1. d4 Nf6 2. Nf3 d5 3. Bg5 e6
+
+4
+c4
+e3
+Nbd2
+Nc3
+c3
+a3
+
+References

@@ -1,0 +1,29 @@
+Queen's Indian Accelerated
+
+2...b6
+
+Black prepares to fianchetto their c8 bishop.
+
+Theory table
+
+{
+!
+!3
+!
+-
+!
+Nc3
+Bb7
+=
+-
+!
+Nf3
+Bb7
+=
+-
+!Queen's Indian Defence
+(by transposition)
+...
+e6
+=
+}

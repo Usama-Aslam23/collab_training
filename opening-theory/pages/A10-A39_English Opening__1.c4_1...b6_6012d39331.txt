@@ -1,0 +1,16 @@
+English Opening
+
+1...b6
+
+A transposing move. See also English Defence.
+
+Theory table
+
+.
+
+1.c4 b6
+2 | 3 | 4
+English Defence | d4 e6 | =
+Nc3 Bb7 | e4 e6 | Nge2 c5 | =
+
+References

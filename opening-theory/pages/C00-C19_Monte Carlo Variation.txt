@@ -1,0 +1,17 @@
+Monte Carlo Variation
+
+By playing 4.c4, White gains some space at the expense of not being able to defend the d-pawn. This move also tries to destabilize the d5 pawn, and open up a line for the bishop.
+
+Common responses by Black include Nf6 which guards the pawn and develops a knight, c6 also guarding the pawn, just taking the c4 pawn with dxc4, or Bb4+ to gain a tempo on the white king and develop a bishop.
+
+Theory table
+
+.
+
+1.e4 e6 2.d4 d5 3.exd5 exd5 4.c4
+4 | 5
+c4 Nf6 | Nc3 Be7 | =
+... c6 | Nc3 Nf3 | =
+... Bb4+ | Nc3 Ne7 | =
+
+References

@@ -1,0 +1,13 @@
+Italian Gambit: Knight Capture
+
+5... Qe7
+
+Black removed their queen from a potential fork on f7, attacked the knight on e5 and the e4 pawn behind it.
+
+Theory table
+
+.
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.d4 Nxd4 5.Nxe5 Qe7
+
+References

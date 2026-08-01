@@ -1,0 +1,24 @@
+Scotch Gambit Accepted
+
+8. Nc3!
+
+Nc3! uses the queen to queen pin as well as the rook to king pin to fork the Black queen and knight, which will fall the next turn. Black most commonly moves the queen to a5 or h5.
+
+Theory table
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4.d4 exd4 5. O-O Nxe4 6. Re1 d5 7. Bxd5 Qxd5 8. Nc3
+{| border="0" cellspacing="0" cellpadding="4"
+!
+! align="left" |8
+!9
+!10
+-
+! align="right" |Main Line
+...
+Qa5
+Nxe4
+Be6
+Neg5
+O-O-O
+∞
+}

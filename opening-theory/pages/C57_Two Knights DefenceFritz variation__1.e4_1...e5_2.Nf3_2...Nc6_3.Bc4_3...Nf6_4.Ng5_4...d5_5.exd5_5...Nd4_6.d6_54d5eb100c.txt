@@ -1,0 +1,16 @@
+Two Knights Defence:Fritz variation
+
+White will still try to win the rook, but black can put a little fizz into it. 6. d6?! Qxd6 7.Nxf7? Qc6 8.Nxh8 Qxg2 9.Rf1 Qe4+ 10. Qe2 Nxe2(10. Be2?? Nf3#) 11.Bxe2 -+.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4 6. d6
+
+6 | 7
+2 | d6? Qxd6 | Bxf7+ Ke7
+2 | ... ... | Nxf7? Qc6 | Nxh8 Qxg2 | Rf1 Qe4+ | -+
+2 | ... cxd6
+2 | ... Ne6
+
+References

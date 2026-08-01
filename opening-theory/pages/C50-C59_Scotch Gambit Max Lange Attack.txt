@@ -1,0 +1,18 @@
+Scotch Gambit: Max Lange Attack
+
+5...Bc5
+
+Develop the bishop to its natural square protecting the d4 pawn
+The move 6. e5 poses the Max Lange Attack.
+
+When contributing to this Wikibook, please follow the conventions for organization.
+
+Theory table
+
+.
+- Scotch Gambit: Max Lange Attack
+- 1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4.d4 exd4 5. O-O Bc5
+
+Max Lange Attack - 6. e5
+
+References

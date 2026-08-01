@@ -1,0 +1,20 @@
+English Opening: Anglo-Indian Defence
+
+Black keeps their options open with this move. After a d4 advance by white, the game may transpose into an Indian defence.
+
+Theory table
+
+.
+
+1.c4 Nf6
+
+2
+Indian Defence | d4 ... | = see 1.d4 Nf6 2.c4
+Nf3 ... | = see 1.Nf3 Nf6 2.c4
+Nc3 ... | =
+g3 ... | =
+d3 ... | = see 1.d3 Nf6 2.c4
+e3 ... | = see 1.e3 Nf6 2.c4
+f4 ... | = see 1.f4 Nf6 2.c4
+2. Qb3 ... | =
+b3 ... | -

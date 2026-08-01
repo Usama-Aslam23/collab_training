@@ -1,0 +1,18 @@
+This avoids mate, but loses the rook. The only move that wins is Qxe4+.
+
+Theory table
+
+{
++
+!
+!1
+!2
+!
+-
+King's Gambit declined
+Qe4+
+Qe2
+Qxh1
+Qxe5+
+-/+
+}

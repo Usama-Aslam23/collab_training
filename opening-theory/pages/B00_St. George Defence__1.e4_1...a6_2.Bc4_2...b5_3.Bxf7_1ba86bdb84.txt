@@ -1,0 +1,16 @@
+St. George Defence
+
+3.Bxf7+
+
+One legal move available :
+
+Theory table
+
+.
+
+'1.e4 a6 2.Bc4 b5 3.Bxf7+'
+
+3
+... Kxf7 | +/-
+
+References

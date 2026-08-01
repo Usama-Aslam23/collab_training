@@ -1,0 +1,14 @@
+Closed Sicilian
+
+Most of the time in the Sicilian, White puts their knight on c3. White may yet play d4, but for the moment the question is yet to be answered. White's second move of 2. Nc3 suggests the possibility of NOT playing d4 (avoiding the exchange), and playing a closed position instead of the slashing, attacking types of positions that are more common to the Sicilian Defence. Leads to 3. g3 g6 4. Bg2 Bg7 5. d3 d6
+
+Theory table
+
+.
+
+1. e4 c5 2. Nc3 Nc6
+
+3 | 4 | 5 | 6
+Nf3 d6 | d4 cxd4 | Nxd4 Nf6 | = to 2. Nf3 Nc6 3. Nc3
+g3 g6 | Bg2 Bg7 | d3 d6 | Be3 e6 | =
+Grand Prix Attack | f4 g6 | Nf3 Bg7 | Bc4 e6 | f5 Nge7 | =

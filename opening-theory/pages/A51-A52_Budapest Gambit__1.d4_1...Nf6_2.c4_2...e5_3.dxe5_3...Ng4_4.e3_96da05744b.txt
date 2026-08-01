@@ -1,0 +1,6 @@
+Theory table
+
+1.d4 Nf6 2.c4 e5 3.dxe5 Ng4 4.e3
+
+4 | 5 | 6 | 7 | 8
+Nxe5 Nh3 | d6 Nf4 | g6 Nc3 | Bg7 Be2 | O-O O-O | +=

@@ -1,0 +1,21 @@
+Sicilian Defense, Dragon, Old Line
+
+White correctly moves their bishop out of the c8 rook's line of fire with Bb3, keeping watch over Black's kingside. Now pawn attacks begin on  both sides, and speed and tempi are very important in these such attacks.
+
+Theory Table
+
+{| class="wikitable"
++
+11
+12
+13
+-
+Old Line
+...
+Ne5
+h4
+h5
+Bg5
+Rc5
+∞
+}

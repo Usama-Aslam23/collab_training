@@ -1,0 +1,10 @@
+7...O-O · Warsaw variation
+
+Although castling to the side where White wants to attack seems to be dangerous for Black, there are no
+immediate mating threats - at least as long as White's queen is attacking Black's kingside on her own and without
+support from other pieces.
+That's why White usually decides to develop some additional pieces which may help with White's kingside attack. Typically this is done by playing ' or , on rare occasions  has also been tried. Note that ' is harmless for Black, who can defend against 9. Qxg7# by playing 8...Nf5 or 8...Ng6, in both cases White's dark-squared bishop must retreat and White wasted a tempo.
+
+Theory table
+
+References

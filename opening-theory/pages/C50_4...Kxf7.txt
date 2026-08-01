@@ -1,0 +1,15 @@
+Jerome Gambit
+
+4...Kxf7!
+
+Black has a clear advantage. White will attempt to mate the black king with a series of checks, but with proper play black will come out ahead. His bishop pair and lead in development make it impossible to find enough compensation.
+
+Theory table
+
+.
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. Bxf7 Kxf7
+
+5
+
+References

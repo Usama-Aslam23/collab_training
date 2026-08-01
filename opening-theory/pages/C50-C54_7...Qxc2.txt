@@ -1,0 +1,13 @@
+Italian Gambit: Knight Capture
+
+7... Qxc2
+
+Black captured the c2 pawn, attacked the bishop on c4 and offered a queen trade. And White have to accept the trade because otherwise black will go 8... Ne7 and save their rook on h8 or capture the bishop on c4.
+
+Theory table
+
+.
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.d4 Nxd4 5.Nxe5 Qe7 6. Nxf7 Qxe4+ 7. Kf1 Qxc2
+
+References

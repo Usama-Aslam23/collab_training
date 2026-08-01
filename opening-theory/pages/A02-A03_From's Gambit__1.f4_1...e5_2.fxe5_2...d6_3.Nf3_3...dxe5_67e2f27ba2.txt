@@ -1,0 +1,18 @@
+3...dxe5
+
+This move gives White two good options. Accept the pawn with Nxe5, or play e4 and decline the pawn.
+
+Theory table
+
+{
++
+!4
+!5
+!
+-
+e4
+-
+Nxe5
+Bd6
+Nf3
+}

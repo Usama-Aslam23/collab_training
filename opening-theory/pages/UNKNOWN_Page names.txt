@@ -1,0 +1,145 @@
+This page contains guidance for how to contribute to the Chess Opening Theory wikibook.
+
+Page names
+
+Each page in this book refers to one chess position. Each page name is unique, and includes the sequence of moves that reaches a given position. For example, the page 3. Bb5 refers to the position achieved after the following moves:
+
+- 1. e4 e5
+- 2. Nf3 Nc6
+- 3. Bb5
+
+On a technical level this exploits the mediawiki software's subpage functionality.
+
+Linking to positions
+
+Because we use systematic page names, we can use relative wikilinks to navigate to different moves in a move order.
+
+- Link to the next move: Relative wikilinks that start with a slash character / move deeper into the position (in other words, to a daughter page.
+:
+- For example, on the page Chess Opening Theory/1. e4/1...e5/2. Nf3/2...Nc6/3. Bb5,
+::
+- creates a link to 3...a6, the page for the move 3...a6 after all the moves already played to reach the current page.
+- Link to previous move: Relative wikilinks can also move backwards in the move order using ../ (in other words, to a parent page).
+:
+- For example, on the page Chess Opening Theory/1. e4/1...e5/2. Nf3/2...Nc6/3. Bb5, in
+::
+- the ../ links to 2...Nc6.
+- These can be combined. For example, in
+- If White had played  instead...
+- the text 3. Bc4 would link up one level and then down a path to a different third move for White.
+
+Transpositions
+
+- See also: How to navigate this wikibook
+
+Each unique position should have at most one page.
+
+In chess there are usually are multiple ways in which the two players may arrive at a given position. This is called a transposition. For instance, the Blackmar-Diemer gambit is reached after 1. d4 d5 2. e4. It can also be reached by the move order 1. e4 d5 2. d4.
+
+When transpositions arise, rather than have two different pages referring to the same position with the same analysis, one move order should redirect to the other.
+
+- 2. d4 redirects to 2. e4
+
+Generally the less common move order should redirect to the most common move order for a given position.
+
+It is impractical to produce redirects for every possible transposition proactively.
+
+Notation
+
+There are certain rules to follow for page names, and this means that we use certain notation throughout the book:
+
+- Algebraic notation, not descriptive notation.
+- Nc3 instead of N―KB3.
+- White moves are referenced as move number, period, space, move. The space prevents an unbroken string of characters in the page name becoming too wide for the page.
+- 2. Nc3 instead of 2.Nc3.
+- Black moves are referenced as move number, 3 periods, move, without spaces.
+- 2...Nf6
+- In page names only, indications of check (+), checkmate (#), or individual move strength (!, ??, etc) are not included because of Wikibooks restrictions on page names.
+- Checks (+) and checkmates (#) should always be indicated in notation in the page body.
+- Castling is indicated using a capital letter "O" not a zero character.
+- O-O-O instead of 0-0-0.
+
+Page format
+
+At a minimum, each page should:
+- Begin with a position infobox,
+- Have a section for analysis for the position.
+- End with the footer navbox (which will automatically include the new page in correct book category).
+
+Other sections that are useful include a history section and a theory table section. Several templates normally accompany the theory table section. Here is an empty page that can be copy and pasted to help start a new page.
+
+The following explains some of these page parts.
+
+Infobox
+
+Each page should have a  (alias ) template at the top. This infobox is automatically populated with a board diagram that determines the position from the page name, a moves list that links to a Lichess analysis board, again determined from the page name, and the code for the position in FEN notation.
+
+The infobox can be populated as follows:
+
+- name= name of line, e.g. Exchange French.
+- eco= ECO code and link to the correct page of the eco listing. The shorthand is Chess/ECOA for ECO volume A, Chess/ECOB for volume B, etc. e.g.
+- parent= link to parent position, e.g. . More detail can be included if it is informative to show common transpositions by which the position may arise.
+
+Optional fields are:
+- responses= if there are lots of common responses to a position, it is sometimes useful to list the links here for ease of navigation. e.g.
+
+- aka= sometimes useful if there are other common names for a position.
+
+Some pages may have used extra fields that are no longer required in the current version of the template:
+- moves= is deprecated as the moves list is generated from the page name automatically. However it can be overridden using this field if it should be required (this will also affect the illustrated board position).
+- Extra fields like |rd|nd|bd|.... These were used to manually specify the board position. This is now determined automatically from the moves list and so these fields are legacy and no longer required. They can be removed if seen.
+
+Move analysis section
+
+The meat of any page is the analysis of the position. This should explain the features of the position and discuss candidate moves.
+
+The section heading reflects the most recent move, e.g. . If it is also the start of a new named position, that name is included in the heading too, . An interpunct character can be used to separate the variation name from the move notation.
+
+Notation must follow the notation rules above. If useful, annotations like ? and ?! can be included in prose (but never in page names). This can be informative e.g. to illustrate a trap in the analysis.
+
+Evaluation symbols at the end of lines can be included using the  template. e.g.  produces . This is advantageous over inserting the symbol directly as the template also includes a tooltip explaining what the symbol means on hover.
+
+For long analysis sections, it can be helpful to break up the analysis into subsections around different plans using third level headings (=== ... ===). It may be situationally useful to include illustrations of different positions, like the outcome of certain lines. The  template can help to do this (see instructions).
+
+Analysis should be original prose, written by you. Do not copy analysis from copyrighted works. The moves themselves are not subject to copyright, but the analysis is.
+
+Certain orthographic conventions help to keep the book consistent. They include:
+
+- White and Black: the players are "White" and "Black" as proper nouns. Their pieces are "white" and "black" as adjectives:
+- White's rook takes Black's queen. ✓
+- The white rook takes the black queen. ✓
+- The White rook takes black's queen. ✗
+- Squares: Write "e4-square" and "f-file" instead of "e4 square" and "f file".
+- Spelling differences: Write "Defence" instead of "Defense".
+
+Theory table
+
+- See also: Opening theory table
+
+Theory tables are a way of listing long variations and lots of different moves clearly in a small space. They're standard in dead-tree edition reference books like Modern Chess Openings.
+
+Briefly:
+
+- Each row in a theory table is a variation.
+- All second moves, third moves, fourth moves etc are lined up in columns. White's moves are on top and Black's moves below.
+- "..." indicates that a move in that variation has the same move as the one above it. In this way it is easy to see where different variations diverge from each other down the line.
+
+It is possible to compose a table to show lines in this structure, either in HTML or wikicode. However, it can be time consuming to edit, proofread, and maintain in this format.
+
+The Chess/theory table template lets editors input human-readable lines, and then the template manages all the styling. For full details, check out the documentation on the template page.
+
+The ChessTable template contains a hatnote with further information for readers on how to use a theory table.
+
+The ChessMid template, also usually in this section, refers prospective editors to this guidance.
+
+"See also" section
+
+The See also section can include:
+
+- A link to a corresponding wikipedia page or section, using the Wikipedia template. e.g.
+:
+- General reading (MCO, course books) not specifically cited in the page.
+- A (small) number of links to external webpages if especially useful. These could go in an  subsection.
+- The chess footer template, , which helps navigate to different parts of the book, and automatically includes the page in the Chess Opening Theory book category.
+
+Notes

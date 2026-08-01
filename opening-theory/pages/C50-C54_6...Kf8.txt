@@ -1,0 +1,13 @@
+Italian Gambit: Knight Capture
+
+6... Kf8
+
+Black has moved their king from check. White has the only move 7. Bxg8! because all the other move would lead to either a knight on e5 or a bishop on f7 hanging.
+
+Theory table
+
+.
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.d4 Nxd4 5.Nxe5 Qe7 6. Bxf7+ Kf8
+
+References

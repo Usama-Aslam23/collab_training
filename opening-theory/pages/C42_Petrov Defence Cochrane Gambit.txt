@@ -1,0 +1,12 @@
+Petrov Defence: Cochrane Gambit
+
+White chose to exchange a knight against two pawns and an exposed king. While this gambit is considered as dubious, it can lead to a quick victory if Black doesn't know how to play it. Few of these games end in a draw.
+
+Theory table
+
+1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nxf7
+
+4
+... Kxf7 | =
+
+References

@@ -1,0 +1,3 @@
+Rat Defence
+
+At this point, black has 2 main options. ', the best move according to the engine; and ', the Lisbon Gambit.

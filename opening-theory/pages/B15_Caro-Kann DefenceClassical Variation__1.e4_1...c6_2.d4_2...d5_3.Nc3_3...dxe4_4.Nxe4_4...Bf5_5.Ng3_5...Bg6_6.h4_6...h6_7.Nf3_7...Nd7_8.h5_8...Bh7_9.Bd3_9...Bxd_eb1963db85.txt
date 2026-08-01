@@ -1,0 +1,13 @@
+Caro-Kann Defence:Classical Variation
+
+Black prepares to castle on kingside with 13...O-O. White's most popular move is the prophylactic 13.Kb1, while other options include 13.Ne4 and 13.Qe2, continuing operations in the centre.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4 h6 7. Nf3 Nd7 8. h5 Bh7 9. Bd3 Bxd3 10. Qxd3 e6 11. Bd2 Ngf6 12.O-O-O Be7
+
+13
+Ne2
+Ne5

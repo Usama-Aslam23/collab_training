@@ -1,0 +1,15 @@
+3...c5 · Tarrasch defence
+
+Black aggressively attempts to gain space in the center, with the caveat of a potentially isolated pawn on d5 after a few pawn exchanges. The isolated queen's pawn is one of the reasons many players prefer to play the Semi-Tarrasch instead.
+
+White has the options of taking on d5, taking on c5 and protecting the pawn.
+
+'' is considered to be the main line, making sure the c3 knight won't be pushed around by Black's pawns and trying to create an isolated queen's pawn to play against.
+
+'' is White's main sideline, which equalizes for Black quite quickly. After both sides have developed the knights the position is completely symmetrical.
+
+'' results in Black being able to push the d pawn to gain a tempo on the knight. While the engine evaluates this move as equal, Black performs a lot better in practice.
+
+Theory table
+
+References

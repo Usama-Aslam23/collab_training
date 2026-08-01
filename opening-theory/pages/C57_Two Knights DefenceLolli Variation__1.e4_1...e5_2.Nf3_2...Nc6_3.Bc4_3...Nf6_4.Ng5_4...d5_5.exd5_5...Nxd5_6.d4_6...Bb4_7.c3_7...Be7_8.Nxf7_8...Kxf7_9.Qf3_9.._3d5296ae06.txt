@@ -1,0 +1,18 @@
+Two Knights Defence:Lolli Variation
+
+10. Qe4
+
+The Queen makes way for the f4-pawn, so now f4 and then f5 is threatened, moving the King, which then allows White to take on d5. However Black has a number of resources, either by preventing f5 or by making a diversion on the Queenside.
+
+A better response is simply 10.O-O! an idea of Pincus. White is much better here by at least +/-. Just crunch with a strong computer. Black is busted.
+
+Theory Table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6. d4 Bb4+ 7. c3 Be7 8. Nxf7 Kxf7 9. Qf3+ Ke6 10. Qe4
+
+10 | 11 | 12 | 13
+Qe4 b5 | Bxb5 Bb7 | f4 Rf8 | fxe5 | +=
+... Rf8 | f4 b5 | Bxb5 Na5 | O-O | +=
+
+References

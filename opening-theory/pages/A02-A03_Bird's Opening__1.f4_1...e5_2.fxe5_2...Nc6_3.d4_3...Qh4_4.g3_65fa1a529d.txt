@@ -1,0 +1,15 @@
+4.g3
+
+This move is forced, as Kd2?? Qxd4+ is obviously horrible for white. Now, he will be left with a doubled e-pawn and a bad pawn structure.
+
+Theory table
+
+{
++
+!4
+!
+-
+...
+Qxd4
++/-
+}

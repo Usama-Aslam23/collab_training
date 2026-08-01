@@ -1,0 +1,23 @@
+3. e3 · Colle System
+
+White opts for the Colle System, a system opening where their main idea is to prepare an eventual e4 pawn-break. The system knows two set-ups: the traditional Colle, and the Colle-Zukertort system.
+
+Traditional Colle
+
+The traditional Colle is characterized by the upcoming moves Bd3, c3 and Nbd2. This is the way the Edgard Colle, whom the opening is named after, played the system.
+
+Colle-Zukertort system
+
+The Colle-Zukertort system is slightly different from the traditional Colle. The dark-squared bishop is quite passive in the Colle system, so instead of playing c3, White can play b3, preparing to fianchetto the bishop. The b3-pawn also supports the potential c2-c4 in the future.
+
+Black's responses
+
+Since White's next few moves are fairly predictable, Black can choose their own set-up quite freely.
+
+'' is played most frequently. Black will usually go for their own set-up with ...Bd3, either ...Nc6 or ...Nbd7, ...c5 and ...b6.
+
+'' postpones ...e6 in order to possibly develop the light-squared bishop outside of the pawn-chain (generally to g4, pinning White's knight to the queen).
+
+' is the anti-Colle. White can't continue with their system since Black will simply trade light-squared bishops. Therefore, White's usual response is 4. c4, transposing into the Slav defence. A similar transposition occurs after '.
+
+Theory table

@@ -1,0 +1,54 @@
+Scotch Game, Classical Variation
+
+White continues with 5. Nxc6. Black has a few options here: 5...dxc6, 5...bxc6, and 5...Qf6.
+
+The first option, 5...dxc6?! loses castling rights to 6. Qxd8+ Kxd8, though.
+
+The second option, 5...bxc6, is more common and continues in natural Classical development with the Bishop going to d3 and c4, the Knight usually to c3 and kingside castling.
+
+The final option, 5...Qf6, is most common. Black attacks f2, threatening checkmate, and the knight on c6. White has no way to defend both at once, and must give back the knight. 6. Qd2 and 6. Qf3 are the most popular defenses to the Intermezzo.
+
+Theory table
+
+{| class="wikitable"
++
+!
+!5
+!6
+!7
+!
+-
+Intermezzo Variation
+...
+Qf6
+Qd2
+dxc6
+Nc3
+Be6
+=
+-
+Intermezzo Variation
+…
+…
+Qf3
+bxc6
+Nd2
+d6
+=
+-
+5...bxc6
+…
+bxc6
+Bd3
+Qh4
+Qe2
+Nf6
+=
+-
+5...dxc6
+...
+dxc6
+Qxd8+
+Kxd8
++/=
+}

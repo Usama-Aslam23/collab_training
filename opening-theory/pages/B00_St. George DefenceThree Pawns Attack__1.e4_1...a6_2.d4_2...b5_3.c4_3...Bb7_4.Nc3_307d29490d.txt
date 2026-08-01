@@ -1,0 +1,12 @@
+St. George Defence/Three Pawns Attack
+
+The most intuitive move is probably the best one :  threatens the newly developed knight.
+
+Theory table
+
+.
+
+1.e4 a6 2.d4 b5 3.c4 Bb7 4. Nc3
+
+4
+... b4 | =

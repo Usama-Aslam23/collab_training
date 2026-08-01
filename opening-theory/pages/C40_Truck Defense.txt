@@ -1,0 +1,43 @@
+2... h6?! · Truck Defense
+
+The Truck Defense involves giving up the central pawn on e5, allowing the white knight to occupy the square. This defense is very rarely played and considered an offbeat opening. It is not commonly seen in high-level tournaments, but can be used to surprise your opponent, especially in casual play.
+
+Advantages:
+
+One of the key advantages of this defense is that after castling on the kingside, the king gains an escape square. Additionally, it can help prevent back-rank mates, improving your position as the game progresses. The h6 pawn controls g5, which allows for moves like Nf6 in response to White's Bc4, preventing the bishop's attack on the f7 square after Ng5.
+
+Disadvantages:
+
+The biggest disadvantage of the Truck Defense is that you end up down by one pawn material-wise. Also, you will lack central pieces early on, while White will gain an advantage in terms of both pawns and knights. This can lead to a difficult middle game where White has a better position; g6 square becomes weak, allowing White to potentially exploit this vulnerability for an attack.
+
+Example Continuations:
+
+1. e4 e5
+
+2. Nf3 h6
+
+3. Nxe5 Qe7
+
+4. d4 d6
+
+5. Nf3 Qxe4+
+
+Here, Black can reclaim the pawn they lost, but according to Stockfish, White is still 100 to 200 centipawns ahead, meaning White retains a strong position.
+
+Black can also continue with 3... d6. But...
+
+3... f6??
+
+A critical mistake! White can deliver a checkmate in 6 moves:
+
+1. Qh5+ g6
+
+2. Qxg6+ Ke7
+
+3. Qf7+ Kd6
+
+4. Nc4+ Kc5
+
+5. Qd5+ Kb4
+
+6. Qa5#

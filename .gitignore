@@ -1,0 +1,60 @@
+# OS / editor
+.DS_Store
+.vscode/
+*.swp
+*~
+
+# Env and secrets (never commit)
+.env
+.env.*
+!.env.example
+!**/.env.example
+!**/.env.local.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Next
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# Local data and logs
+data/
+.dev-logs/
+logs/
+*.db
+*.db-shm
+*.db-wal
+
+# Large dumps / generated corpora
+enwikibooks-latest-pages-articles.xml
+**/enwikibooks-chess-opening-theory.xml
+opening-theory/index/embeddings.jsonl
+opening-theory/index/embeddings_from_xml.jsonl
+
+# Build / local output
+output/
+dist/
+build/
+
+# Local training tensors / shards (multi-GB)
+training/training_data/
+training/training_data_100k/
+training/*.parquet
+training/puzzles.csv.zst
+training/output/*.pt
+
+
+# Captured API dumps / secrets
+opening_service/api-1.json
+opening_service/*.json
+

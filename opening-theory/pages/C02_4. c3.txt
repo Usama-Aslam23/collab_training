@@ -1,0 +1,9 @@
+4. c3
+
+Here, after White's 4. c3, Black usually decides to increase the pressure on White's center pawns (d4/e5) by playing ''.
+
+Another plausible plan for Black is '', which also increases the pressure on d4, and allows the manoeuver 5...Bd7 followed by 6...Bb5. The idea is to trade Black's 'bad' bishop for White's 'good' bishop.
+
+Theory table
+
+References

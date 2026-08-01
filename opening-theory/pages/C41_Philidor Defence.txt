@@ -1,0 +1,16 @@
+6...Nxe5
+
+This is the best of a bad deal. The only winning move is 7.Nxe5.
+
+Theory Table
+
+{
++
+Nxe5
+Nxe5
+dxe5
+Qh5
+g6
+Qxe5
++/-
+}

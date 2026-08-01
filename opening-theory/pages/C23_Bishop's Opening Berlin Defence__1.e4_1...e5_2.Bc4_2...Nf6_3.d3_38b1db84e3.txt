@@ -1,0 +1,20 @@
+Bishop's Opening: Berlin Defence
+
+3. d3
+
+Responding to Black's threat on the e4 pawn, White simultaneously defends it and supports their light-squared bishop. The dark-squared bishop is also opened up for future strategic potential.
+
+Black's most common responses are c6 (the Paulsen defense), intending to strike in the centre with d5 and kick White's bishop, as well as Bc5 and Nc6, which both solidify control over the d4 square.
+
+Theory table
+
+.
+
+1. e4 e5 2. Bc4 Nf6 3. d3
+
+3 | 4 | 5 | 6 | 7 | 8
+... c6 | Nf3 d6 | O-O Be7 | c3 O-O | Bb3 Nbd7 | Re1 | =
+... ... | ... ... | ... ... | ... ... | Nbd2 Nbd7 | a4 | =
+... ... | ... ... | ... ... | Re1 O-O | a4 | =
+Two Knights Defence 4. d3 | ... Nc6 | Nf3 | =
+Giuoco Pianissimo | ... Bc5 | Nf3 d6 | c3 O-O | O-O Nc6 | =

@@ -1,0 +1,17 @@
+Black Knights Tango
+
+3. Nc3
+
+White add pressure to d5 and supports a possible later e4. The downside is Black can free the e-pawn and pin the White Knight by playing Bb4.
+
+Theory table
+
+.
+
+1. d4 Nf6 2. c4 Nc6 3. Nc3
+
+3 | 4 | 5 | 6
+Nc3 e5 | d5 Ne7 | e4 Ng6 | Be3 Bb4 | ∞
+... e6 | e4 Bb4 | f3 d5 | cxd5 exd5 | ∞
+... d5 | cxd5 Nxd5 | e4 Nxc3 | bxc3 e5 | +=
+... d6 | Nf3 e5 | d5 Ne7 | e4 g6 | +=

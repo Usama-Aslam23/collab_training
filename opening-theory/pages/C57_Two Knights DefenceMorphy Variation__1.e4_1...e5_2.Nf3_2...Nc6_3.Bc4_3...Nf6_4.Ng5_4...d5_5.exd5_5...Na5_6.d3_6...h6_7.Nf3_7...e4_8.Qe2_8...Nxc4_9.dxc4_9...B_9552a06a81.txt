@@ -1,0 +1,15 @@
+Two Knights Defence: Morphy Variation
+
+Develops a piece.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.d3 h6 7. Nf3 e4 8. Qe2 Nxc4 9. dxc4 Bc5
+
+10 | 11
+1 | Nfd2 O-O | Nb3 Bg4
+2 | h3 O-O | Nh2 e3
+3 | Bf4 O-O | Nfd2 Bg4
+
+References

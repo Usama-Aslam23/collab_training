@@ -1,0 +1,17 @@
+Rybasov Gambit
+
+7... Nf6!
+
+This is the only move for Black in this position. From now, white has 2 main options:
+
+8. Nxh8??. This move looks natural because White had captured the rook that can be saved the next move, but this move is losing. Here Black can go 8... Bg4!. From now there is quite a lot of variations.
+
+8. Bg5!. This move is much better. Now the knight on f6 cannot capture the bishop on d5 because it's pinned to the queen. But Black has a paradoxal move in this position: 8... 0-0! and after 9. Ne5+ Be6 there are also quite a lot of variations and all of them cannot be described in one article.
+
+Theory table
+
+.
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.d4 Nxd4 5.Nxe5 Qe7 6. Nxf7 d5 7. Bxd5 Nf6
+
+References

@@ -1,0 +1,25 @@
+2. c3?! · Centre pawn opening
+
+White wishes to build a big, two-pawn centre, and plays 2. c3?! to support pushing the pawn to d4.
+
+This idea, c3 to support d4, is a common plan for White in many open games (games beginning 1. e4 e5): c3 after developing the knight is the Ponziani (2. Nf3 Nc6 3. c3), and it comes after developing the knight and bishop in the Italian and Spanish games (3. Bc4 Bc5 4. c3 or e.g. 3. Bb5 Bc5 4. c3). However, played on White's second move without any pieces developed, it is simply too slow.
+
+Black can respond vigorously with 2...d5 to eliminate transpositional possibilities. After 3. exd5 Qxd5, there is no 4. Nc3 to chase the queen away and gain a tempo as the c3 pawn is occupying the square.
+
+Staunton suggested that by avoiding taking the pawn, White could keep the game competitive: 3. Nf3 dxe4 4. Nxe5 Bd6!? 5. Nc4 Be6 6. d4 exd3 e.p. 7. Bxd3., writing that it was known under the descriptive title "the queen's bishop's pawn opening" in England. In his chapter on this line he offers a survey of previous analyses and notes,
+
+This mode of commencing the battle was probably a favourite in the early days of European chess play, as Ruy Lopez has devoted more than ordinary space and attention to it in his often-quoted work of the sixteenth century.
+
+It is the first opening covered in Ruy López de Segura's 1561 treatise, where he gives the line 2...Nf6 3. Qc2 Bc5 4. Nf3 Nc6 (López gives 4...Qe7 5. d4?? exd4 with threat of ...Qxe4 as an improvement for Black) 5. Bb5 d6 (a mistake, given it pins the knight) 6. d4 exd4 7. cxd4 Bb4+ 8. Nc3 Bd7 9. O-O.
+
+López reckoned without the reply 2...d5, which, Staunton notes, was considered to be the best retort by the time of Philidor and Allgaier.
+
+In recent years some databases have begun to call this, confusingly, the "Lopez opening". Unlikely to be in reference to Ruy Lopez's book (from which 1. e4 e5 2. Nf3 Nc6 3. Bb5 is the better known line, which more usually bears his name), the misunderstanding may have arisen from a longstanding editorial gaffe at Wikipedia.
+
+Theory table
+
+1. e4 e5 2. c3
+
+2 | 3 | 4
+... d5 | exd5 Qxd5 | d4 Nc6 | =+
+... d5 | exd5 Qxd5 | Qf3 Be6 | Bd3 Nf6 | Qxd5 Bxd5 | =+

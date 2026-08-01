@@ -1,0 +1,16 @@
+Symmetrical English
+
+5. Nf3
+
+Theory table
+
+.
+
+1.c4 c5 2.Nc3 Nc6 3.g3 g6 4.Bg2 Bg7 5. Nf3
+
+5 | 6 | 7 | 8 | 9
+Main Line | Nf3 Nf6 | O-O O-O | d4 cxd4 | Nxd4 Nxd4 | Qxd4 d6 | =
+2 | ... a6
+3 | ... e6
+Wedberg Variation | ... e5 | O-O Nge7 | a3 O-O
+5 | ... d6

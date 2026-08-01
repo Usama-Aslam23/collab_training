@@ -1,0 +1,13 @@
+3. g4!? · Devin gambit
+
+This unorthodox gambit involves White offering the g-pawn early to disrupt Black's development and seize central control. After 3...Nxg4, White aims to play e4, establishing a strong pawn center and opening lines for rapid piece activity.
+
+Though rarely seen at high levels, the Devin gambit has been employed in classical play by GM Shakhriyar Mamedyarov, notably against Andrey Esipenko in the 2022 Tata Steel Masters tournament. Its surprise value and aggressive nature make it a compelling choice for players looking to catch opponents off guard and steer the game into sharp, tactical waters.
+
+Compare 2. g4, the Bronstein gambit.
+
+Theory table
+
+1. d4 Nf6 2. c4 e6 3. g4
+
+References

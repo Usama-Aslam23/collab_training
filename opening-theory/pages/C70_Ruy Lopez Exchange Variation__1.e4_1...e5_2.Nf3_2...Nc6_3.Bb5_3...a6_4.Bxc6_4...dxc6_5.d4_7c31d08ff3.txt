@@ -1,0 +1,13 @@
+Ruy Lopez: Exchange Variation
+
+Against this move, Black should play , as he shouldn't allow White to play Nxe5 or dxe5 which would favor White.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Bxc6 dxc6 5.d4
+
+5
+... exd4 | =/+
+
+References

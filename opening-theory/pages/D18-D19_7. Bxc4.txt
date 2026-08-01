@@ -1,0 +1,7 @@
+7. Bxc4
+
+White reclaims their lost pawn. Black should follow up with '', pinning White's knight and putting it on a square where it can't be kicked out by pawns.
+
+'' is also possible, but will most likely transpose back into the main line.
+
+Theory table

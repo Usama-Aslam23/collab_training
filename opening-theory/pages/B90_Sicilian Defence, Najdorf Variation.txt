@@ -1,0 +1,19 @@
+Sicilian Defence, Najdorf Variation
+
+Moves:1.e4 c5 2.Nf3 d6 3.d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6.Bg5
+
+Black must react in order to avoid doubled pawns on the f file. The most popular and almost only available option is .
+
+ is also playable.
+
+Theory table
+
+.
+
+1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5. Nc3 a6 6.Bg5
+
+6 | 7 | 8 | 9
+Main line | ... e6 | f4 Qb6 | Qd2 Qxb2 | Rb1 Qa3 | =
+... Nbd7 | f4 e6 | Qf3 Qc7 | O-O-O b5 | =
+Richter-Rauzer | ... Nc6 | Qd2 e6 | O-O-O Bd7 | f3 Be7 | +=
+... Qb6 | Bxf6 gxf6 | Nd5 Qa5+ | +=

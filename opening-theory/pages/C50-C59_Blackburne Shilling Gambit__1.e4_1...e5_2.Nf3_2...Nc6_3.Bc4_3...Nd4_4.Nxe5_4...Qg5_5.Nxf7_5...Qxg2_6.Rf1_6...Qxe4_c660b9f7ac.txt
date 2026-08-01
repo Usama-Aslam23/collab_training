@@ -1,0 +1,23 @@
+6...Qxe4+
+
+White is completely lost. Black plays 6...Qxe4+, which allows for two options.
+
+The worse of the two options doesn't seem the worst, but 7. Be2 allows the smothered mate 7...Nf3# where the bishop is pinned.
+
+Therefore White must give away the queen with 7. Qe2 and play on without that queen.
+
+Theory table
+
+{| class="wikitable"
++
+!7
+!
+-
+Qe2
+Nxe2
+-/+
+-
+Be2??
+Nf3#
+0-1
+}

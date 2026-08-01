@@ -1,0 +1,20 @@
+4.Nf3
+
+This is the most common move, and is also the best. The most common, and most aggressive reply, is the Lasker variation, 4...g5
+
+Theory table
+
+{
++
+!4
+!5
+!6
+!
+-
+...
+g5
+g3
+g4
+Nh4
++/=
+}

@@ -1,0 +1,14 @@
+Traxler Counterattack
+
+8... Ng4 Opening the f-file and attacking f2. Three pieces now aim at f2.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5. Bxf7+ Ke7 6. Bd5 Rf8 7. Bxc6 dxc6 8. d3 Ng4
+
+9 | 10 | 11 | 12
+1 | Nh3 Nxf2 | Bg5+ Kd7 | Qe2 Qe8 | Rf1 Nxh3 | =/+
+2 | Nxh7 Qd4 | Qd2 Rxf2 | Qg5+ Kf7 | Nd2 Rxg2 | =/+
+
+References

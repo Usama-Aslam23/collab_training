@@ -1,0 +1,14 @@
+2...c6 · Slav Defence
+
+Originally considered a less-orthodox defence in the Queen's Gambit, this opening has stood as an entire opening system in its own right for decades.
+
+The idea behind this defence is straightforward: instead of locking in the light squared bishop on c8, why not support the center with the c-pawn instead? Black tends to be more active in this variation than the QGD.
+
+White's main lines:
+- '' - The main line. As with the QGD, White makes a useful developing move while maintaining some flexibility: will they play for e4, play cxd5, or play for the minority attack?
+- '' - Sometimes provocative, this move may lead to variations where Black overextends by trying to hold on to the pawn on c4.
+- '' - The exchange variation. This relieves the central tension perhaps too early on and tends to allow Black equality. One of the main drawbacks of having the Slav as a main opening repertoire is that it is hard for Black (or White) to win in the exchange variation. According to chess365, 83% of Masters games ended in a draw after this move. Even so, it is important for both sides to know that there are still attacking options to sharpen up the game.
+
+Theory table
+
+References

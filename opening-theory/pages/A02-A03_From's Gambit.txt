@@ -1,0 +1,21 @@
+3. Nf3
+
+This odd-looking move is only a fanciful move-order, as the best continuation in dxe5 Nxe5 Bd6 Nf3.
+
+Theory table
+
+{
++
+!3
+!4
+!5
+!
+-
+...
+dxe5
+Nxe5
+Bd6
+Nf3
+g5
++/=
+}

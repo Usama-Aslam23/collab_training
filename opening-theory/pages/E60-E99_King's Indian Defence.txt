@@ -1,0 +1,13 @@
+2...g6 · King's Indian Defence
+
+With 2...g6, Black commits to a hypermodern development strategy. They will fianchetto their dark-squared bishop with ...Bg7 and attempt to exert pressure on White's center with pieces and timely pawn breaks. After 2...g6 certain themes are already evident. Preservation of the dark-square bishop will be vital for Black's safety after castling kingside. 2...g6 weakens the dark squares around Black's king; without the dark-square bishop to control squares like f6 and h6, these weaknesses can be fatal. The g7 bishop is not purely a defensive piece, however. White must be aware that opening the center by pawn exchanges may very well unleash the bishop's power by giving it a clear diagonal towards White's queenside.
+
+2...g6 will almost certainly lead to either a King's Indian Defence or a Grunfeld Defence.
+
+In the King's Indian Defence, Black castles kingside as quickly as possible with a fianchettoed structure, in doing so it will allow White to have pawn presence in the centre. Black will then do their best to claim as much as they can back with their own pawns, often chipping away at the residual White presence. A strategist's playground.
+
+While in the Grunfeld, Black uses 2...g6 to wait for Nc3 by White where he will follow with ...d5. Black's play will be the dark diagonal, usually with the help of the move ...c5, while White's advantage will be his broad centre - Hypermodernism exemplified.
+
+Theory table
+
+References

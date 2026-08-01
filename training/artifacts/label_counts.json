@@ -1,0 +1,22 @@
+{
+  "mate": 3662524,
+  "fork": 754347,
+  "sacrifice": 439667,
+  "pin": 352467,
+  "discoveredAttack": 297422,
+  "deflection": 253139,
+  "hangingPiece": 213548,
+  "attraction": 211412,
+  "promotion": 140166,
+  "skewer": 129060,
+  "discoveredCheck": 108808,
+  "clearance": 77397,
+  "intermezzo": 70730,
+  "trappedPiece": 65359,
+  "capturingDefender": 38910,
+  "doubleCheck": 30430,
+  "interference": 21203,
+  "xRayAttack": 20747,
+  "enPassant": 8262,
+  "underPromotion": 1087
+}

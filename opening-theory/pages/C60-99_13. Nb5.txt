@@ -1,0 +1,3 @@
+Black's c7 and e4 pawns are threatened. 13...c6 saves one and, by kicking the knight, gains the necessary tempo to save the other.
+
+Black still isn't worried about 14.Qxh8 which can be met by 14...Nf6 15.b3 Re8 16.Bb2 Bg7 or the quiet 16...Be7 ( 16...Bc5 is a well-known blunder because of 16.Qxf6+ Kg8 17.Qh8+ Kf7 18.Qg7+ Ke6 19.Qf6#) winning the queen for two rooks.

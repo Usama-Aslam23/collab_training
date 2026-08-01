@@ -1,0 +1,30 @@
+5...Nxe5
+
+By recapturing the pawn with the knight, Black prevents 6. Ng5: this is because Black's knight is gaining time on White's bishop.
+
+6...Bb3? concedes the initiative and gives Black time to develop. After 7. Bg4 pinning the knight, White still cannot play Ng5.
+
+Therefore White must trade knights, 6. Nxe5 dxe5. This is to White's advantage as they will be able to leverage the open d-file to win a pawn (7. Bxf7+).
+
+Theory table
+
+{
++
+!5
+!6
+!7
+!8
+!9
+!
+-
+Nxe5
+dxe5
+Bxf7+
+Kxf7
+Qxd8
+Bb4+
+Qd2
+Bxd2+
+Nxd2
++/-
+}

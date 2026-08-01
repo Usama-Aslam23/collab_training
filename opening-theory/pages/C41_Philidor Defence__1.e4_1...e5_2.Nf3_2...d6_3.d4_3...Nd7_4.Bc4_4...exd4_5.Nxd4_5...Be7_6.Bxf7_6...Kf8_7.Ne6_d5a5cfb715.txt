@@ -1,0 +1,15 @@
+7.Ne6+
+
+This simple move forks the queen and leaves white up material to the good.
+
+Theory table
+
+{
++
+!7
+!
+-
+Kxf7
+Nxd8+
++-
+}

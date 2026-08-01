@@ -1,0 +1,5 @@
+Black's knight must be saved from the combined attack by White's bishop and rook.
+
+When the American master Frank Marshall surprised future World Champion Jose Capablanca with the Marshall Gambit in 1918, his chosen follow-up was 11...Nf6, returning the knight to the kingside where Black's attack will be taking place.
+
+But in the century since then, trial and error has caused 11...c6 to evolve into the main line.

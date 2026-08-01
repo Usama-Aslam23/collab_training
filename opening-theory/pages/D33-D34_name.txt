@@ -1,0 +1,11 @@
+4. cxd5
+
+White captures the d5 pawn in an attempt to give Black an isolated queen's pawn. Black has two viable responses:
+
+'' is the main line, replacing the captured pawn to control the center.
+
+'' is the Schara gambit, luring White's queen into the center in order to develop quickly with tempo on the queen.
+
+Theory table
+
+References

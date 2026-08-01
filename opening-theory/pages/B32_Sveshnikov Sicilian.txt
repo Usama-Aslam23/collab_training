@@ -1,0 +1,44 @@
+Sveshnikov Sicilian
+
+Moves: 1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 e5
+
+The variation is named after the Latvian Grandmaster Evgeny Sveshnikov. In the various Najdorf lines where Black plays e5, he gets his desired pawn structure at the cost of leaving his king's bishop stuck behind a pawn on d6. Right now, Black is trying to have his cake and eat it by delaying d6 until the bishop has fled to b4. The standard Najdorf was good enough to be played religiously by Garry Kasparov; White must cut out the threat of ...Bb4 or be faced with an improved Najdorf.
+
+The move that does more or less force ...d6 is Ndb5. The knight threatens to invade the d6 outpost with check. Note that this forks Black's king and c8-bishop, but Black can deal with this easily with 7...Bxd6
+
+Nde2 is the only significant sideline, fortifying the c3 knight to avoid the wrecking of the queenside pawns that would occur after ...Bb4 and ...Bxc3 bxc3. Neither Nb3 nor Nf3 offer anything in particular to compensate for letting the bishop out, Nf5 places the knight on a shaky square that can be instantly exploited with 6...d5! and Nxc6 bxc6 hands control of d5 back to Black.
+
+Theory table
+
+1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 e5
+
+{| border="0" cellspacing="0" cellpadding="4"
+-
+!
+! align="left" | 6
+! align="left" | 7
+! align="left" | 8
+! align="left" | 9
+-
+! align="right" | Main Line
+Ndb5d6 || Bg5a6
+Na3b5 || Bxf6gxf6 || +=
+-
+! align="right"
+Nf5d5 || exd5Bxf5
+dxc6bxc6 || Qf3Qd7 || =
+-
+! align="right" | Morozevich Variation
+Nde2Bc5 || Ng3d6
+||  || =
+-
+! align="right"
+Nb3Bb4 || Bd3d5
+||  || =
+-
+! align="right"
+Nf3Bb4 || Bc4O-O
+||  || =
+}
+
+References

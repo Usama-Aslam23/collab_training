@@ -1,0 +1,18 @@
+Two Knights:Colman Defence
+
+9. Bd3
+
+This bishop retreat, while unnatural due to it blocking in the d-pawn, gives added protection of the e4 square, which White's knight may soon occupy. This makes this a tough move for Black to face.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.Bb5+ c6 7. dxc6 bxc6 8. Qf3 Rb8 9.Bd3
+
+9 | 10 | 11 | 12 | 13
+1 | Bd3 Be7 | O-O O-O | Re1 Rb4 | Nc3 Rf4 | ∞
+2 | ... h6 | Ne4 Nd5 | b3 g6 | Qg3 | +=
+3 | ... Bd6 | Nc3 O-O | +=
+4 | ... Rb4 | Nc3 Be7 | +=
+
+References

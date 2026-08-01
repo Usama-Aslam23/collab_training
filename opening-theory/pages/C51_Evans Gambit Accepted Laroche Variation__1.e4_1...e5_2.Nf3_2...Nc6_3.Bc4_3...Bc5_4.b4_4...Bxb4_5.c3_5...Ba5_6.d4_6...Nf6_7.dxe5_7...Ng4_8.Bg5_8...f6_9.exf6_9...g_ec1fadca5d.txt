@@ -1,0 +1,3 @@
+9...gxf6
+
+Black recaptures on f6. White should now save their bishop with .

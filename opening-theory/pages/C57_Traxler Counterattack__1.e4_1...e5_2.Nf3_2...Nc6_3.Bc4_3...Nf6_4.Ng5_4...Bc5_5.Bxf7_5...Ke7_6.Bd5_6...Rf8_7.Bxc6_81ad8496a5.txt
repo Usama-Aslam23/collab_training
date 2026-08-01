@@ -1,0 +1,14 @@
+Traxler Counterattack
+
+7 . Bxc6.  The latest theory move.
+The purpose of this move is to allow d3 to be played without the requirement to castle.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5. Bxf7+ Ke7 6. Bd5 Rf8
+
+7 | 8 | 9 | 10
+1 | Bxc6 dxc6 | d3 Ng4 | Nh3 Nxf2 | Bg5+ Kd7
+
+References

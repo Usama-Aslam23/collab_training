@@ -1,0 +1,19 @@
+St. George Defence
+
+2...b5
+
+White should now start to defend his pawn center. He cannot play Nc3 because of b4 but he can play  or . As little theory is available on this position, it's hard to tell whether there are other good moves.  sounds interesting as well as  or .
+
+Theory table
+
+.
+
+'1.e4 a6 2.d4 b5'
+
+3
+Main line | Nf3 - | =
+Bd3 - | =
+Three Pawns Attack | c4 - | =
+Eagle Attack | a4 - | =
+
+References

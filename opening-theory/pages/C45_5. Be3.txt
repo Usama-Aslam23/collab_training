@@ -1,0 +1,9 @@
+5. Be3
+
+White defends the knight and relieves the pressure on f2.
+
+White threatens a tactic to win a piece: if, say, 5...Nf6?? 6. Nxc6! (trades with tempo on Black's queen) dxc6 7. Qxd8+ Kxd8 8. Bxc5 wins a bishop.
+
+5...Qf6 is the main move, adding pressure to f2 and another attacker to White's knight, which White defends with 6. c3. 6. Nb5?!, the Blumenfeld attack, which lays some traps and threatens Nxc7+ to win the rook, is inferior due to the continuation 6...Bxe3 (threatening 7...Qxf2#) 7. fxe3 Qh4+ 8. g3 Qxe4, and if 9. Nxc7+ Kd8 10. Nxa8 White's knight is trapped and Black can pick up a rook themselves with 10...Qxh1.
+
+Theory table

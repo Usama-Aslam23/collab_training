@@ -1,0 +1,8 @@
+Najdorf Sicilian, English Attack
+
+f3 might look like a slight inaccuracy. After all, never move the f-pawn right? As it turns out, this is by far the best move for white. f3 achieves multiple things at once:
+- Ng4, attempting to chop off the bishop, is now impossible.
+- e4 is now supported by a pawn instead of a piece (That might come under pressure in the future!)
+- If both sides castle on opposite sides, g4 and h4 are much easier to pull off.
+
+In addition, the slight weakness created along the diagonal cannot be exploited by black. The queen will take a lot of time to mobilize, and after Qh4+ g3 ends the attack right in its tracks. Like most of the English Attack, this move is directly taken from the Yugoslav Attack.

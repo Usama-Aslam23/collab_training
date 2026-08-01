@@ -1,0 +1,18 @@
+Caro-Kann Panov-Botvinnik Attack
+
+Nf6 is almost always played, with e6 having a particularly bad record.
+
+Theory table
+
+1.e4 c6 2.d4 d5 3.exd5 cxd5 4. c4
+
+4
+1 | Nf6
+2 | e6
+3 | dxc4
+4 | Nc6
+5 | g6
+6 | Bf5
+7 | e5
+
+References

@@ -1,0 +1,32 @@
+2...Nc6
+
+This move is a side line. Black's main move is 2...d6. It also sets a trap.
+
+Theory table
+
+{
++
+!3
+!4
+!5
+!
+-
+d4?
+Qh4+
+g3
+Qxd4
+-/+
+-
+Nf3
+g5
+d4
+g4
+Ng5
+d6
++/=
+-
+Ng1!?
++/=
+}
+
+References

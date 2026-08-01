@@ -1,0 +1,33 @@
+5...g6 · Dragon variation
+
+Black prepares to fianchetto their dark-square bishop. From g7 this bishop will exert considerable pressure over the centre and facilitate a queen's side attack. However, 5...g6 weakens Black's kingside pawn structure and encourages White to pursue a king's side attack of their own.
+
+6. Be3 is the main move. This usually leads to the Yugoslav attack, where White castles queen's side and tries to pawn storm on the king's side. Because both players are attacking on opposite wings, there is no time to be lost for either side and subtle manoeuvring will tend to take a back seat to sharp tactics.
+
+6. Be2, the classical variation, is the main alternative, where White prepares to castles short and away Black's powerful bishop. This is a less sharp continuation.
+
+Less common approaches include:
+
+6. f4 is the Levenfish attack. This postpones matters of development to take space and prepare the trappy move e5, an immediate assault on the centre.
+
+6. g3 is the fianchetto variation. This prepares Bg2 and O-O.
+
+History
+
+The term "dragon" for this line has been used in German since at least the 1910s; Fyodor Dus-Chotimirsky later claimed to have invented the name in 1901, inspired by Black's pawn structure's resemblance to the constellation Draco (the dragon).
+
+The dragon is one of the most Sicilians. The viciousness of White's Yugoslav attack led to some players adopting the accelerated move order, where Black avoids playing ...d6 in the hope of playing ...d5 in one tempo later. Between them, the dragon and accelerated dragon are common recommendations as less theory-dense alternatives to the Najdorf.
+
+Among its highest levels outings was in the 1995 PCA World Championship, where Viswanathan Anand's attacks crashed and burned against Garry Kasparov's dragon Sicilian.
+
+Theory table
+
+1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 g6
+
+6 | 7 | 8
+Main line | Be3 Bg7 | f3 O-O | Qd2 Nc6 | +=
+Be2 Bg7 | O-O O-O | Nb3 Nc6 | +=
+Levenfish Variation | f4 Nc6 | Nxc6 bxc6 | e5 Nd7 | +=
+f3 Bg7 | Be3 | See Main line
+g3 Nc6 | Bg2 Nxd4 | Qxd4 Bg7 | =
+Bc4 Bg7 | h3 O-O | O-O a6 | =

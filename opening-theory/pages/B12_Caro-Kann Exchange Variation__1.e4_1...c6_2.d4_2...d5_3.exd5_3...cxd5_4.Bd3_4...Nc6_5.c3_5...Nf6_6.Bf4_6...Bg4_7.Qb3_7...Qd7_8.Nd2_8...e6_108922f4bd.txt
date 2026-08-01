@@ -1,0 +1,13 @@
+Caro-Kann Exchange Variation
+
+With the light bishop now trapped,(this is also a drawback of the French Defense) black would like to exchange the bishop.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.exd5 cxd5 4. Bd3 Nc6 5.c3 Nf6 6. Bf4 Bg4 7. Qb3 Qd7 8. Nd2 e6
+
+8
+Ngf3
+h3

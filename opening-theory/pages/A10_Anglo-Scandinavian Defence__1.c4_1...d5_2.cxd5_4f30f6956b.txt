@@ -1,0 +1,17 @@
+English Opening: Anglo-Scandinavian Defence
+
+2.cxd5
+
+Black has a choice between four main options - Qxd5, e6, Nf6 and c6.
+
+Theory table
+
+.
+
+1.c4 d5 2.cxd5
+
+2 | 3 | 4 | 5 | 6
+Malvinas Variation | cxd5 Qxd5 | Nc3 Qa5 | d4 Nf6 | Bd2 e5 | e4 c6 | +=
+Loehn Gambit | ... e6 | +=
+Schulz Gambit | ... Nf6 | +=
+2...c6 | ... c6 | dxc6 Nxc6 | +=

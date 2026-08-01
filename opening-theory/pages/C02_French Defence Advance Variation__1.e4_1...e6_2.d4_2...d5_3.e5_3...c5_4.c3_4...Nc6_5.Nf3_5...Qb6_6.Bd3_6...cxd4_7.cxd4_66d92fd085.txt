@@ -1,0 +1,24 @@
+7.cxd4
+
+This is an obvious recapture and it also sets a devious trap! If black continues 7... Nxd4? 8. Nxd4 Qxd4??, 9. Bb5+ wins the queen.
+
+Theory table
+
+{
++
+!7
+!8
+!9
+!
+-
+...
+Nxd4?
+Nxd4
+Qxd4??
+Bb5+
++-
+-
+...
+Bd7
+=
+}

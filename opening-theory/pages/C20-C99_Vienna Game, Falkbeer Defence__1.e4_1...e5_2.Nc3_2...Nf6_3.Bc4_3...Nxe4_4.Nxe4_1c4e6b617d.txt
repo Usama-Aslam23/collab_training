@@ -1,0 +1,57 @@
+4. Nxe4
+
+This is not the best option, Black gets a better position because the unfortunate position of the white knight on e4.
+
+Theory table
+
+.
+
+1.e4 e5 2.Bc4 Nf6 3.Nc3 Nxe4 4.Nxe4
+
+1.e4 e5 2.Bc4 Nf6 3.Nc3 Nxe4 4.Nxe4 d5 5.Bxd5 Qxd5 6.Qf3 Qe6 7.d3 Nc6 8.Ne2 Bd7 9.Be3 Nb4 *
+{| cellpadding="4" cellspacing="0" border="0"
+!
+! align="left" |4
+!5
+!6
+!7
+!8
+!9
+-
+! align="right"
+Nxe4
+d5!
+Bd3
+dxe4
+Bxe4
+f5
+Bf3
+Bd6
+d3
+O-O
+Ne2
+c6
+=/+
+-
+! align="right"
+...
+...
+Bb3?!
+dxe4
+∓
+-
+! align="right"
+...
+...
+Bxd5
+Qxd5
+Qf3
+Qe6
+d3
+Nc6
+Ne2
+Bd7
+Be3
+Nb4
+∓
+}

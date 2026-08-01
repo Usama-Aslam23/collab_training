@@ -1,0 +1,9 @@
+Fanta Countergambit
+
+This variation of the Double Grob: Coca Cola Gambit, Pepsi Countergambit, Sprite Countergambit is quite a joke, and has mostly been rarely played!
+
+1.g4 g5 2.f4?? f5?? 3.e4?? e5??
+
+Statistics
+
+1683 games. White Win Rate: 32%. Draw Rate: 30%. Black Win Rate: 38%.

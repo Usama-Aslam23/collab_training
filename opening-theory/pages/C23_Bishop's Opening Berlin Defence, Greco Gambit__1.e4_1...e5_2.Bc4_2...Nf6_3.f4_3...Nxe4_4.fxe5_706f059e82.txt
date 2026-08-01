@@ -1,0 +1,5 @@
+Bishop's Opening: Berlin Defence, Greco Gambit
+
+4. fxe5??
+
+White got way too greedy and captured the seemingly free pawn on e5, but at a cost: 4...Qh4+! starts an overwhelming attack on White's king which will either win material or checkmate White.

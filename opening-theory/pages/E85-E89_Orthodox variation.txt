@@ -1,0 +1,15 @@
+6...e5 · Orthodox variation
+
+This used to be the main line of the Sämisch. Its use has been in steady decline for a while due to 6...c5 becoming the most ambitious way to play the Sämisch variation.
+
+White has the choice to either leave the central tension, or to release it.
+
+'' advances the pawn further into Black's territory. It's presence, however, is only temporary, as Black will be able to get rid of it with 7...c6. This is the main continuation.
+
+'' leaves the central tension and prioritizes development instead. While Black has the option of taking the pawn, they often choose to play moves that transpose back into 7. d5 instead.
+
+'' releases the tension in the centre and initiates a trade of queens after 7...dxe5 8. Qxd8 Rxd8.
+
+Theory table
+
+References

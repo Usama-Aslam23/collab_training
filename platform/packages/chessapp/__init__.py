@@ -1,0 +1,1 @@
+"""Chessapp platform Python packages."""

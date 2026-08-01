@@ -1,0 +1,13 @@
+Two Knights Defence:Fritz variation
+
+11...Bd6 12.Qe2 Be6 13.Nc3!! (N) Nxc3 14.dxc3 & White's ugly duckling becomes a beautiful swan) 14...Bxg3ch 15.hxg3 Qxh1 16.Qxb5ch Kf8 (Fritz 8 after 10 minutes of thought)17.fxe4 +- after only a few moves. In the game Moody-Fritz 8, White got connected passed pawns on the fifth, sixth and seventh winning in the middle game.
+
+Theory Table
+
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 b5 6.Bf1 Nd4 7.c3 Nxd5 8.Ne4 Qh4 9.Ng3 Bg4 10.f3 e4 11 cxd4
+
+11 | 12 | 13 | 14
+cxd4 Bd6 | Bxb5+ Kd8 | O-O exf3 | Rxf3 Rb8 | ∞
+... exf3 | Bxb5+ Kd8 | Qb3 f2 | +/-
+
+References

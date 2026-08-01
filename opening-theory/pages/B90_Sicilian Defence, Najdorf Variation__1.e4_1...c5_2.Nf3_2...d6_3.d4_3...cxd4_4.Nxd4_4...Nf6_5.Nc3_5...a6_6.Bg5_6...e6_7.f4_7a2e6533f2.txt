@@ -1,0 +1,23 @@
+Sicilian Defence, Najdorf Variation
+
+Moves:1.e4 c5 2.Nf3 d6 3.d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6.Bg5 e6 7.f4
+
+Again, Black has to make a strategic choice. Common moves are :
+:
+:
+:
+
+Two very sharp variations are seen at higher levels :  (the Poisoned Pawn Variation) and  (the Polugaevsky Variation).
+
+Theory table
+
+.
+
+1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5. Nc3 a6 6.Bg5 e6 7.f4
+
+7
+Poisoned Pawn Variation | ... Qb6 | =
+Polugaevsky Variation | ... b5 | =
+... Be7 | =
+... Qc7 | =
+... Nbd7 | =

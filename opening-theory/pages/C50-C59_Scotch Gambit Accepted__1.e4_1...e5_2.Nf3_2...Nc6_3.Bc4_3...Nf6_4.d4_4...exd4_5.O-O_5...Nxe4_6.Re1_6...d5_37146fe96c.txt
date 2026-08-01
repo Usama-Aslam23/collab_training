@@ -1,0 +1,29 @@
+Scotch Gambit Accepted
+
+6...d5!
+
+d5! simultaneously defends the e4-knight and attacks the c4-bishop. However, instead of retreating, White may try the move Bxd5! with hopes of Qxd5 Nc3! attacking the pinned knight on e4 and the queen, and cannot be captured as dxc3?? Qxd5! wins the queen.
+
+A rarer followup is Nc3!! with the intention of dxc3 Bxd5! winning the knight on e4.
+
+Theory table
+
+.
+
+- 1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4.d4 exd4 5. O-O Nxe4 6. Re1 d5
+
+{| cellpadding="4" cellspacing="0" border="0"
+!
+! align="left" |7
+! align="left" |8
+!9
+-
+! align="right" |Main Line
+Bxd5
+Qxd5
+Nc3
+Qa5
+Nxe4
+Be6
+∞
+}

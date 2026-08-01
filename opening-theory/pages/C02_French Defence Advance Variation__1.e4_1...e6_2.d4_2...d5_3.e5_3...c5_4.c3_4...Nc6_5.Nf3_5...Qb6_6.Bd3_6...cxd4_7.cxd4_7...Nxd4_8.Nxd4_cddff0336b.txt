@@ -1,0 +1,21 @@
+8.Nxd4
+
+This move captures a free Knight. If he recaptures it, he meets with an even worse fate!
+
+Theory table
+
+{
++
+!8
+!9
+!
+-
+...
+Qxd4??
+Bb5+
++-
+-
+...
+Bc5
++-
+}

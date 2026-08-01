@@ -1,0 +1,19 @@
+Alekhine Defense: O'Sullivan Gambit
+
+Black sacrifices their pawn to bring White's bishop to a vulnerable square. White's strongest move is to accept the gambit, although it can be ignored with a developing move like 4. Nf3 or 4. c4.
+
+Theory table
+
+.
+
+'1.e4 Nf6 2.e5 Nd5 3.d4 b5'
+
+3
+... d6 | =
+
+'1.e4 Nf6 2.e5 Nd5 3.d4'
+
+3
+... e6 | =
+
+References

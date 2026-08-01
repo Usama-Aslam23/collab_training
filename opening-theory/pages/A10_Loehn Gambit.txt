@@ -1,0 +1,14 @@
+English Opening: Loehn Gambit
+
+White has a choice between accepting or declining the gambit.
+
+Theory table
+
+.
+
+1.c4 d5 2.cxd5 e6
+
+3
+dxe6 Bxe6 | +=
+
+References

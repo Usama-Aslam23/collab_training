@@ -1,0 +1,19 @@
+Accelerated Panov Attack
+
+4…Nf6
+
+The idea of the move Nf6 is to put another attacker on the d5 pawn, that way, white could not save the pawn and gain a tempo by attacking the queen.
+
+Theory Table
+
+.
+
+1.e4 c6 2.c4 d5
+{| cellpadding="4" cellspacing="0" border="0"
+!
+! align="left" |4
+-
+! align="right" |Modern Variation
+Nf6
+...
+}

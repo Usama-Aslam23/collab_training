@@ -1,0 +1,17 @@
+Queen's Pawn Game: Chigorin Variation, Alburt Defense
+
+The Alburt Defense is a rare line of the Queen's Pawn Game. This line has only appeared 32 times in 365chess.com's Master Database of over 500,000 games (as of September 13, 2020).
+
+Theory table
+
+.
+
+1. d4 d5 2. Nc3 Bf5
+
+3 | 4 | 5 | 6
+Bf4 Nf6 | e3 e6 | Bd3 Bxd3 | cxd4 Nc6 | =+/=
+Nf3 e6 | Bf4 Nf6 | e3 Bd6 | Bxd6 Qxd6 | =+/=
+f3 | =
+e4 | =
+e3 | =
+Bg5 | =

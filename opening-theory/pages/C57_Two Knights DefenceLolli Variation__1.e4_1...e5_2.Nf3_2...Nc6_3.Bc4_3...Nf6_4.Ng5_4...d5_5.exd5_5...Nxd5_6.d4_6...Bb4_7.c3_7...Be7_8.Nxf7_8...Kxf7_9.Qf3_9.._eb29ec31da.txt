@@ -1,0 +1,15 @@
+Two Knights Defence:Lolli Variation
+
+9.... Ke6
+
+Theory Table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6. d4 Bb4+ 7. c3 Be7 8. Nxf7 Kxf7 9. Qf3+ Ke6
+
+10 | 11 | 12 | 13
+Qe4 b5 | Bxb5 Bb7 | f4 Rf8 | fxe5 | +=
+... Rf8 | f4 b5 | Bxb5 Na5 | O-O | +=
+O-O Rf8 | Qe4 b4 | ∞
+
+References

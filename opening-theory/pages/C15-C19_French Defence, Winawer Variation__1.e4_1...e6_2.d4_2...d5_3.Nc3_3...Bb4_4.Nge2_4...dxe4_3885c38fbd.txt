@@ -1,0 +1,14 @@
+French Defence, Winawer Variation, Alekhine Gambit
+
+One of White's central ideas in this gambit variation is obtaining Black's 'good' bishop - without the necessity of paying the price of doubled pawns on c2/c3.
+Here White typically asks Black, what they intend to do with their 'good' bishop on b4: 5.a3.
+
+Theory table
+
+.
+
+1. e4 e6 2. d4 d5 3. Nc3 Bb4 4. Nge2 dxe4
+5
+Main line | a3 ... | =
+
+References

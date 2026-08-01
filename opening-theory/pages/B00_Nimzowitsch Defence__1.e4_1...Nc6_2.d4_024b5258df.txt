@@ -1,0 +1,14 @@
+Nimzowitsch Defence
+
+White has set up a powerful pawn center. It's time for Black to counter-attack.  is the main line and generate tension on both pawns.  can transpose into the Scotch Game, but other continuations are also possible, either a center collapse after 3. dxe5 or a closed game after 3. d5.
+
+Theory table
+
+1. e4 Nc6 2. d4
+
+2
+Main line | ... d5 | =
+... e5 | =
+... e6 | +=
+
+References

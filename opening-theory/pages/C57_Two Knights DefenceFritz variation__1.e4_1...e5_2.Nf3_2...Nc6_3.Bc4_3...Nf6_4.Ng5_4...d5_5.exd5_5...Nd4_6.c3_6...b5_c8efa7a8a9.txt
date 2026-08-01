@@ -1,0 +1,15 @@
+Two Knights Defence: Fritz variation
+
+Black kicks White's bishop. This position can also arise from the Ulvestad variation.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4 6.c3 b5
+
+6 | 7 | 8 | 9
+1 | ... b5 | Bd3 -
+2 | ... ... | cxd4 bxc4 | dxe5 Qxd5 | O-O Bb7
+3 | ... ... | Bf1 -
+
+References

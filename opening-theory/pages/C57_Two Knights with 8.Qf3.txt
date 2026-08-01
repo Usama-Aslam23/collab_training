@@ -1,0 +1,22 @@
+Two Knights with 8.Qf3
+
+8. Qf3?!
+
+Develops the queen and pins the c6 pawn, as ...cxb5 gives Qxa8.
+
+This variation has become popular in light of the game Nigel Short vs Mark Hebden in which Short won convincingly. However, computer analysis has suggested that Black has full compensation for the pawn.
+Black now faces the prospect of giving up a second pawn or the a8 Rook in order to maintain a development advantage.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.Bb5+ c6 7. dxc6 bxc6
+
+8 | 9 | 10 | 11 | 12 | 13
+1 | Qf3 Qd5 | Qxd5 Nxd5 | Be2 - | +/=
+2 | ... h6 | Ne4 Nd5 | Ba4 Be7 | d3 O-O | O-O f5 | +/= | N. Short v's M. Hebden
+3 | ... Be7 | Bxc6+ Nxc6 | Qxc6+ Bd7 | Qc4 O-O | Nc3 Bf5 | ∞
+4 | ... cxb5 | Qxa8 Bc5 | O-O O-O | b4 Bxb4 | ∞
+Colman's Defence | 5 | ... Rb8 | Bxc6 Nxc6 | Qxc6+ Nd7 | d3 Be7 | Ne4 Rb6 | Qa4 f5 | ∞
+6 | ... ... | Bd3 Be7 | O-O O-O | Re1 Rb4 | Nc3 Rf4 | ∞
+7 | ... ... | ... h6 | Ne4 Nd5 | b3 g6 | Bb2 Bg7 | ∞

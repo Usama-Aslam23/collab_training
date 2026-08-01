@@ -1,0 +1,11 @@
+7...Nb6
+
+Black intends to trade off White's active knight. This move poses an immediate threat, so White's options are fairly limited.
+
+'' puts the knight back in the centre and declines the trade. This is the main line.
+
+8. e3 intends to recapture the knight with the bishop.
+
+8. Ne3 retreats the knight with a tempo on the bishop. The knight is not entirely misplaced here, since White's idea is to clamp down the d5-square and develop the light-squared bishop to g2 instead.
+
+Theory table

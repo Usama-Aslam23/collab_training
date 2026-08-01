@@ -1,0 +1,5 @@
+7. Ke3
+
+This is the move which modern chess engines prefer.
+
+Black continues their plan with Qh4.

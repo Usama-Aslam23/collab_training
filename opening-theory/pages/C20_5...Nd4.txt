@@ -1,0 +1,34 @@
+Parham Attack
+
+5...Nd4!
+
+Black threatens to fork White’s pieces while simultaneously putting pressure on the queen, thereby forcing it to retreat to its original square, resulting in a tempo gain. White has some options, white can respond with Qd1, which retreats the queen to it’s starting square while keeping pressure over the diagonals and protecting the c2 pawn, or Qd3, which does not retreat the queen and still protects the c2 pawn. However, playing Qd3 results in a loss of control over the diagonals. Everything else loses the rook to 6...Nxc2! and 7...Nxa1.
+
+White has a variety of moves to play here.
+
+- Qd1: Qd1 retreats the queen back to the square, saving white from being forked. This move is the best move to play in this position.
+
+- Qd3: An alternative to Qd1, but this lessens the control over the center.
+
+Theory table
+
+{
+!
+!5
+!6
+!7
+!
+-
+Main Line
+Nc3?
+Nd4!
+Qd1
+Bg7
+-/+
+-
+Variation Qd3
+|Nc3?
+Nd4!
+Qd3
+Bg7
+}

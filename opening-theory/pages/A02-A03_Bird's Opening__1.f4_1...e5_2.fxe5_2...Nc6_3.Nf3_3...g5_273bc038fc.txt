@@ -1,0 +1,22 @@
+3...g5!?
+
+This is a committing and demented-looking move. But it is the a standard move in the From's Gambit. The point of 3...g5 to to play ...g4 and kick the f3-knight away, and to discourage kingside castling by White. However, it is certainly not without consequence.
+
+Theory Table
+
+{
++
+!4
+!5
+!
+-
+d4
+g4
+Ng5
+d6
++/=
+-
+h3?!
+}
+
+References

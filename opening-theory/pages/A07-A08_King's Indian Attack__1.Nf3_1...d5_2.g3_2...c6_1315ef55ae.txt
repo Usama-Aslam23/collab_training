@@ -1,0 +1,15 @@
+King's Indian Attack
+
+2...c6
+
+Theory Table
+
+.
+
+1.Nf3 d5 2.g3 c6
+
+3 | 4
+King's Indian Attack | Bg2 Nf6
+c4 Nf6 | to 2.c4 c6 3.g3
+
+References

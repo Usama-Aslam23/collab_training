@@ -1,0 +1,19 @@
+{
+  "fork": 0,
+  "pin": 1,
+  "skewer": 2,
+  "discoveredAttack": 3,
+  "doubleCheck": 4,
+  "exposedKing": 5,
+  "hangingPiece": 6,
+  "trappedPiece": 7,
+  "attraction": 8,
+  "deflection": 9,
+  "interference": 10,
+  "clearance": 11,
+  "sacrifice": 12,
+  "mate": 13,
+  "mateIn1": 14,
+  "mateIn2": 15,
+  "mateIn3": 16
+}

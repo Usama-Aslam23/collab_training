@@ -1,0 +1,24 @@
+Caro-Kann Defence - Advance Variation
+
+Black has a large number of options here. In line with the typical Caro-Kann theme of playing for c5, black usually responds with either 5...Nd7, or 5...c5. Interestingly, highlighting the solidity of the Caro-Kann, the unorthodox moves, except for the tempo-wasting 5...Bg4, and 5...a6, unsuccessfully debuted by Karpov against Anand in 1991, have all shown reasonable success for black.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.e5 Bf5 4.Nf3 e6 5.Be2
+
+5
+Nd7
+c5
+Ne7
+h6
+Bg6
+Bb4+
+Be7
+Qb6
+Bg4
+a6
+h5
+Nh6
+Na6

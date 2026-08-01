@@ -1,0 +1,21 @@
+Trébuchet Gambit
+
+4. Bxf7+?
+
+White sacrifices a bishop to lure Black's king into the open, and then possibly checkmate or win material through Black's poor king safety. While this gambit is unsound, it can be employed in blitz games where Black may be likely to blunder. This opening is similar to the Jerome Gambit.
+
+Theory table
+
+1. e4 e5 2. Nf3 Nf6 3. Bc4 Nxe4 4. Bxf7+
+{
+!4
+!5
+!
+-
+...
+Kxf7
+Nxe5+
+Kg8
+}
+
+__NOTOC__

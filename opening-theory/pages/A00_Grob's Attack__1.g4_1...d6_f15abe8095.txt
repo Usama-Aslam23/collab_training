@@ -1,0 +1,5 @@
+1...d6
+
+Black attacks the g4-pawn with the bishop. White should ignore the attack and play , because after 2... Bxg4?! 3. Bxb7 Nd7 4. Bxa8 Qxa8 White is up one point of material but Black has their queen on an active square and is threatening to capture White's rook on h1.
+
+Protecting the pawn with  is another good choice.

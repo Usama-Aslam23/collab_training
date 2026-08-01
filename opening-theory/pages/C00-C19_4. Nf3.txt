@@ -1,0 +1,13 @@
+French Defence: Exchange Variation: 4. Nf3
+
+White develops the kingside knight in the standard position, allowing White to develop and make preparations for kingside castling.   Often, Black responds with Nf6.
+
+Theory table
+
+.
+
+1.e4 e6 2.d4 d5 3.exd5 exd5 4.Nf3
+4 | 5
+... Nf6 | Bd3 Be7 | =
+
+References

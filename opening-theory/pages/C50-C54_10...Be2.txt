@@ -1,0 +1,13 @@
+Rybasov Gambit
+
+10. Be2
+
+Black has attacked White's queen. If if goes to h3, Black would take the e4 pawn with their queen, if it goes to g3, the e4 pawn would be captured by a knight.
+
+Theory table
+
+.
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.d4 Nxd4 5.Nxe5 Qe7 6. Nxf7 d5 7. Bxd5 Nf6 8. Nxh8 Bg4 9. Bf7+ Kf8 10. Qd3 Be2
+
+References

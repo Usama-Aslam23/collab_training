@@ -1,0 +1,11 @@
+__NOTOC__
+
+1... e5
+
+This is the most normal response since it takes the center and allows development of the dark squared bishop and queen.
+
+Theory table
+
+1.c3 e5
+
+The most common move from Lichess untitled players.

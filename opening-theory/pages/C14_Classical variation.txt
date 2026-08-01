@@ -1,0 +1,11 @@
+4...Be7 · Classical variation
+
+Because Nf6 is no longer pinned, Black threatens to win the e4-pawn.
+
+Any attempt to defend the pawn, e.g. by 5. f3?! or 5. Bd3?!, fails to actually protect the pawn because White's bishop on g5 isn't defended, so Black can simply play 5...Nxe4! and win a pawn (6. Bxe7 Nxc3 7. Bxd8 Nxd1 8. Bxc7 Nxb2 ).
+
+That's why White either moves the e4-pawn to a safe square with ', or eliminates an attacker of e4 by playing . A safe alternative is a transposition to the Exchange variation with '.
+
+Theory table
+
+References

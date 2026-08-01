@@ -1,0 +1,48 @@
+4. Bc4
+
+White develops their bishop to an active square, where it targets Black's weak f7 pawn.
+
+This is a sharp position where several ordinary seeming moves become blunders, as White can take advantage of Black's comparatively passive play to extract material concessions.
+
+4...Be7?, developing the bishop to its only available square, loses the pawn 5. dxe5, because any attempt to recapture it result in Black tactically losing a minor piece due to pressure on f7 (5...dxe5 6. Qd5! or 5...Nxe5 6. Nxe5 dxe5 7. Qh5).
+
+4...Ngf6? develops the knight and seems like an improvement, as it controls the d5 and h5 squares preventing White's queen from infiltrating. But after 5. dxe5 Black still cannot recover the pawn:
+
+- 5...dxe5 allows 6. Ng5! (without ...Be7 g5 is unguarded) and Black has to give up at least a piece to prevent Bxf7 Ke7 Ne7!, trapping the queen.
+- 5...Nxe5 is better, but allows White to seize the f7 pawn and trade queens (5...Nxe5 6. Nxe5 dxe5 7. Bxf7+ Ke7 [to keep guarding the queen] 8. Qxd8+ Kxd8).
+
+The danger after both 4...Be7? and 4...Ngf6? comes from the threat of dxe5, so one option for Black is to play 4...exd4 first, eliminating the pawn. Then Black is free to develop their minor pieces.
+
+The most common line is 4...c6. This adds control to d5 (so if 5. dxe5 dxe5 there is no Qd5) while opening a line for Black's queen to develop.
+
+Theory Table
+
+{| class="wikitable" border="0" cellspacing="0" cellpadding="7"
+-
+!
+! align="left" | 4
+! align="left" | 5
+! align="left" | 6
+! align="left" | 7
+! align="left" | 8
+! align="left" | 9
+! align="left"
+-
+! rowspan="5" align="right" |Hanham Variation
+...exd4|| || || || |
++/=
+-
+...Ne7?? || Ng5d5 || Qh5Ng6 || Bxd5Bb4+ || c3 |
++-
+-
+...Be7? || dxe5Nb6 || Bb3a5 || a4Be6 || Bxe6fxe6 || Nd4
++/-
+-
+...Ngf6? || dxe5Nxe5 || Nxe5dxe5 || Bxf7+Ke7 || Qxd8+Kxd8 || f3
++/-
+-
+...c6 || O-OBe7 || dxe5dxe5 || Ng5 || |
++/-
+}
+
+References =

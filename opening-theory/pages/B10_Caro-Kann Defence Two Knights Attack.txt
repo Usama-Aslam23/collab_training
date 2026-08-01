@@ -1,0 +1,12 @@
+Caro-Kann Defence: Two Knights Attack
+
+Black's two most common moves in this position are 3...Bg4 (the Mindeno Variation) and 3...dxe4.
+
+Theory table
+
+1. e4 c6 2. Nc3 d5 3. Nf3
+
+3 | 4 | 5 | 6 | 7
+Mindeno Variation | ... Bg4 | h3 Bxf3 | Qxf3
+... dxe4 | Nxe4 Nf6 | Qe2 Nxe4 | Qxe4 Nd7 | d4
+... Nf6 | e5 Ne4 | Ne2 Qb6 | d4 e6

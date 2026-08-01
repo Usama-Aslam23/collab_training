@@ -1,0 +1,24 @@
+Open Sicilian with 2...Nc6
+
+Moves:1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3
+
+OK, so Black has a few choices here, and there's nothing wrong with d6 or e6.
+
+Now let's talk about the move that has come from non-existence in the early 70's to a place in the repertoire of every super-GM and left a generation of chess writers wringing their hands in despair at the crazy stuff these kids are getting away with: the dramatic lunge e5!
+
+To state the obvious, e5 kicks White's knight. Of course we know that not every such "tempo-gaining" pawn move is good; the acid test is whether the damage it does to the structure outweighs the inconvenience to the opponent. After ...e5 Black's d-pawn is backward on a half-open file (gasp!) and has no foreseeable prospect of advancing to d5, which means the king's bishop will be stuck behind a pawn on d6 and that d5, with a white knight already just one move away, will be a long-term White outpost.
+
+So for a century or so that was the end of the matter, until everyone started playing the Najdorf: 1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6 followed by, if possible, ...e5! The point being that, after the customary opposite sided castling, in a position in which mutual mating attacks were the order of the day, the stabilisation of the centre brought about by ...e5 was far more relevant than something some Danish chap had said about backward pawns forty years earlier. And while it's true that the king's bishop will never be the jewel of Black's position after d6 and e5, to quote Mihai Suba, "Bad bishops protect good pawns!"
+
+Far from being a liability, the Najdorf structure was something players wanted to force onto the board, avoiding if possible any of the Bg5 or Bc4 nonsense seen in the Najdorf in which the e-pawn must meekly shuffle out to e6. So the idea of an immediate 5...e5 came up. In the 2...d6 line it didn't really work because of 6.Bb5+! exchanging Black's good bishop - this being the reason behind 5...a6 in the Najdorf. But why not try it with the check pre-blocked by 2...Nc6?
+
+Why not indeed, thought Grandmaster Yevgeny Sveshnikov.
+
+Theory table
+
+1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3
+
+5 | 6 | 7
+Nc3 d6 | Bg5 e6 | Qd2 Be7 | +=
+
+References

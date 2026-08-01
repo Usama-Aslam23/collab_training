@@ -1,0 +1,9 @@
+Queen’s Gambit Declined, Blackburne Variation, Main Line
+
+9...Qa5
+
+This move is forced, pinning the a3 pawn to the rook, preventing b2-b4 and supporting ...Nb4 ideas. White has a sideline and 2 mainline moves.
+
+10. Nd2 is the sideline, avoiding the complications of the mainlines. As Nb3 is threatened, black responds with ...Be7.
+
+The mainlines 10. Rd1 and 10. O-O-O are not for the faint of heart, as they lead to wild, extremely complicated positions.

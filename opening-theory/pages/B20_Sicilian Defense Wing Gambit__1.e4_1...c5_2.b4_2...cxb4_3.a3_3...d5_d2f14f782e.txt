@@ -1,0 +1,22 @@
+3...d5!
+
+This is the antidote to the Wing Gambit. Black counterattacks in the center and prevents axb4 due to dxe4, winning a central pawn. White cannot win the pawn back with 4. exd5 Qxd5 5. axb4?? due to 5... Qe5+.
+
+Theory table
+
+{
++
+!4
+!5
+-
+exd5
+Qxd5
+Nf3
+-/=
+-
+e5
+Nc6
+d4
+Qb6
+-/=
+}

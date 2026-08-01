@@ -1,0 +1,11 @@
+Sicilian, Taimanov
+
+Theory table
+
+1.e4 c5 2.Nf3 Nc6 3.Nc3 e6
+
+4 | 5
+Sicilian, Taimanov | d4 cxd4
+Bb5 Nge7
+
+References

@@ -1,0 +1,14 @@
+Vienna Game
+
+As Black knight is under attack, the natural move is .
+
+Theory table
+
+.
+
+1. e4 e5 2. Nc3 Nf6 3. f4 d5 4. fxe4 Nxe4
+
+4
+... Nxe4 | =
+
+References

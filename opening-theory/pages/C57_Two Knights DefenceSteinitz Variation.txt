@@ -1,0 +1,26 @@
+Two Knights Defence:Steinitz Variation
+
+9. Nh3
+
+Steinitz Variation
+Bobby Fischer revived this in the 1960s and Nigel Short in the 1990's.
+It has an equally good reputation as the main line move 9 Nf3.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.Bb5+ c6 7. dxc6 bxc6 8. Be2 h6
+
+9 | 10 | 11 | 12
+1 | Nh3 Bd6 | d3 O-O | Nc3 Nd5 | O-O Rb8 | Kh1 -
+2 | ... Be7 | d3 O-O | Nc3 Nd5 | O-O Rb8 | Kh1 -
+3 | ... g5
+4 | ... Bc5
+5 | ... Rb8
+
+Statistics
+
+Estimated next move likelihood
+g5 34%, Bd6 24.5%, Bc5 24.5%, Be7 7.5% Rb8 5.5%, Bf5 4%
+
+References

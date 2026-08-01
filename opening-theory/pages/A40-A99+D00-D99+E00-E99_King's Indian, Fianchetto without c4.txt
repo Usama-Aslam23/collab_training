@@ -1,0 +1,15 @@
+King's Indian, Fianchetto without c4
+
+3. g3
+
+Theory table
+
+.
+
+1. d4 Nf6 2. Nf3 g6 3. g3
+
+3 | 4 | 5
+King's Indian Defense | Bg7 | c4
+d5 | Bg2
+
+References

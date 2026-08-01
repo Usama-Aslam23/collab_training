@@ -1,0 +1,29 @@
+Black does what White has not, by controlling the center. This may be used in an attempt to close in the freed White rook rather than an attempt to prevent its development outright.
+
+Theory Table
+
+.
+- 1.a4 d5
+
+2
+1 | e4?! - | =+
+2 | Nc3 d4 | =+
+3 | d4 - | =+
+4 | h4 - | =+
+5 | a5 - | =+
+
+All possible White's moves after 1. a4 d5
+
+{| cellspacing="0" cellpadding="10"
+style="text-align:left; vertical-align:top;"|QuickNavigation
+a5Ra3Na3Ra2
+style="vertical-align:top;"|b4b3
+style="vertical-align:top;"|c4c3Nc3
+style="vertical-align:top;"|d4d3
+style="vertical-align:top;"|e4e3
+style="vertical-align:top;"|f4f3Nf3
+style="vertical-align:top;"|g4g3
+style="vertical-align:top;"|h4h3Nh3
+}
+
+References

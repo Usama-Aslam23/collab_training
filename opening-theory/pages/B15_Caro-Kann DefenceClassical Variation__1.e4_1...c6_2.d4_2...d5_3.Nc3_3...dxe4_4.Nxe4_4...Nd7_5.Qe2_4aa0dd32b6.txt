@@ -1,0 +1,34 @@
+5.Qe2?!
+
+This is an unusual looking move, but it creates a subtle mate threat. Black can fall into it very easily in amateur play, and so this move is recommended.
+Black can get mated in one move if he makes an error.
+
+If black plays correctly, it is easier for him to equalize. Black can get mated on move 5.
+
+Theory table
+
+{
++
+Caro-Kann Defence
+Qe2
+Ndf6
+Nf3
+Nxe4
+=
+-
+Caro-Kann Defence
+Qe2
+Ngf6??
+Nd6#
++/-
+-
+Smyslov Variation
+Qe2
+e6
+Nf3
+Ngf6
+=/=
+-
+}
+
+References

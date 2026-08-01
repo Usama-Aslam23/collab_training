@@ -1,0 +1,41 @@
+Sicilian Defense, Dragon Variation, Yugoslav Attack
+
+With 7. f3, White enters the Yugoslav Attack of the Dragon. This move defends White's only center pawn at e4, freeing up the c3-knight. In addition, this move prevents ...Ng4, which was threatened with Black's last move 6...Bg7. Finally, this move is critical for supporting a kingside attack with g4, h4, h5 in the future, aiming to take advantage of the "hook" in the Black kingside (the g6 pawn).
+
+Black has a variety of ways to continue:
+
+The main move is 7...O-O, which gets the king to safety, and aims to setup a sharp and exciting game involving opposite-sides castling. Black can also play 7...Nc6 (Belezky Line) which usually transposes to the mainline with 7...O-O, though without having committed the king into the center, allowing various more options.
+
+Another way to continue includes 7...a6, which combines elements of the Dragon and the Najdorf, and is therefore known as the "Dragondorf". Black aims to continue with b5 b4 in the future and accelerate his attack on the queenside.
+
+Theory Table
+
+{| class="wikitable"
++
+7
+8
+9
+-
+Yugoslav Attack
+...
+O-O
+Qd2
+Nc6
+Bc4
+Bd7
+∞
+-
+Belezky Line
+...
+Nc6
+Qd2
+Bd7
+O-O-O
+Rc8
+∞
+-
+Wing Attack
+...
+h5
+∞
+}

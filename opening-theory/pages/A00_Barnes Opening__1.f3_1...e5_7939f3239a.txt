@@ -1,0 +1,15 @@
+Barnes Opening
+
+1... e5
+
+The e5 move opens diagonals for both the Black queen and the kingside bishop and important stakes a claim to d4. Now White has to worry about Qh4 later on.
+White already has the worse position, with trouble developing and putting pressure on the center, especially d4, and with many kingside weaknesses. This is not a desirable position for white, which is why 1.f3 never occurs among serious chess players.
+
+Of note here is the blunderous move ??, which allows 2...Qh4#, the fastest possible checkmate.
+
+1... e5
+1 | 2
+f3 e5 | e4 Bc5
+... ... | d4 exd4
+... ... | g4?? Qh4#
+... ... | Kf2?! d5

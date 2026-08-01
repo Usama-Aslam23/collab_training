@@ -1,0 +1,15 @@
+7. Be2??
+
+The worse of the two moves, but White was losing anyway. 7...Nf3# is the finish to this game.
+
+Theory table
+
+{| class="wikitable"
++
+!7
+!
+-
+...
+Nf3#
+0-1
+}

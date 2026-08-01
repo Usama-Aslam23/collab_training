@@ -1,0 +1,6 @@
+11...f6
+
+This is the old mainline. Black protects the knight with a pawn in order to protect the knight.
+The usual continuation after f6 is 12. O-O Nc5 13. Ne3 Bg6 14. b4.
+
+Theory table

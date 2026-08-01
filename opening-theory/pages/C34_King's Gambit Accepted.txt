@@ -1,0 +1,16 @@
+Becker's Defence
+
+The idea of Becker's Defence 3...h6 is to play 4...g5 without having to fear 5.h4, which would simply be answered with 5...Bg7.
+
+We do not need to worry about 4.d4 as 4...g5 can secure the f4-g5-h6 pawn chain.
+
+Theory table
+
+.
+
+1.e4 e5 2.f4 exf4 3. Nf3 h6
+
+4
+d4 g5
+h4 Be7
+b3 d6

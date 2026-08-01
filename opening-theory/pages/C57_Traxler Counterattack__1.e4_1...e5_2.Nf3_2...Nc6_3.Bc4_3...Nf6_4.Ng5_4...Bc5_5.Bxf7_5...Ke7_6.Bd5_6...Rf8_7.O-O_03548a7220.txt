@@ -1,0 +1,10 @@
+Traxler Counterattack
+
+This is the natural move, defending the f2-pawn. White's king, however, has now committed to the kingside, which can bring some tactical possibilities to Black's play.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5. Bxf7+ Ke7 6. Bd5 Rf8
+
+References

@@ -1,0 +1,17 @@
+Caro-Kann Defence:Classical Variation
+
+White can, and almost always does, stick to the main line, with Ng3, forcing the bishop back, but the ambitious Nc5, and the aggressive Burris Gambit have given white surprising success.
+
+Theory table
+
+5
+Main Line | Ng3 | =
+Nc5 | =
+Burris Gambit | Bd3!? | =
+Bd3 e6 | Nf3 Bg4 | Be3 Nf6 | Nxf6+ Qxf6 | Be2 Nd7 | 0-0 Bd6 | Qd3 0-0 | c3 =
+Qf3 | =
+Nc3 | =
+f3 | =
+Ng5 | =
+
+References

@@ -1,0 +1,17 @@
+Caro-Kann Exchange Variation
+
+This move defends the d4-pawn, while still prohibiting the development of black's light squared bishop to either f5 or g4.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.exd5 cxd5 4. Bd3 Nc6 5.c3
+
+5
+Nf6
+Qc7
+g6
+e6
+e5
+a6

@@ -1,0 +1,86 @@
+Tayler Opening
+
+3. Be2
+
+The Tayler Opening is a timid and less common response to 2...Nc6. Instead of going for an Italian, Ruy Lopez or Scotch, White chooses a quiet developing move that prepares castling kingside.
+
+Black has multiple responses to this, such as:
+
+- 3...Nf6, developing the knight and hitting the e4 pawn.
+- 3...Bc5?, developing the bishop to an active square while eyeing f2, but allowing 4. Nxe5!
+- 3...d6, reinforcing e5 even more and opening up the c8 bishop.
+- 3...d5, aggressively attacking the center and opening the c8 bishop.
+
+Theory table
+
+{| class="wikitable"
++
+!
+!3
+!4
+!5
+!6
+!
+-
+!
+...
+Nf6
+=
+-
+!Inverted Hanham
+...
+...
+d3
+d5
+Nbd2
+Bc5
+c3
+O-O
+=
+-
+!Basman Gambit
+...
+...
+d4
+exd4
+e5
+Ng4
+O-O
+Be7
+⩱
+-
+!
+...
+Bc5?
+Nxe5!
+Nxe5
+d4!
+Bd6
+dxe5
+Bxe5
+±
+-
+!
+...
+d6
+d4
+exd4
+Nxd4
+Nf6
+Nxc6
+bxc6
+⩲
+-
+!
+...
+d5
+exd5
+Qxd5
+Nc3
+Qd6
+O-O
+Be6
+⩲
+}
+
+References

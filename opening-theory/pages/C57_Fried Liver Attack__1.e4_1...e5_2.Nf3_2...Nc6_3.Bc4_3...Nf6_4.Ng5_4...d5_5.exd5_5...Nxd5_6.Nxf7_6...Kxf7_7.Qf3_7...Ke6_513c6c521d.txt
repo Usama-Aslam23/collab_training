@@ -1,0 +1,15 @@
+Fried Liver Attack
+
+7...Ke6
+
+Moving out of check, and attempting to defend the knight.
+
+Theory Table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6. Nxf7 Kxf7 7. Qf3+ Ke6
+
+8 | 9 | 10
+Nc3 Nb4 | a3 Nxc2 | Kd1 Nxa1
+
+References

@@ -1,0 +1,5 @@
+6...Nbd7
+
+This is a simple developing move. White's only real follow-up is 7. Nxc4, keeping the knights in the center and recapturing the c4 pawn.
+
+Theory table

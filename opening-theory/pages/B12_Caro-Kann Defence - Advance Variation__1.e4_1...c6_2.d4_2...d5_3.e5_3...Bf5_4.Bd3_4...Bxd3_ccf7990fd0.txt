@@ -1,0 +1,12 @@
+Caro-Kann Defence - Advance Variation
+
+The most commonly played response to 4.Bd3. White will invariably take with the Queen.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.e5 Bf5 4. Bd3 Bxd3
+
+3
+Qxd3

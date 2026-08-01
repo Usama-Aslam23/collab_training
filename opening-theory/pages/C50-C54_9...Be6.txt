@@ -1,0 +1,19 @@
+Rybasov Gambit
+
+9... Be6
+
+Black has covered a check with their bishop. From this position there is a couple of variations:
+
+10. Bxe6+??. This move is the most obvious one and the blunder. After a natural 10... Qxe6 move White don't have any way of defending both the knight on e5 and the pawn on e4.
+
+10. Bxb7?. The fun fact is that after 10... Rb8 the bishop on b7 is dead. Trying to escape the attack by 11. Ba6? move is bad because of 11... Bd5! and black is victorious again because of the same reason as after 10. Bxe6+ move.
+
+10. c3!. Black will go 10... Nc6 and after the only 11. Ng4! move, after a series of trades Black will end up in a more pleasant position.
+
+Theory table
+
+.
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.d4 Nxd4 5.Nxe5 Qe7 6. Nxf7 d5 7. Bxd5 Nf6 8. Bg5 O-O 9. Ne5+ Be6
+
+References

@@ -1,0 +1,13 @@
+Open Sicilian
+
+3...e6
+
+Theory table
+
+.
+
+1.e4 c5 2.Nf3 Nc6 3.d4 e6
+
+4 | 5
+Sicilian, Taimanov | Nc3 cxd4 | to 3.Nc3 e6 4.d4
+c3 | to 3.c3 e6 4.d4

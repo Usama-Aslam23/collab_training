@@ -1,0 +1,14 @@
+English Opening: Great Snake Variation
+
+A transposing move.
+
+Theory table
+
+.
+
+1.c4 g6
+2
+Nc3 Bg7 | =
+g3 Bg7 | =
+d4 Bg7 | =
+Adorján Defense | e4 e5 | =

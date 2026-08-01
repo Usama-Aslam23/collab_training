@@ -1,0 +1,13 @@
+6. bxc3
+
+This is the main line of the Winawer variation of the French defence. The Winawer is a sharp and tactical variation of the French. White usually attempts to take the undefended g-pawn with Qg4.
+
+Black's best move is '', developing the knight such that it defends g8 and can possibly reroute to f5, where it pressures White's centre.
+
+', the Classical variation', backs the c-pawn and develops the queen to a good square.
+
+' enters the Portisch-Hook variation' where Black tries to provoke some more queenside weaknesses early on.
+
+'' is the rarest of the variations. Black allows 7. Qg4 and has to defend their queenside with 7...g6, leading to some very weak dark squares around their kingside.
+
+Theory table

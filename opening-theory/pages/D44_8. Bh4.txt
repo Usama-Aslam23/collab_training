@@ -1,0 +1,5 @@
+8. Bh4
+
+White retains the pin on Black's knight, threatening to take it with the pawn. Black must respond adequately with '', removing the bishop from the diagonal.
+
+Theory table

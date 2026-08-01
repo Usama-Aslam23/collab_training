@@ -1,0 +1,13 @@
+Traxler Counterattack
+
+9. Qb3
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5. Bxf7+ Ke7 6. Bd5 Rf8 7. O-O d6 8. c3 Bg4
+
+9 | 10 | 11 | 12
+1 | Qb3 Bb6 | Bxc6 bxc6 | h3 h6 | hxg4 hxg5 | d4 Qd7
+
+References

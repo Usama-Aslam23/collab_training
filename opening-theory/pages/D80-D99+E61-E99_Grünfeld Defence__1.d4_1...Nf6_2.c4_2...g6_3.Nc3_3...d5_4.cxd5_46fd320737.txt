@@ -1,0 +1,12 @@
+Grünfeld Defence - Exchange Variation
+
+White captures the lone central black pawn and forces Nxd5, after which White can create a huge center with e4.
+
+Theory table
+
+.
+
+1. d4 Nf6 2. c4 g6 3.Nc3 d5 4.cxd5
+
+4 | 5 | 6 | 7 | 8
+cxd5 Nxd5 | e4 Nxc3 | bxc3 Bg7 | Bc4 O-O | Ne2 Nc6 | +/=

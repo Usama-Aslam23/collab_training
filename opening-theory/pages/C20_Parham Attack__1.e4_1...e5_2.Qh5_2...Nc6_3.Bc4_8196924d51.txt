@@ -1,0 +1,20 @@
+Parham Attack
+
+3. Bc4
+
+With this aggressive move, White now threatens checkmate called "Scholar's Mate" by taking the pawn on f7 with the queen. Black has some ways to adequately prevent this mate from happening. The two decent replies are 3...g6 and 3...Qe7. Kasparov chose Qe7 when he met this position in a game against the actor Woody Harrelson in a consultation game.
+
+At the lower level many players may be tempted to play 3…Nf6?? attacking White’s queen. However, Black leaves f7 undefended, and White can play the move they were intending to play when 2. Qh5 was played: 4. Qxf7#!, known as the Scholar’s Mate.
+
+Theory table
+
+.
+
+1. e4 e5 2. Qh5 Nc6
+
+3 | 4 | 5 | 6
+Bc4 g6 | Qf3 Nf6 | Ne2 Bg7 | Nbc3 d6 | =/+
+Bc4 g6 | Qf3 Nf6 | Qb3 Nd4 | =/+
+... Qe7 | Nf3 Nf6 | Qh4 d6 | d3 h6 | =
+... Nh6 | d3 g6 | Qf3 | +/=
+Scholar's mate | ... Nf6?? | Qxf7#!

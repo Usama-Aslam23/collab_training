@@ -1,0 +1,3 @@
+The move 4.d3 defended e4 but also threatened to snaffle the f5-pawn into the bargain, because now Black won't have the instant rejoinder ...e4.
+
+4...fxe4 is the only move to justify the Black pawn thrust.

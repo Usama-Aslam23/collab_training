@@ -1,0 +1,66 @@
+1. Nf3 · Zukertort opening
+
+1. Nf3 is the third most popular initial move. It is highly flexible and often transposes into lines better known through other move orders, though some independent lines are possible. White reckons that Nf3 will almost certainly be a useful move sooner or later, whereas every pawn move is an irrevocable commitment, so 1. Nf3 keeps White's options open.
+
+This means it is a useful transpositional tool. White can feel out how Black wishes to play then transpose into their preferred line. For example, a player who hates facing the queen's gambit declined, but doesn't mind the Dutch defence might play 1. Nf3 and only follow with 2. d4 if Black plays 1...f5.
+
+Because 1. Nf3 controls the e5 square, 1...e5? would be quite bad. Therefore White can use this move order to avoid certain continuations with ...e5: if they wish to play the classical Nimzo-Larsen attack (1. b3 d5) but avoid the modern line (1. b3 e5); or a symmetrical English (1. c4 c5) but not a reversed Sicilian (1. c4 e5); they may choose to start with 1. Nf3.
+
+Black's main way to play is to deny White 2. e4 with either 1...Nf6 or 1...d5. This leads to a number of transpositions and some more independent lines.
+
+1...d5 takes space in the centre and prevents White from playing 2. e4?. The main replies are:
+- 2. d4, which often leads to the Colle system or the queen's gambit by transposition;
+- 2. g3, the king's Indian attack, otherwise seen in the French defence;
+- 2. c4, the Réti, one of the most "independent" lines after 1. Nf3;
+- 2. b3, the classical variation of the Nimzo-Larsen.
+- 2. d3, with the idea of Nbd2 and e4, the old Indian attack.
+- If 2. e4? is played anyway, this is the Tennison gambit, otherwise reached from the Scandinavian defence 1. e4 d5 2. Nf3?.
+
+1...Nf6 is the most common reply in high-level chess. Black also avoids making a committing pawn move. Chief replies are:
+- 2. d4, often transposing either to an Indian defence or to a 1. d4 d5 opening.
+- 2. c4, transposing into the English opening,
+- 2. g3, again with the idea of Bg2 and the king's Indian attack.
+
+1...c5 looks to prevent 2. d4 instead. This invites White to transpose into the Sicilian defence with 2. e4, or the symmetrical English with 2. c4.
+
+1...e5? has a name, the Ross gambit, but just loses a pawn immediately. If played anyway, it's sometimes with the idea of 2. Nxe5 Nc6?! 3. Nxc6 dxc6, called (for whatever reason) the Walrus.
+
+1...Nc6, called the black mustang defence, invites White to transpose to normality with 2. e4 e5. However, it doesn't prevent 2. d4 because the d4 square will immediately be protected by White's queen.
+
+1...g6 is the Kingside Fianchetto. Black decides to fianchetto their kingside bishop on g7, which has ideas of transposing into a Modern Defence after 2. e4 Bg7 3. d4, or White can copy with 2. g3.
+
+1...e6 is the Queen's Gambit Invitation. If 2. d4 or 2. c4 is played, it could transpose to a Queen's Gambit Declined. 2. e4 transposes to the Knight Variation of the French Defence.
+
+1...d6 is the Pirc Invitation which may transpose into a 2. Nf3 Pirc Defence after 2. e4 or an Indian Defence after 2. d4 Nf6. A unique option after 2. d4 is 2...e5?, the dubious Vos Gambit.
+
+1...c6 is the Slav Invitation. Although more passive than other responses to 1. Nf3, this is nonetheless playable and relatively good and can transpose into a Slav after 2. d4 d5 3. c4.
+
+Rarer moves include:
+
+- 1...b6, the Queenside Fianchetto Variation trying to fianchetto on b7.
+- 1...f6?, the Arctic Defence, preparing e5, although 1...d6 is a better way of doing so.
+- 1...a6?!, the St. George Defence, playing in the style of the St. George that is 1. e4 a6.
+- 1...a5?!, the Ware Defence, does nothing to help Black's position.
+- 1...h6?!, the Basman Defence, prepares g5.
+- 1...g5?, the Herrstrom Gambit, an unsound gambit with the idea of kicking the knight around after 2. Nxg5 e5.
+- 1...b5?!, the Polish Defence, playing a Polish/Orangutan Opening with colors reversed.
+
+History
+
+When Indian chess master Moheschunder Bannerjee's games with John Cochrane were published in the 1850s in Britain, they introduced ideas on flank and fianchetto openings from Indian chess (such as the "Indian defence") to European chess, and included the earliest games with 1. Nf3.
+
+Johannes Zukertort (1842―1888) was a master chess player, known for competing against Wilhelm Steinitz in 1886 in what is considered to be the first "official" World Chess Championship. He employed 1. Nf3 in some of his games in his 1880 match against Samuel Rosenthal and used it intermittently from then on.
+
+Depending on who you ask, 1. Nf3 is the Zukertort and the continuation 1...d5 2. c4 is the Réti, for Richard Réti, or 1. Nf3 is the Réti and 1. Nf3 d5 2. c4 is the Réti gambit.
+
+Theory table
+
+1. Nf3
+
+1 | 2 | 3 | 4 | 5 | 6
+Nf3 d5 | g3 Nf6 | Bg2 c6 | O-O Bg4 | d3 Nbd7 | Nbd2 e5 | =
+... Nf6 | d4 | See | 1. d4 | Nf6 | 2. Nf3
+... c5 | g3 Nc6 | Bg2 g6
+... g6 | e4
+... d6 | d4 Bg4 | =
+... f5 | e4 fxe4 | Ng5 Nf6 | =

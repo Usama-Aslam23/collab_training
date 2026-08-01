@@ -1,0 +1,15 @@
+8...Qxd4??
+
+This move recaptures the knight, only to lose the queen.
+
+Theory table
+
+{
++
+!9
+!
+-
+Bb5+!
+...
++-
+}

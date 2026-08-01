@@ -1,0 +1,13 @@
+Rybasov Gambit
+
+8... O-O!
+
+Despite the fact that the knight from f7 can retreat with check, it hasn't any dangerous for Black squares to go to.
+
+Theory table
+
+.
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.d4 Nxd4 5.Nxe5 Qe7 6. Nxf7 d5 7. Bxd5 Nf6 8. Bg5 O-O
+
+References

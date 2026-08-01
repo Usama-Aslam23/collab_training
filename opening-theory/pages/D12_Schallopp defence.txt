@@ -1,0 +1,9 @@
+4...Bf5 · Schallopp defence
+
+Black makes use of the opportunity to develop the light-squared bishop. They don't have to be afraid of 5. cxd5 cxd5 6. Qb3 Qc7 since the f6-knight prevents Qb3 from being an effective fork of the b7 and d5 pawns.
+
+White's most promising response is '', developing the pieces actively and putting more pressure on d5.
+
+The most popular alternatives are 5. cxd5, transposing into the exchange variation where White's dark-squared bishop is stuck behind the pawns, and 5. Bd3, trading off the light-squared bishops.
+
+Theory table

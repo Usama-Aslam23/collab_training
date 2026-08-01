@@ -1,0 +1,3 @@
+Greco’s Gambit
+
+This is the traditional way to block the bishop check. With 7. Nc3, white does sacrifice the e4 pawn, but aims to get a dangerous initiative

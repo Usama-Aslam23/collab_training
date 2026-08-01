@@ -1,0 +1,18 @@
+Benko Opening
+
+1...d5
+
+This is Black’s most common reply. By placing a pawn in the centre, White must react fast so as to not surrender the whole centre to Black. Moves like 2. Bg2 or 2. Nf3, continuing on with the hypermodern theme, or 2. d4, striking back in the centre, are all seen and considered viable.
+
+Statistics
+
+Theory table
+
+.
+
+1.g3 d5
+
+King's Indian Attack | Nf3 Nf6 | to 1.Nf3 d5 2.g3
+Uncommon Opening | Bg2 Nf6
+
+References

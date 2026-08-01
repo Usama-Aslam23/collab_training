@@ -1,0 +1,17 @@
+Caro-Kann Exchange Variation
+
+Qc8 is most common, though Qd7 allows the option of queenside castling, as well as Rc8.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.exd5 cxd5 4. Bd3 Nc6 5.c3 Nf6 6. Bf4 Bg4 7. Qb3
+
+7
+Qc8
+Qd7
+Na5
+Qb6
+e6
+b6

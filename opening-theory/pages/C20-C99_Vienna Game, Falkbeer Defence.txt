@@ -1,0 +1,28 @@
+Vienna Game, Falkbeer Defence
+
+As White, you still have designs on playing f4, but Black with their knight sortie has challenged your control of d5. Should you fight back, or ignore this distraction?
+
+- White has had enough of Black's e-pawn and feels an open f-file would be useful in their later attack. This is a King's Gambit but with Nc3 added so f4 becomes a real threat to the e5 pawn.
+
+- White again restrains themselves from the committal f4 and places another piece where it controls d5. With a little co-operation from Black, White may now head towards one of the most terrifying opening positions yet discovered...
+
+Less critical alternatives are:
+
+- the Mengarini Variation, preventing Bb4, but this bishop has at least one other good square.
+
+- Having challenged Black to some old-fashioned fisticuffs, White sadistically transposes to a solid King's Indian Attack.
+
+Theory table
+
+.
+
+1. e4 e5 2. Nc3 Nf6
+
+3
+f4 d5 | =
+Four Knights | Nf3 Nc6 | = see 2. Nf3 Nf6 3. Nc3
+Bc4 Nc6 | =
+Mengarini Variation | a3 - | =
+d3 - | =
+
+References

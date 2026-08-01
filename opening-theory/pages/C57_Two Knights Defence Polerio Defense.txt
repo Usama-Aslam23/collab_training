@@ -1,0 +1,17 @@
+Two Knights Defence: Polerio Defense
+
+5...Na5
+
+This is Black's best move. It attacks the bishop and gets out of the way of the pawn's attack.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5
+
+6
+Main Line | Bb5+ c6 | +/=
+b3 h6 | =
+6. d3: Morphy Variation | d3 h6 | =
+
+References

@@ -1,0 +1,42 @@
+Fried Liver Attack
+
+6. Nxf7! is an aggressive Knight sacrifice. With no sensible way to decline, Black's King becomes exposed while White gains momentum in development.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5
+{| class="wikitable"
++
+!Fried Liver Attack
+!6.
+!7.
+!8.
+-
+Fried Liver Attack
+Nxf7!
+Kxf7
+Qf3+
+Ke6
+Nc3+-
+-
+Fried Liver Attack
+Nxf7+!
+Kxf7
+Qf3+
+Ke8!?
+Qxd5±
+-
+Fried Liver Attack
+Nxf7+!
+Kxf7!
+Qf3+
+Kg8??
+Bxd5+
+Qxd5
+9. Qxd5+
+Be6
+10. Qxe6#
+}
+
+References

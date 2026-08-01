@@ -1,0 +1,18 @@
+Queen's Pawn Opening
+
+2...e6
+
+A typical black move in Queen's Pawn Openings, 2...e6 allows black to develop the f8 bishop, after which castling will be possible.
+
+Theory table
+
+1. d4 Nf6 2. Nf3 e6
+
+3
+c4 ... | = to 2. c4 e6 3. Nf3
+Bg5 ... | =
+g3 ... | =
+e3 d5 | =
+Bf4 ... | =
+
+References

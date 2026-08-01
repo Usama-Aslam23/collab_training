@@ -1,0 +1,13 @@
+Giuoco Piano Gambit
+
+7...Bb6
+
+Theory table
+
+.
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O Nf6 5.c3 O-O 6.d4! exd4 7.cxd4 Bb6
+
+8 | 9 | 10
+Nc3 d6 | h3 Bd7 | Bg5 | =
+Nc3 Ba5 | a3 b6 | b4 g5 | =

@@ -1,0 +1,42 @@
+Panteldakis Countergambit Accepted
+
+3. exf5
+
+White takes on f5 and threatens Qh5+.
+
+Theory table
+
+{
+!
+!3
+!4
+!5
+!
+-
+!Greco Variation
+...
+Qh4+
+g3
+Qe7
+fxe5
+Qxe5+
+±
+-
+!Shirazi Line
+...
+exf4
+Qh5+
+Ke7
+Nc3
+Nf6
+±
+-
+!Schiller's Defence
+...
+Bc5
+Qh5+
+Kf8
+fxe5
+Qe7
+±
+}

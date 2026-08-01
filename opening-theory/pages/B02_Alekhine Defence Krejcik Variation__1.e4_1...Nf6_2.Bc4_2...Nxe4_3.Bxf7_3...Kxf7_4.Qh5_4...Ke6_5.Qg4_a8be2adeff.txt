@@ -1,0 +1,7 @@
+Alekhine Defense: Krejcik Variation
+
+5. Qg4+!
+
+White still manages to win the piece back and will be able to attack Black's incredibly unsafe king on E6.
+
+1.e4 Nf6 2. Bc4 Nxe4 3. Bxf7+ Kxf7 4. Qh5+ Ke6?! 5. Qg4+!

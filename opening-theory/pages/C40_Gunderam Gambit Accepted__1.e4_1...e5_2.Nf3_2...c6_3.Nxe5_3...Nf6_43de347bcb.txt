@@ -1,0 +1,13 @@
+__NOTOC__
+
+This move has a little trap in it. There is a move that lets 3. Nxe5 backfire.
+
+Some moves are:
+
+- !? is a crazy line that sacrifices a knight for 2 pawns, but white may get some compensation from it.
+
+- '' defends the pawn and develops the other knight.
+
+- '' gives back the pawn to gain space in the center.
+
+?? is out of the question as 4...Qa5+! wins the knight.

@@ -1,0 +1,12 @@
+5...dxe5??
+
+Apparently a reasonable move, to recapture the pawn, is instead a blunder. White played 5. dxe5 to open up their d-file, and can now reply 6. Qd5! and threaten Qxf7#. Black must give up a minor piece knight to defend it.
+
+Theory Table
+
+{
++
+Qd5
+Nh6
+Bxh6
+}

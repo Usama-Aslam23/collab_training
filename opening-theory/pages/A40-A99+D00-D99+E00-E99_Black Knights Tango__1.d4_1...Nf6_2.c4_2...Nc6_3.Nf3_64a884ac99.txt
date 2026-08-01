@@ -1,0 +1,18 @@
+Black Knights Tango
+
+3. Nf3
+
+With this common reply to the Tango White prevents Black from the central break e5. Black now has a choice of supporting a d5 or a e5 advance.
+
+Theory table
+
+.
+
+1. d4 Nf6 2. c4 Nc6 3. Nf3
+
+3 | 4 | 5 | 6
+Nf3 e6 | a3 d6 | Nc3 g6 | e4 Bg7 | +=
+... e5 | d5 e4 | dxc6 exf3 | cxb7 Bxb7 | +=
+... d6 | Nc3 e5 | d5 Ne7 | e4 Ng6 | +=
+... d5 | cxd5 Qxd5 | Nc3 Qa5 | Bd2 Qh5g6 | +=
+... g6 | d5 Nb8 | b3 Bg7 | Bb2 d6 | +=

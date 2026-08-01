@@ -1,0 +1,21 @@
+Two Knights Defence
+
+8 ... h6
+
+White now has two choices to place the knight either out of immediate play on h3 or the more normal f3 square where it can be provoked again with 8 ... e4
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.Bb5+ c6 7. dxc6 bxc6 8. Be2 h6
+
+9
+Steinitz Variation | Nh3 -
+Main Line | Nf3 -
+
+Statistics
+
+Estimated next move likelihood
+Nf3 66%, Nh3 34%
+
+References

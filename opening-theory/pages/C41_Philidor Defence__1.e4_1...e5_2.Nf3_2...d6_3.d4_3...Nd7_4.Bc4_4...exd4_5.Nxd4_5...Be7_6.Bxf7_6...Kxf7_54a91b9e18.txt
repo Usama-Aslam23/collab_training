@@ -1,0 +1,20 @@
+6...Kxf7
+
+This move accepts the sacrifice. White needs to find another brilliant move to win.
+
+Theory table
+
+{
++
+!7
+!8
+!9
+!
+-
+Ne6!!
+Kxe6
+Qd5+
+Kf6
+Qf5#
+1-0
+}

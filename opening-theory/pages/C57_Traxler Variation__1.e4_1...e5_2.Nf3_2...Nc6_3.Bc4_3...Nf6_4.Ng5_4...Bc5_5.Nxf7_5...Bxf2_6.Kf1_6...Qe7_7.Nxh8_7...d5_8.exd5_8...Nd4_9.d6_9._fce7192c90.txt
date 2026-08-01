@@ -1,0 +1,5 @@
+9... Qxd6
+
+At this point, White often prefers to play 10. Nf7. After 10...Qc5 11. d3, Black will be able to launch a strong attack on the White king, especially with an activated bishop pair after Bg4. White's strategy involves moving their king to safety on g1 at one point and trading off material. With perfect defense, Black can regain their disadvantage in material, but there is no forced checkmate.
+
+10. c3 can also be played first with 10...Bg4 11. Nf7 but this is less concrete and likely favors Black. Additionally, 10...Bg4 11.Qa4+ leads to a perpetual check and draw with best play (see below).

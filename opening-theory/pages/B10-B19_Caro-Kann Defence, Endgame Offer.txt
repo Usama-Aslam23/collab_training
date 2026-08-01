@@ -1,0 +1,15 @@
+Caro-Kann Defence, Endgame Offer
+
+White should capture with their bishop.
+
+Theory table
+
+.
+- 1.e4 c6 2.d3 d5 3. Nf3 dxe4 4. Ng5 dxe3
+
+.. d5
+.. e5
+.. g6
+.. d6
+
+References

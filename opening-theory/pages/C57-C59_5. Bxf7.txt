@@ -1,0 +1,39 @@
+Two Knights Defence
+
+5. Bxf7+
+
+White correctly captures with the bishop, putting Black in check. With Black given no chance at counterplay, White now has a long-term goal of attacking with their queen and minor pieces on the kingside.
+
+Theory table
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Nxe4 5. Bxf7+
+
+{| border="0" cellspacing="0" cellpadding="4"
+		! align="left"
+		! align="left"
+		! align="left" |5
+		! align="left" |6
+		! align="left" |7
+	|-
+		! align="left"
+		! align="right"
+		|Bxf7+Ke7
+		|d4d5
+		|Nc3
+		| +=
+	|-
+		! align="left"
+		! align="right"
+		|...Nxd4
+		|Nc3Nf6
+		| +=
+	|-
+		! align="left"
+		! align="right"
+		|...h6
+		|Nxe4
+Kxf7
+		| +=
+}
+
+References

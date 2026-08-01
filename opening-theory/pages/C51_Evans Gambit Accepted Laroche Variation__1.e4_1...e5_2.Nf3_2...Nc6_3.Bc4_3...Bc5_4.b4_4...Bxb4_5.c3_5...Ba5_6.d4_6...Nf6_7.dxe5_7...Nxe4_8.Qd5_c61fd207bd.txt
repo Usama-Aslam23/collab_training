@@ -1,0 +1,3 @@
+8. Qd5!
+
+White will win Black's knight on e4 as both it and mate on f7 is threatened (for example 8...Nxc3?? 9. Qxf7#). After Black plays 8...O-O or 8...Qe7, White will take the knight on e4.

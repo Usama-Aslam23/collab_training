@@ -1,0 +1,11 @@
+10...Nbd7
+
+Black defends the knight on f6 again to prevent 11. Bxf6 forking the queen and the rook.
+
+This is the first big branching point in the Botvinnik variation. White has two main options.
+
+'', the Lilienthal variation, delays capturing the knight on f6 and prepares to fianchetto White's light-squared bishop.
+
+'' takes the hanging knight immediately. While it often transposes back into the Lilienthal, it gives Black more options to deviate from the Lilienthal.
+
+Theory table

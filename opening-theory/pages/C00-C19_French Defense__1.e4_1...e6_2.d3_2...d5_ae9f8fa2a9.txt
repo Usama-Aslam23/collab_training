@@ -1,0 +1,15 @@
+King's Indian Attack
+
+2...d5
+
+Black continues with the mainline French moves whereas white is preparing to enter a King's Indian Attack setup after Nd2. White can also transpose to other openings.
+
+Theory Table
+
+.
+
+1.e4 e6 2.d3 d5
+
+3 | 4
+French Defense | Nd2 Nf6
+Qe2 Nf6

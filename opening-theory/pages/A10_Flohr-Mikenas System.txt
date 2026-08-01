@@ -1,0 +1,14 @@
+Flohr-Mikenas System
+
+3...c5
+
+Theory table
+
+.
+
+1.c4 Nf6 2. Nc3 e6 3. e4 c5
+
+4 | 5 | 6
+e5 Ng8 | Nf3 Nc6 | d4 cxd4 | +=
+
+References

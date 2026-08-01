@@ -1,0 +1,5 @@
+Bishop's Opening: Berlin Defence, Greco Gambit
+
+5. Kf1??
+
+This move may seem safe as it walks the king to a square that looks defended, but in fact it loses to an immediate checkmate, 5...Qf2#.

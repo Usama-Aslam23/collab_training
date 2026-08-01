@@ -1,0 +1,22 @@
+Modern Defence
+
+White now has several choices of pawn structure to adopt. The most flexible move is , giving White some time before deciding. However, it denies the access to the Averbakh Variation (), the Geller's System( and 4. Nf3) and the Three Pawns Attack ( and 4. f4).
+
+ is also possible and will transpose early into the other variations.
+ is an attacking move that was discovered by Bobby Fischer. It aims to weaken Black's kingside pawn structure and make Black's king more vulnerable. Black may have difficulties castling in some lines arising from this move.
+
+Theory table
+
+.
+
+1. e4 g6 2. d4 Bg7
+
+3 | 4 | 5 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14
+Main Variation | Nc3 - | =
+c3 - | =
+h4 - | =
+Averbakh Variation | c4 - | =
+Nf3 - | =
+e5 d6 | Nf3 Bg4 | exd6 Qxd6 | c3 Nc6 | Be2 Bxf3 | Bxf3 Rd8 | Qe2 Nf6 | Na3 a6 | Nc4 Qd7 | Bf4 0-0 | 0-0-0 Nd5 | =
+
+References

@@ -1,0 +1,13 @@
+3...Nf6
+
+Theory table
+
+.
+
+1. e4 e5 2.f4 exf4 3.Bc4 Nf6
+
+4 | 5
+Nc3 | =
+d3 | =
+
+- Modern Chess Openings: MCO-14. 1999. Nick de Firmian, Walter Korn. .

@@ -1,0 +1,9 @@
+6...Na6 · Lasker variation
+
+This move has a similar idea to the Smyslov variation: to bring the knight to the outpost on b4. White can continue playing in their usual fashion: 7. Bxc4 Nb4 8. O-O e6 9. Qe2, after which White will be able to play e4 without any issues. 9. Ne5 transposes to a line that can be reached from the Krause attack with 6...Na6, as can be seen in Carlsen - Vladimir, 2008.
+
+History
+
+This move was first played by, and named after, Emanuel Lasker in a game against Boris Verlinsky in 1925.
+
+Theory table

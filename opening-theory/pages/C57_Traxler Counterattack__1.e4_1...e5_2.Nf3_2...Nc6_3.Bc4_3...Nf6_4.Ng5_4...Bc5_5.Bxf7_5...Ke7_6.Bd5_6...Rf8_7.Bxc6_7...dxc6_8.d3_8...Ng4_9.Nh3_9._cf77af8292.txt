@@ -1,0 +1,14 @@
+Traxler Counterattack
+
+10... Kd7
+Protecting the Queen and avoiding the Qh5 check. This is the correct move. White is now struggling and looks like some inaccurate moves have been played by White to reach this position.
+
+Theory table
+
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5. Bxf7+ Ke7 6. Bd5 Rf8 7. Bxc6 dxc6 8. d3 Ng4 9. Nh3 Nxf2 Nxf2 10 Bg5+ Kd7
+
+11 | 12
+Qe2 Qe8 | Rf1 Nxh3 | =/+
+Bxd8 Nxd1 | Kxd1 Kxd8 | =/+
+
+References

@@ -1,0 +1,3 @@
+8.Nxd8+
+
+This simple move wins the queen with check. Black is down a decisive amount of material.

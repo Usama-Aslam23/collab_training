@@ -1,0 +1,9 @@
+5...Bb4
+
+Black pins the c3 knight, removing the only defender of the e4 pawn.
+
+6. Bg5 is White's main response, pinning the f6 knight to the queen which indirectly defends the e4 pawn.
+
+6. Bxc4 is a sideline, letting Black take the e4 pawn for faster development.
+
+Theory table

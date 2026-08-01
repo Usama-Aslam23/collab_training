@@ -1,0 +1,33 @@
+Ware Opening
+
+1...e5
+
+Black punishes White's lack of center control, and does what white has not by controlling the center. This move also prevents 2. Ra3.
+
+Theory Table
+
+.
+- 1.a4 e5
+
+2 | 3
+1 | e4 Nf6 | =+
+2 | Nf3 e4 | =+
+3 | d4 exd4 | Qxd4 Nc6 | =+
+4 | h4 Nc6 | =+
+5 | Ra3?? Bxa3 | Nxa3 d5 | -/+
+
+All possible White's moves after 1. a4 e5
+
+{| cellspacing="0" cellpadding="10"
+style="text-align:left; vertical-align:top;"|QuickNavigation
+a5Ra3Na3Ra2
+style="vertical-align:top;"|b4b3
+style="vertical-align:top;"|c4c3Nc3
+style="vertical-align:top;"|d4d3
+style="vertical-align:top;"|e4e3
+style="vertical-align:top;"|f4f3Nf3
+style="vertical-align:top;"|g4g3
+style="vertical-align:top;"|h4h3Nh3
+}
+
+References

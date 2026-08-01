@@ -1,0 +1,17 @@
+6...dxe5
+
+This is the obvious recapture. The only move to gain an advantage for white is 7.Qh5.
+
+Theory table
+
+{
++
+!7
+!8
+!
+-
+Qh5
+g6
+Qxe5
++/-
+}

@@ -1,0 +1,25 @@
+5...Bc5
+
+Black develops their bishop to pressure White's vulnerable f2-pawn. Black would like to attack it with their knight as well. White must prevent the knight from coming to g4 or suffer the consequences.
+
+If White ignores the danger and plays a normal developing move like 6. Nc3?, Black can exploit this with 6...Ng4 7. Be3 Nxe3 8. fxe3 Bxe3, winning back their pawn.
+
+6. Bg5??, thinking to pin the knight, instead springs a number of Stafford traps, the most infamous being: 6...Nxe4! 7. Bxd8? Bxf2+ 8. Ke2 Bg4#.
+
+Instead White must control the g4 square directly:
+
+- 6. Be2 controls the square while developing a piece. Ultimately after 6. Be2, White would like to play c3 and d4, expanding central control until the Stafford gambit position suffocates.
+
+- Black may try 6...Ng4 anyway, intending 7. Bxg4 Qh4, bringing an extra attacker to g4 while also threatening Qxf2#. White can just give back the piece and trade queens and be very happy 8. g3 Qxg4 9. Qxg4 Bxg4.
+
+- The more thematic continuation is 6...h5, supporting the knight going to g4 and with ideas of opening up the h file for Black's rook. Or, Black can try 6...Qd5, threatening Qxf2#. 7. O-O defends f2, and White can follow with c3 and d4.
+
+- 6. h3 controls g4 with a pawn. These lines are broadly similar: one difference is that h3 allows 6...Bxf2+!? 7. Kxf2 Nxe4+, taking advantage of the fact the d pawn is pinned to White's queen. As they have not developed the bishop, White cannot castle if 6...Qd5 so must defend the f pawn with their queen.
+
+- 6. f3 is the final way to control g4. White builds a rock-solid, Semi-Slav-style pyramid, intending to follow up with the c3 and d4 idea. This opens the e1-to-h4 diagonal and gives Black the option 6...Nh4 (intending 7...Qh4+). White can defuse with 6...g4. Because White's d3 and f3 pawns prevent any Black pieces from jumping to g4 or e4, this is one of the most effective ways for positional players to immediately neutralize and defeat the Stafford gambit. (See also 5. f3.)
+
+6. Be3!?, to diffuse the threat by trading off bishops, is also a fair try for White and leads to a quieter game. The engine believes White gives up most of the advantage after 6...Bxe3 7. fxe3 and White must navigate threats on the e1-to-h4 diagonal.
+
+Theory table
+
+References

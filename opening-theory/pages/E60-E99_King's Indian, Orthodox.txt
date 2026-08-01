@@ -1,0 +1,11 @@
+King's Indian, Orthodox
+
+3...d6
+
+Theory table
+
+1. d4 Nf6 2. c4 g6 3. Nf3 d6
+
+4 | 5 | 6 | 7
+Nc3 Bg7 | =
+g3 Bg7 | =

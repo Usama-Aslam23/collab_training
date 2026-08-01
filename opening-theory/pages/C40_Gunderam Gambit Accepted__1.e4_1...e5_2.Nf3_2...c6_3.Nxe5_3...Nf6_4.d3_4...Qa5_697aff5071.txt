@@ -1,0 +1,11 @@
+__NOTOC__
+
+This move wins as it forks white's pieces.
+
+5 popular responses after black captures the knight are:
+
+- 6. f4
+- 6. Be2 Bishop Attack
+- 6. g3
+- 6. d4
+- 6. Be3

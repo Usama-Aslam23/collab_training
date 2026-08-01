@@ -1,0 +1,19 @@
+Rybasov Gambit
+
+7. Nxh8??
+
+One move earlier Black declined a pawn advantage in the sake of getting a giant piece activity, but in this position Black already takes the pawn on e4. Now a few things can happen:
+
+8. Kf1 leads to 8... dxc4 and 9... Qxc2, so this isn't the best option, even with the fact of this move being suggested by a computer.
+
+8. Be2 is a more popular and intuitive move, but after 8... Bg4 9. f3 Bxf3!! 10. gxf3 Nxf3+ 11. Kf1 Nd2+ 12. Ke1 Nxb1 13. Rxb1 Qxh1+ 14. Kd2 Qxh2 Black is victorious.
+
+8. Be3?? is a very bad option because after 8... Nxc2+ 9. Kd2 Bxe3+ 10. fxe3 dxc4 either a rook on a1 or a rook on h1 will be captured.
+
+Theory table
+
+.
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.d4 Nxd4 5.Nxe5 Qe7 6. Nxf7 d5
+
+References

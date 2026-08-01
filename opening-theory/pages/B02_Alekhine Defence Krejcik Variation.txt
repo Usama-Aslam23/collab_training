@@ -1,0 +1,13 @@
+Alekhine Defence:Krejcik Variation
+
+Among the four legal moves, Kf6 and Ke6 aren't good options. Both moves would further expose the king.
+
+ and  are playable but none of these moves can save the knight.
+
+Theory table
+
+'1.e4 Nf6 2.Bc4 Nxe4 3.Bxf7+ Kxf7 4.Qh5+'
+
+4
+... g6 | =+
+... Kg8 | =+

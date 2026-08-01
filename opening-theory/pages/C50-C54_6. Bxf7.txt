@@ -1,0 +1,13 @@
+Italian Gambit: Knight Capture
+
+6. Bxf7+!
+
+White didn't take the f7 pawn with the knight but took with the bishop, and they did a right choice. Here the best and the most popular move for Black is 6...Kf8.
+
+Theory table
+
+.
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.d4 Nxd4 5.Nxe5 Qe7 6. Bxf7+
+
+References

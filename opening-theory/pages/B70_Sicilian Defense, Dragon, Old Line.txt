@@ -1,0 +1,21 @@
+Sicilian Defense, Dragon, Old Line
+
+Black takes advantage of the half-open c-file they received in the Open Sicilian, and aims at the hanging c4-bishop. As Nxd4 Qxd4 Ng4! takes advantage of the overworked White queen and Black is attacking both bishops at once, White typically moves the bishop to safety with Bb3, keeping an eye on the Black king.
+
+Theory Table
+
+{| class="wikitable"
++
+11
+12
+13
+-
+Old Line
+Bb3
+Ne5
+h4
+h5
+Bg5
+Rc5
+∞
+}

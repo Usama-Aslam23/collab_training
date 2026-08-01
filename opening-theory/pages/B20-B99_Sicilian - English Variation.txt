@@ -1,0 +1,15 @@
+Sicilian - Staunton-Cochrane variation (English variation)
+
+2. c4, the purpose here is to restrict Black from the freeing move d5 and bring a Maróczy Bind. The downside is that White is no longer able to support d4 with a pawn.
+
+Theory table
+
+.
+
+1. e4 c5 2. c4
+
+2
+c4 Nc6 | Nc3 g6 | =
+... g6 | =
+... d6 | =
+... e6 | =

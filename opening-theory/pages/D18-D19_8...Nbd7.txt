@@ -1,0 +1,9 @@
+8...Nbd7
+
+White chooses to develop their knight instead of castling. This move prevents White's knight from jumping to e5 and chasing away the bishop.
+
+White does still have the option of ', transposing into the Bled attack' and claiming the bishop pair.
+
+More common, however, is '', preparing e4 and going into the main line.
+
+Theory table

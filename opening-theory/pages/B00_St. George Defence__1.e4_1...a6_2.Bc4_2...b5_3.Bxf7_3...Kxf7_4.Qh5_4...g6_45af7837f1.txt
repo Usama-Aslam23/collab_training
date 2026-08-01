@@ -1,0 +1,16 @@
+St. George Defence
+
+4...g6
+
+White's next move is 5. Qd5+
+
+Theory table
+
+.
+
+'1.e4 a6 2.Bc4 b5 3.Bxf7+ Kxf7 4.Qh5+ g6'
+
+5
+Qd5+ - | +/-
+
+References

@@ -1,0 +1,16 @@
+English Opening
+
+1...c6
+
+Planning to transpose into the Caro-Kann or Slav Defence. Note however that white can also reach the Reti opening by playing 2.Nf3
+
+Theory table
+
+.
+
+1.c4 c6
+2
+1 | d4 | See 1.d4 c6 2.c4
+2 | e4 | See 1.e4 c6 2.c4
+3 | Nf3 | =
+4 | Nc3 | =

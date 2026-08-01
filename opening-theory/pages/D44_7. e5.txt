@@ -1,0 +1,5 @@
+7. e5
+
+White pushes forward the e pawn, attacking the pinned knight. Black can still save the knight by playing '', kicking away the bishop.
+
+Theory table

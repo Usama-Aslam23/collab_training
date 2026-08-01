@@ -1,0 +1,15 @@
+Alekhine Defence
+
+The so-called Alekhine Knights come out to attack White's center, with d4 under attack. White must now defend the pawn. The main line is 7.Be3. 7.Nf3 is strongly met by 7...Bg4 with strong pressure on the center.
+
+Theory table
+
+.
+
+1.e4 Nf6 2.e5 Nd5 3.d4 d6 4. c4 Nb6 5. f4 dxe5 6.fxe6 Nc6
+
+7
+Nf3 - | =
+Be3 - | =
+
+References

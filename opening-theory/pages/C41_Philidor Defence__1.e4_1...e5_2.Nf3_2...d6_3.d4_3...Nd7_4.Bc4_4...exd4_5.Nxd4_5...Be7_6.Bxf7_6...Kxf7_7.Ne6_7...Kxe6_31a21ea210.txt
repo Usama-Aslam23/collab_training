@@ -1,0 +1,19 @@
+7.Kxe6
+
+This move avoids losing the queen, but gets mated. Better was 7...Ngf6, though the game was lost in any case.
+
+Theory table
+
+{
++
+!7
+!8
+!9
+!
+-
+Ne6
+Kxe6?
+Qd5+!
+Kf6
+Qf5#
+}

@@ -1,0 +1,3 @@
+2. d5
+
+White attacks the knight. While  is the most common reply,  is slightly preferred by Stockfish on depth 55, even though it puts Black back into starting position.

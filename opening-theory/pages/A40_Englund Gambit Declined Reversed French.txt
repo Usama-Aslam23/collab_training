@@ -1,0 +1,3 @@
+Englund Gambit Declined: Reversed French
+
+White declines the gambit by supporting the pawn. This position looks similar to the French defense, as the name suggests. The winrate according to the lichess database is: 50% win rate to 47% loss rate, and a 3% draw rate.

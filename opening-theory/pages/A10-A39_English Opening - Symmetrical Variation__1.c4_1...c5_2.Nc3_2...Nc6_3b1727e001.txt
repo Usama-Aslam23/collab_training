@@ -1,0 +1,15 @@
+English Opening - Symmetrical Variation
+
+2...Nc6
+
+This move is not good because after 3. Nf3 g6 4.e3 Bg7 5. d4, White stands better, ready to push d5. Better is 2...g6, stopping this.
+
+Theory table
+
+.
+
+1.c4 c5 2.Nc3 Nc6
+
+3 | 4 | 5
+Nf3 g6 | e3 Bg7 | d4 | +/=
+g3 g6 | Bg2 Bg7 | Nf3 Nf6 | =

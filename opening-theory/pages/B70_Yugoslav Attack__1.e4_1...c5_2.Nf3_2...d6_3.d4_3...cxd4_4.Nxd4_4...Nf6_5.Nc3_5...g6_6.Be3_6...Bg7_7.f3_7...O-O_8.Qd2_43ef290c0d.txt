@@ -1,0 +1,32 @@
+Sicilian Defense, Dragon Variation, Yugoslav Attack
+
+Qd2 is the most popular continuation. White prepares to castle queenside, but typically doesn't play Bh6 to exchange bishops. This opposite-castling game leads to sharp attacking positions where the two side pawns open the king's castle.
+
+Overwhelmingly popular (160 times more popular in the chess.com database than the second most popular) is 8...Nc6.
+
+Theory Table
+
+{| class="wikitable"
++
+8
+9
+10
+-
+Main Line (towards Old Line)
+...
+Nc6
+Bc4
+Bd7
+O-O-O
+Rc8
+∞
+-
+Panov Variation
+...
+...
+g4
+Be6
+O-O-O
+Nxd4
+∞
+}

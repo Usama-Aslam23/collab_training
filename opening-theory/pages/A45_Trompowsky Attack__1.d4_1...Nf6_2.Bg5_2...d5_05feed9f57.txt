@@ -1,0 +1,11 @@
+Trompowsky Attack
+
+Theory table
+
+- 1.d4 Nf6 2.Bg5 d5
+
+3
+Richter-Veresov Attack | Nc3 Nbd7 | to 2.Nc3 d5 3.Bg5
+Queen's Pawn Game | Nf3 e6 | to 2.Nf3 d5 3.Bg5
+
+References

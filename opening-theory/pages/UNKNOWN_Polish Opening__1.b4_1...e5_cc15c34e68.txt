@@ -1,0 +1,15 @@
+Polish Opening
+
+1. b4 e5
+
+Black plays the most common reply. This pawn move gives Black a share of the centre slightly larger than in standard openings, while freeing the bishop on f8 to take White's b4 pawn. Now both 2. a3 and 2. Bb2 are good responses.
+
+Theory table
+
+1. b4 e5
+
+2 | 3
+Bb2 Bxb4 | Bxe5 Nf6 | +/=
+a3 d5 | Bb2 a5 | =
+b5 d5 | Bb2 Nd7 | =/+
+... Nf6 | Bb2 Bc5 | =/+

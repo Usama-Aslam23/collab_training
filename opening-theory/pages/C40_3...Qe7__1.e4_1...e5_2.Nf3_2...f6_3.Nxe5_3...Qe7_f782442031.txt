@@ -1,0 +1,15 @@
+3...Qe7
+
+Black realises they cannot afford to take back with the f-pawn, and plays ...Qe7, skewering the knight and e4 pawn instead. This lays a trap for an unsuspecting White player.
+
+The usual move, after 3...fxe5, is 4. Qh5+. If White only half remembers the refutation and plays 4. Qh5+? in this position then after 4...g6! White's queen and the knight are hanging. 5. Nxg6 Qxe4+ 6. Be2 Qxg6.
+
+4. Nf3 is White's best move. This returns the pawn but White gets a big lead in development, and Black's pawn on f6 is permanently misplaced. 4...Qxe4+ 5. Be2 d5 6. Nc3 (kicking queen).
+
+Theory table
+
+Damiano Defense:  3,       4
+
+fxe5? Qh5+
+
+Qe7   Nf3

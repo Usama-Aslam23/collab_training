@@ -1,0 +1,15 @@
+Queen's Gambit Declined
+
+3...e6
+
+Theory table
+
+.
+
+1. d4 d5 2. c4 c6 3. Nf3 e6
+
+3 | 4 | 5 | 6
+Queen's Gambit Declined Semi-Slav | Nc3 Nf6 | = to 3. Nc3 e6 4. Nf3
+e3 Nf6 | +=
+
+References

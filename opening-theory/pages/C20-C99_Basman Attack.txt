@@ -1,0 +1,9 @@
+The Basman Attack
+
+The Basman Attack is an unusual chess opening named after the English International Master Michael John Basman who played the strange 2. Nh3 in a game versus John T Fletcher in 2013.
+
+The Basman Attack is offbeat, but slightly playable for White. It is mainly used to avoid highly theoretical lines such as the Ruy Lopez or the Sicilian Defense: Najdorf Variation. White intends to play f2-f4 soon.
+
+The Basman Attack incurs multiple problems for White. First, it develops a piece towards the outer edge of the board. The problem with developing your knight to h3 instead of f3 is that on h3 it doesn't control the pivotal central squares of e5 and d4. On h3, the only square the knight can move to that it couldn't move to if it was on f3 is f4. The other problem with this opening is that it loses initiative. In e4 e5 openings, White typically controls the opening. Moves like Nf3 put immediate pressure on the opponent, forcing them to defend. The move Nh3 puts none of that pressure and therefore is an almost pointless move.
+
+It is relatively easy for Black to equalise in this opening, for example, 2...Nf6, 2...d5, and 2...Nc6 all equalise, although Black should be careful to avoid an eventual f2-f4.

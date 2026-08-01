@@ -1,0 +1,18 @@
+Parham Attack
+
+2...Nc6
+
+A logical move defending the e5 pawn. Black knight could later move to d4 and threaten Nxc2+ and Nxa1, however Black can't be too hasty as White's Queen is aggressively placed.
+
+White has only one sensible move of 3. Bc4 in view of Black potentially playing Nf6 to nudge the Queen away. However in the exhibition game with tennis player Boris Becker vs Garry Kasparov, Becker played 3. Qf3, a move then Kasparov showed led to the better position for Black.
+
+Theory table
+
+.
+
+1. e4 e5 2. Qh5 Nc6
+
+3 | 4 | 5 | 6
+Bc4 g6 | Qf3 Nf6 | Ne2 Bg7 | Nbc3 d6 | =
+Bb5 g6 | Qf3 Nd4 | Qd3 Nxb5 | =+
+Qf3? Nd4 | Qc3 Nf6 | =+

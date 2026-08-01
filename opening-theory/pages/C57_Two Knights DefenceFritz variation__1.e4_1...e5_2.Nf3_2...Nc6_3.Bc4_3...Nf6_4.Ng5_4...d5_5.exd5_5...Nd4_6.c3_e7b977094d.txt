@@ -1,0 +1,14 @@
+Two Knights Defence: Fritz variation
+
+White kicks Black's central knight.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4 6.c3
+
+6 | 7
+1 | c3 Nf5 | - -
+2 | .. b5 | Bf1 -
+
+References

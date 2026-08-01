@@ -1,0 +1,22 @@
+1...e5?! · Englund gambit
+
+Black offers their e-pawn. The Englund gambit is considered unsound: against best play, Black will not get enough compensation for the pawn. It is therefore rare in tournament chess, but it is not uncommon in amateur games where Black wants an open, tactical game with sharp traps and practical chances.
+
+2. dxe5 to accept the gambit capitalises on Black's dubious move. White challenges Black to find compensation. The main line continues with 2...Nc6 3. Nf3 Qe7 4. Bf4, and Black invites White to blunder with the manoeuvre ...Qb4+ &...Qxb2, but if White plays carefully this is toothless. 2...d6, letting the pawn go in return for an open centre and development, is the main side line.
+
+Declining the gambit gives an even game. White can allow Black to take on d4―2. e3!? exd4 (the reversed French), 2. c4?! exd4, etc.―and open the position, or push the pawn 2. d5!? to keep the position closed.
+
+2. Nf3!?, the reversed Alekhine, allows 2...e5 to kick the knight. 2. e4 transposes into the centre game (1. e4 e5 2. d4).
+
+Theory table
+
+.
+
+1. d4 e5?
+
+2 | 3 | 4 | 5 | 6
+1 | dxe5 Nc6 | Nf3 Qe7 | Bf4 Qb4+ | Bd2 Qxb2 | Nc3 | +/=
+2 | ... d6 | exd6 Bxd6 | Nf3 Nf6 | Bg5 h6 | Bh4 | +/=
+3 | e4 | Transposes to 1. e4 e5 2. d4
+4 | d5 Bc5 | =
+5 | c4 | Transposes to 1. c4 e5 2. d4

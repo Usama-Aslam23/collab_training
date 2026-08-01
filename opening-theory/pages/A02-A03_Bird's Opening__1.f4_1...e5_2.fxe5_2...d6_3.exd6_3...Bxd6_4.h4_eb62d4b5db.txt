@@ -1,0 +1,15 @@
+4.h4??
+
+This is a blunder, as it defends against 4...Qh4 but falls to another mate.
+
+Theory table
+
+{
++
+!4
+!
+-
+...
+Bg3#
+0-1
+}

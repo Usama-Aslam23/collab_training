@@ -1,0 +1,19 @@
+Alekhine Defense: O'Sullivan Gambit
+
+A mistake by White. 5...Qa5+ is now a very strong move, threatening the White bishop with check.
+
+Theory table
+
+.
+
+'1.e4 Nf6 2.e5 Nd5 3.d4 b5 4.Bxb5 c5 5.dxc5'
+
+3
+... d6 | =
+
+'1.e4 Nf6 2.e5 Nd5 3.d4'
+
+3
+... e6 | =
+
+References

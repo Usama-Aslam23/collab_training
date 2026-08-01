@@ -1,0 +1,19 @@
+Two Knights Defence:Fritz variation
+
+8. cxd4
+
+Theory table
+
+.
+:
+This position can also be reached by
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 b5 6.Bf1 Nd4 7.c3 Nxd5
+
+8 | 9 | 10 | 11
+cxd4 Qxg5 | Bxb5+ Kd8 | Qf3 Bb7 | O-O Rb8
+
+Estimated next move likelihood
+
+Qxg5 100%
+
+References

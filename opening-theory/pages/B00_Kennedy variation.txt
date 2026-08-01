@@ -1,0 +1,23 @@
+2...e5 · Kennedy variation
+
+The Kennedy variation is a sideline in the Nimzowitsch defence. Black has two attackers on d4 and so threatens to take it next turn.
+
+White has three ways of dealing with the central tension: to push the pawn, take first, or defend the pawn. Both pushing the pawn or taking on e5 are very good for White, and the most testing replies, though defending the pawn may allow a transposition to a more familiar position.
+
+3. d5, the Linksspringer variation, pushes the d-pawn out of the way of the attack, gives White more space, and at the same time kicks Black's knight away to a more passive square: 3...Nce7 or 3...Nb8. After 3...Nce7 4. Nf3 Black's knight must move again to keep defence of the e5 pawn, 4...Ng6.
+
+3. dxe5 is slightly more common. White liquidates the centre and this can lead into a lot of trades and a quick endgame. After 3...Nxe5, White usually plays 4. Nf3, the Paulsen attack, where the knights are traded off (4...Nxf3+ 5. Qxf3) and perhaps the queens too (5...Qf6).
+
+3. Nf3 is a transposition into the Scotch game, usually seen after 1. e4 e5 2. Nf3 Nc6 3. d4. White allows Black to take on d4 and open the position.
+
+Theory table
+
+1. e4 Nc6 2. d4 e5
+
+3
+dxe5 Nxe5 | +=
+Scotch Game by transposition | Nf3 exd4 | =
+d5 Nce7 | =/+=
+Kennedy, Linkspringer Variation | d5 Nce7 | Nf3 d6 | Nc3 a6 | Be2 h6 | 0-0 g5 | a4 b6 | b4 Ng6 | g3 Bg7 | a5 b5 | +=
+
+References

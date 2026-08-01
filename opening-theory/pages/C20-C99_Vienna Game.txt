@@ -1,0 +1,30 @@
+Vienna Game
+
+White's wish is to advance the f-pawn two squares to remove Black's powerful e5 pawn and strike at the heart of their position. Now it is possible to play f4 on the second move, for the King's Gambit, but when no Black piece has yet declared its intentions is there not a degree of hit-and-hope about such a move? If you have the patience to let Black build their bridge before you blow it up: welcome to the Vienna Game, a poison-tipped opening from the nineteenth century.
+
+If you should find yourself up against the Vienna as Black, keep your nerve. The harder White tries to checkmate you, the less time they have to develop naturally and control territory; consequently, if you survive the opening your hand is a little freer than in the Ruy Lopez.
+
+Black for the moment has no threat to respond to, save the threat of f4 which cannot be reasonably prevented. When in doubt, develop a knight:
+
+- Falkbeer (or Berlin) Defence
+The most common reply as it prepares to counter f4 with d5, adding to the equation another variable for White to keep track of.
+
+- Max Lange Defence
+This allows Black to capture the pawn when it gets to f4, without having their active knight subsequently kicked by the e-pawn.
+
+Other plausible moves are  and  both of which attempt to initiate a counter-attack.
+
+Theory table
+
+.
+
+1. e4 e5 2. Nc3
+
+2
+Falkbeer (or Berlin) Defence | ... Nf6 | =
+Max Lange Defence | ... Nc6 | =
+Anderssen Defence | ... Bc5 | Nf3 | +=
+Vienna Countergambit | ... f5 | =
+Zhuravlev Countergambit | ... Bb4 | f4 exf4 | Nf3 Be7 | d4 Bh4+ | =
+
+References

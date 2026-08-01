@@ -1,0 +1,13 @@
+Sicilian, Closed
+
+3...g6
+
+Theory table
+
+1.e4 c5 2.Nc3 Nc6 3.g3 g6
+
+4 | 5
+Sicilian, Closed | Bg2 Bg7
+d3 Bg7
+
+References

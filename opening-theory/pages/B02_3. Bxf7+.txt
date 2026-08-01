@@ -1,0 +1,5 @@
+3. Bxf7+
+
+Black has only one legal move, 3...Kxf7.
+
+Theory table

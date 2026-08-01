@@ -1,0 +1,22 @@
+Modern Defence, Main Line
+
+This the main line of the Modern Defence. Here Black has allowed White to have a classical pawn duo on e4 and d4. Black must have a plan to attack back or they will be steamrolled.
+
+The most common reply is . Here Black attempts to undermine the center through a hypermodern approach.
+
+A more passive approach is  while a risky approach is .
+
+Theory table
+
+1. e4 g6 2. d4 Bg7 3. Nc3
+{| cellpadding="4" cellspacing="0"
++
+! 3
+! 4
+-
+…d6
+Be3a6
+-
+…c6
+Nf3
+}

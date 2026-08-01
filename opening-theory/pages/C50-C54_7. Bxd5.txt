@@ -1,0 +1,13 @@
+Rybasov Gambit
+
+7. Bxd5
+
+White has captured the d5 pawn with their bishop and didn't let Black take the knight on f7.
+
+Theory table
+
+.
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.d4 Nxd4 5.Nxe5 Qe7 6. Nxf7 d5 7. Bxd5
+
+References

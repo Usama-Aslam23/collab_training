@@ -1,0 +1,10 @@
+2...g6
+
+Black prepares to fianchetto their bishop. This will allow them to develop their knight and, if White captures it, recapture with the bishop instead of doubling their pawns.
+
+One way for White to play this is to keep the position closed with ideas of e3, h4, and Nf3. Typically both sides castle short.
+This leads for more positional grinds.
+
+After 2. Nc3 Bg7, White can open the position with 3. e4 fxe4 5. Nxe4 or keep the position closed with with 3. e3. Black may adopt a move order with 2...d5 followed by 3...Bg7 to discourage White from playing e4.
+
+Theory table

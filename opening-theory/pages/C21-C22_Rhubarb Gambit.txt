@@ -1,0 +1,8 @@
+Rhubarb: 4. Nf3
+
+This Rhubarb gambit gives another pawn to Black, aiming to develop faster and prepare the main Rhubarb Attack (6. Bxf7)
+
+Theory table
+
+1. e4 e5 2. d4 exd4 3. c3 dxc3 4. Nf3
+The Rhubarb position has been analyzed and has been confirmed that the position is clearly followed by Black's cxb2, then followed by Bxb2 and White clearly has more development

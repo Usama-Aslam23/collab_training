@@ -1,0 +1,15 @@
+Ruy Lopez, Flohr System
+
+This is the main theoretical battleground in the Ruy Lopez today. Black's bishop aims at the White e-pawn, which will be ganged up on through moves like ...Re8 and ...Bf8, followed by taking on d4 to maximize the pressure. Meanwhile Black maintains maximum flexibility for the queen's knight: it may go to the traditional square a5, or to b4 once the c-pawn captures on d4. Karpov favored this line in his glory days of the '70s and '80s. Now it has greatly decreased in popularity in the last twenty years, but still leads to very complex, difficult positions.
+
+Theory table
+
+.
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 9. h3 Bb7
+
+10 | 11 | 12 | 13 | 14 | 15
+d4 Re8 | a4 h6 | Nbd2 Bf8 | Bc2 exd4 | cxd4 Nb4 | Bb1 c5
+... ... | Nbd2 Bf8 | Bc2 g6 | d5 Nb8 | b3 c6 | c4 Bh6
+... ... | Ng5 Rf8 | f4 exf4 | Bxf4 Na5 | Bc2 Nd5 | exd5 Bxg5
+References

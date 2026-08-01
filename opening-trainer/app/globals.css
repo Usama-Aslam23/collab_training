@@ -1,0 +1,368 @@
+@import "tailwindcss";
+@import "../lib/chess-board/src/styles/board.css";
+
+/* Light-only app: ignore OS dark mode for Tailwind `dark:` utilities */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+  --bg: #f4f6fa;
+  --bg-elevated: #ffffff;
+  --bg-card: #ffffff;
+  --border: #d8dde8;
+  --text: #1a1f2e;
+  --text-muted: #5c6578;
+  --accent: #3b6fd9;
+  --accent-dim: #6c9bff;
+  --success: #16a34a;
+  --success-dim: rgba(22, 163, 74, 0.15);
+  --warn: #d97706;
+  --warn-dim: rgba(217, 119, 6, 0.12);
+  --danger: #dc2626;
+  --danger-dim: rgba(220, 38, 38, 0.12);
+  --board-light: #f0d9b5;
+  --board-dark: #b58863;
+  --board-frame: #ffffff;
+  --radius: 14px;
+  --shadow-board: 0 16px 40px -12px rgba(26, 31, 46, 0.12), 0 0 0 1px rgba(26, 31, 46, 0.08);
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes trainer-pulse-ring {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(108, 155, 255, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(108, 155, 255, 0);
+  }
+}
+
+@keyframes trainer-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-6px);
+  }
+  40% {
+    transform: translateX(6px);
+  }
+  60% {
+    transform: translateX(-4px);
+  }
+  80% {
+    transform: translateX(4px);
+  }
+}
+
+/* Opacity only — transform on ancestors breaks @dnd-kit drag/drop alignment */
+@keyframes trainer-slide-up {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes trainer-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.trainer-board-shell {
+  border-radius: calc(var(--radius) + 4px);
+  background: var(--board-light);
+  border: 1px solid var(--board-dark);
+  padding: 0;
+  box-shadow: var(--shadow-board);
+  transition: box-shadow 0.35s ease, transform 0.35s ease;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.trainer-board-shell--your-turn {
+  animation: trainer-pulse-ring 2s ease-in-out infinite;
+}
+
+.trainer-board-shell--shake {
+  animation: trainer-shake 0.45s ease;
+}
+
+.trainer-board-inner {
+  border-radius: var(--radius);
+  overflow: hidden;
+  line-height: 0;
+  display: block;
+}
+
+.trainer-board-inner > * {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.trainer-animate-in {
+  animation: trainer-fade-in 0.35s ease forwards;
+}
+
+.trainer-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.trainer-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  border-radius: 10px;
+  padding: 0.5rem 0.85rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease, opacity 0.2s ease;
+}
+
+.trainer-btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.trainer-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.trainer-btn--primary {
+  background: var(--accent);
+  color: #fff;
+}
+
+.trainer-btn--primary:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+
+.trainer-btn--ghost {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.trainer-btn--ghost:hover:not(:disabled) {
+  background: var(--bg-elevated);
+}
+
+.trainer-progress-track {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--border);
+  overflow: hidden;
+}
+
+.trainer-progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--accent-dim), var(--success));
+  transition: width 0.5s cubic-bezier(0.34, 1.2, 0.64, 1);
+}
+
+.trainer-input {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  color: var(--text);
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+}
+
+.trainer-input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 45%, transparent);
+}
+
+.trainer-code {
+  border-radius: 4px;
+  background: var(--bg);
+  padding: 0.1rem 0.35rem;
+  font-size: 0.85em;
+}
+
+.trainer-variation-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  transition:
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.trainer-variation-card:hover {
+  border-color: color-mix(in srgb, var(--accent) 35%, var(--border));
+  box-shadow: 0 8px 24px -8px rgba(26, 31, 46, 0.12);
+}
+
+/* Chess Coach — rendered markdown in assistant bubbles */
+.coach-markdown {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.coach-markdown > *:first-child {
+  margin-top: 0;
+}
+
+.coach-markdown > *:last-child {
+  margin-bottom: 0;
+}
+
+.coach-inline-code {
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--accent) 8%, var(--bg));
+  padding: 0.1rem 0.35rem;
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 0.85em;
+}
+
+.coach-pre {
+  margin: 0.5rem 0;
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  padding: 0.65rem 0.75rem;
+  font-size: 0.75rem;
+  line-height: 1.45;
+}
+
+.coach-code-block {
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  white-space: pre;
+}
+
+.coach-table-wrap {
+  margin: 0.5rem 0;
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.coach-table {
+  width: 100%;
+  min-width: 240px;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+  line-height: 1.35;
+}
+
+.coach-table th,
+.coach-table td {
+  border-bottom: 1px solid var(--border);
+  padding: 0.45rem 0.65rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.coach-table th {
+  background: color-mix(in srgb, var(--accent) 6%, var(--bg-elevated));
+  font-weight: 600;
+  color: var(--text);
+}
+
+.coach-table tr:last-child td {
+  border-bottom: none;
+}
+
+.coach-table tbody tr:nth-child(even) td {
+  background: color-mix(in srgb, var(--bg) 50%, transparent);
+}
+
+.coach-board-panel {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  padding: 0.5rem;
+}
+
+.coach-board-panel .chess-board-root {
+  max-width: min(280px, 100%);
+}
+
+.coach-board-panel .chess-board-panel {
+  width: 100%;
+  justify-content: center;
+}
+
+.coach-board-panel .chess-board-nav {
+  margin-top: 8px;
+  gap: 4px;
+}
+
+.coach-board-panel .chess-board-nav__btn {
+  width: 30px;
+  height: 30px;
+}
+
+.coach-board-panel .chess-board-nav__btn svg {
+  width: 15px;
+  height: 15px;
+}
+
+.coach-board-panel .chess-board-nav__label {
+  font-size: 10px;
+  margin-left: 2px;
+}
+
+.coach-board-panel--loading {
+  min-height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.coach-board-stack {
+  width: 100%;
+  min-width: 0;
+  max-width: 42rem;
+}
+
+.coach-side-board .chess-board-panel {
+  width: 100%;
+}
+
+.coach-side-board .chess-board-root {
+  max-width: min(320px, 100%);
+}
+
+.coach-side-board .chess-board-panel__board-col {
+  width: 100%;
+  align-items: center;
+}

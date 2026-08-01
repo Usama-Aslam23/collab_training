@@ -1,0 +1,32 @@
+5...cxb5
+
+This move bravely accepts White's bold sacrifice. Conventional chess wisdom says "The best way to refute a gambit is to accept it". Therefore, if black would have declined the gambit, white would successfully rip black's queenside apart and Black would just be worse. Now, white's queen will get trapped on a8.
+
+Of course, the only way to try to regain the material is with 6.Qf3.
+
+Theory table
+
+{
++
+!6
+!7
+!8
+!
+-
+Qf3
+Qc7!
+Qxa8
+Bb7!
+Qxa7
+e5!
+-/+
+-
+...
+Nc6
+Qxc6+
+Bd7
+Qf3
+e5!
+-/=
+-
+}

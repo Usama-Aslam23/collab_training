@@ -1,0 +1,11 @@
+Closed Sicilian
+
+3...d5
+
+Theory table
+
+.
+
+1.e4 c5 2.Nc3 e6 3.g3 d5
+
+4 | 5 | 6 | 7

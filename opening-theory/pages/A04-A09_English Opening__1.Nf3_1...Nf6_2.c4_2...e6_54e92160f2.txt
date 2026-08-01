@@ -1,0 +1,16 @@
+English Opening
+
+2...e6
+
+Theory table
+
+.
+
+1.Nf3 Nf6 2.c4 e6
+
+2
+Queen's Gambit Declined | d4 d5 | to 1.d4 Nf6 2.c4 e6 3.Nf3
+English, Symmetrical | Nc3 c5
+English | g3 d5
+
+References

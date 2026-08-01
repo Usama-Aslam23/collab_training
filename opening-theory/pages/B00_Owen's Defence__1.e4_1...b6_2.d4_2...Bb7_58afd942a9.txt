@@ -1,0 +1,15 @@
+Owen's Defence
+
+2. ... Bb7
+
+Black attacks e4. White's most common reply is 3. Bd3, defending the pawn, although 3. Nc3 and 3. f3?! are also possible.
+
+Theory table
+
+1.e4 b6 2. d4 Bb7
+
+3 | 4
+Bd3 Nf6 | Qe2 e6 | +/=
+Nc3 ... | +/=
+
+References

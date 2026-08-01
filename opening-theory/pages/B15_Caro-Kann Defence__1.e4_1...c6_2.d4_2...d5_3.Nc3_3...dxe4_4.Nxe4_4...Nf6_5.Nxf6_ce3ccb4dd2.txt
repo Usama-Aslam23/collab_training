@@ -1,0 +1,15 @@
+Caro-Kann Defence
+
+Almost always played, weakening black's pawn structure.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+
+
+5
+Bronstein-Larsen variation | ... gxf6
+Korchnoi variation | ... exf6
+
+References

@@ -1,0 +1,14 @@
+Nimzowitsch Defence
+
+White should now attack Black's knight with
+
+Theory table
+
+.
+
+'1. e4 Nc6 2. d4 d5 3. Nc3 dxe4'
+
+4
+d5 ... | =
+
+References

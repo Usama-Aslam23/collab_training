@@ -1,0 +1,18 @@
+3. a3
+
+This move hopes for bxa3, when White would have good compensation after Bxa3 due to his development and open queenside files. However, d5! is very strong. exd5 is usually played and is the best move. Black is better.
+
+Theory table
+
+{
++
+!3
+!4
+!
+-
+a3
+d5
+exd5
+Qxd5
+=/-
+}

@@ -1,0 +1,23 @@
+3...Nd7 · Hanham variation
+
+Reasoning that opening the position (3...exd4) is likely to benefit White as the side with more development, Black hopes to keep the position closed until they can catch up.
+
+3...Nd7 develops a piece and defends e5. Though it controls fewer squares than it would on f6, on d7 the knight is safe from being kicked by d5 or pinned by Bb5. Now if 4. dxe5!?, Black can recapture by either 4...Nxe5 or 4...dxe5 (as the placement of the knight on d7 prevents 5. Qxd8+).
+
+White's options are to choose which piece to develop, or take more of the centre.
+
+The main move is 4. Bc4. White develops a piece and prepares to castle. From c4, the bishop pressures Black's weak f7 pawn. This reinvigorates the threat of dxe5 tactically. For instance, if 4...Be7? 5. dxe5 then 5...dxe5 loses to 6. Qd5!, forming a battery and threatening mate on f7. If 5...Nxe5 instead, then 6. Nxe5 dxe5 7. Qh5 threatens mate on f7 and wins the e5 pawn. 7...g6 8. Qxe5 (winning pawn and threatening the rook) Nf6 9. Bh7 and Black's position is abysmal.
+
+Black can try 4...exd4, allowing the position to open up after all, although they must still be careful of tactics involving the weak f7 square and White's powerful bishop. The mainline is 4...c6, in order to control the d5 square and so prevent White's queen from coming there.
+
+4. Nc3 is less sharp and affords Black more time to develop. After 4...Ngf6 this is known as the Lion variation, as it is a position that Black usually needs the Lion defence move order to achieve, 1. e4 d6 2. d4 Nf6 3. Nc3 Nbd7 followed by 4. Nf3.
+
+Alternatively, White can take the opportunity afforded by Black's passive play to seize more space with 4. c4, and develop their knight behind the pawn line. After 4...Ngf6 5. Nf3, this transposes into an Old Indian defence, a position more usually seen after 1. d4: 1. d4 Nf6 2. c4 d6 3. Nc3 Nbd7 4. e4 e5 5. Nf3.
+
+History
+
+It is named after American chess player James Hanham (1840―1923), who played it eleven times in the 6th American Chess Congress, 1889.
+
+An earlier outing for 3...Nd7 was in the 1868 British Chess Association Congress, where John Lord played it twice.
+
+Theory table

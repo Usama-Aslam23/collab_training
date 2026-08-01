@@ -1,0 +1,16 @@
+Mikenas Variation
+
+3. e4
+
+Theory table
+
+.
+
+1.c4 Nf6 2. Nc3 e6 3. e4
+
+3 | 4 | 5
+e4 d5 | e5 d4 | exf6 dxc3 | +=
+... c5 | e5 Ng8 | Nf3 Nc6 | +=
+... Nc6 | Nf3 d5 | e5 Ne4 | +=
+
+References

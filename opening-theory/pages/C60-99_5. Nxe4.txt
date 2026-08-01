@@ -1,0 +1,3 @@
+Black may now accept the invitation to build a classical pawn centre with 5...d5. If White were forced to retreat the e4-knight, this would be enough to put 4.Nc3 out of business. Alas, Black players at GM level have been scoring very badly out of the well-analysed complications that follow White's critical reply 6.Nxe5!
+
+So Schliemann Defence champion Teimour Radjabov prefers the more sedate 5...Nf6, with the character of the resulting positions depending on whether White now exchanges on f6 voluntarily or has to be forced into it with 6.Qe2 d5.

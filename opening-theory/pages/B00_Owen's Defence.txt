@@ -1,0 +1,16 @@
+1. e4 b6 Owen's Defense
+
+1...b6
+
+The Owen's Defence, named after John Owen, is a very rare and uncommon response to the King’s pawn game as white can easily control the center with 2. d4 and usually black fianchettos the dark-squared bishop, the Owen’s defence is still popular among club players and this opening can be transposed to an English opening or other lines.
+
+White generally responds to Owen's Defence with 2. d4, preparing to take over the centre.
+
+Theory table
+
+1.e4 b6
+
+2 | 3 | 4
+d4 Bb7 | Bd3 Nf6 | Qe2 e6 | =
+
+References

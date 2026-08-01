@@ -1,0 +1,20 @@
+Nimzowitsch Defence
+
+To face the central tension, White has three options :
+- closes the game. The pawn structure looks like a French Defence without the blocking Black's light square bishop.
+- simplifies the game, but won't prevent Black from playing e5.
+- increases central tensions, which can be released with 3...dxe4 or maintained with 3...e6 (transposing to French Defence).
+
+Theory table
+
+.
+
+'1. e4 Nc6 2. d4 d5'
+
+3 | 4 | 5
+e5 ... | =
+exd5 ... | =
+exd5 Qxd5 | Be3 Nf6 | Nc3 Qd8 | +/=
+Nc3 ... | =
+
+References

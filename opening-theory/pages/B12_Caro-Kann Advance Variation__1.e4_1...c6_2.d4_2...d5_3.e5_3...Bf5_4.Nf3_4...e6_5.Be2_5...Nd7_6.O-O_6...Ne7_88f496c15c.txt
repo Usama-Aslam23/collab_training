@@ -1,0 +1,12 @@
+Caro-Kann Advance Variation
+
+Black aims for Nc6, after c5.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.e5 Bf5 4. Nf3 e6 5. Be2 Nd7 6. O-O Ne7
+
+7
+1 | Nh4

@@ -1,0 +1,39 @@
+Structure:
+c and d pawn without pawns on b and e file. 
+
+White's plans
+1 . Create a kingside anack. Mose plans will
+include rhe moves llle5, 􀁙c2, 􀁃d3, and a likely
+rook transfer through rhe third rank, say wirh
+l.!e l -e3-h3 .
+2. Break in rhe centre wirh d4-d5, either co open
+lines for anack, or co create a powerful passed
+pawn on rhe d-file.
+
+Black's plans
+1 . Trade off pieces anempring to neutralize rhe
+anack.
+2. Pressure rhe central pawns, block chem if
+possible.
+3. Break rhe hanging pawns, either wirh
+. . . b6-b5 or . . . e6-e5. These breaks are nor easy
+to carry our, especially because an experienced
+player will cry and prevent chem ar all coses.
+However, if rhey can be accomplished they
+are generally very strong, as rhey weaken chose
+squares covered by rhe hanging pawns, and
+often force White co accept an isolani under
+very unfavourable circumstances.
+As rhe reader will notice, many ideas are shared
+between chis srruccure and rhe previous one, and
+chis should not be a surprise. These structures are
+members of the same family in a general sense.
+They are both open positions in which White
+enjoys a pleasant spatial advantage at the cost
+of some structural instability. Overall, I would
+say the standard hanging pawns position offers
+level chances and a complex game with winning
+chances for both sides. Precise calculation is often
+required to carry out (or neutralize) the attack
+and co find the right riming for the central breaks
+mentioned above.

@@ -1,0 +1,11 @@
+3. Nc3
+
+White intends to play e4 with this move. Developing this knight first also keeps options open for being able to play multiple lines against the King's Indian.
+
+One of Black's most powerful weapon here is the Grünfeld Defence with . The main variation, 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 Bg7 leads to a typical hypermodern situation where White has a powerful center that Black will have to attack from a distance with their dark-squared bishop and a ...c5 pawn break.
+
+ and  stick to the classical ideas behind the King's Indian, another venerable and popular opening.
+
+Theory table
+
+References

@@ -1,0 +1,23 @@
+Vienna Game, Falkbeer Defence
+
+Black has defended his extra pawn, but by doing so he left his Nd6 in a very delicate position, since it is the only piece preventing the mate in f7. White can exploit this weakness attacking it with
+
+- ,
+
+a powerful move which is the natural prosecution of the sharp situation originated by Black's choices. This move continues the path towards the Frankenstein-Dracula variation.
+
+If White does not like to meet his opponent on this terrain, he may enter into a sideline, Adams' Gambit (named after Weaver Adams), by playing
+
+- ,
+
+letting Black keep a material advantage, compensated by his cramped position.
+
+Theory table
+
+.
+
+1. e4 e5 2. Nc3 Nf6 3. Bc4 Nxe4 4. Qh5 Nd6 5. Bb3 Nc6
+
+6
+Frankenstein-Dracula Variation | Nb5 g6 | Qf3 f5 | Qd5 Qe7 | Nxc7+ Kd8 | Nxa8 b6 | ∞
+Adams' Gambit | d4 -

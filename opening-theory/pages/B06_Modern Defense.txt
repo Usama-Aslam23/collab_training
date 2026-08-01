@@ -1,0 +1,16 @@
+Modern Defense
+
+White has established his center and Black is planning to destroy it from a distance. He may play an immediate  or delay it and play .
+
+A transposition to the Caro-Kann is possible by playing .
+
+Theory table
+
+1. e4 g6 2. d4
+
+2 | 3 | 4
+Modern Defense | d4 Bg7 | Nc3 d6 | Be3 a6 | =
+Caro-Kann Defense | ... c6 | Nc3 d5 | h3 Bg7 | =
+Pirc Defense | ... d6 | Nc3 Nf6 | Nf3 Bg7 | =
+
+References

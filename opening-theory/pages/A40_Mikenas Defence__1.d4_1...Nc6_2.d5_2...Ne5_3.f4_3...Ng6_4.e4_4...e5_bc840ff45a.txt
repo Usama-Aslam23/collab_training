@@ -1,0 +1,3 @@
+4...e5!
+
+Black undermines White's center. White needs to take en passant with , otherwise Black's queen infiltrates on h4 with check.

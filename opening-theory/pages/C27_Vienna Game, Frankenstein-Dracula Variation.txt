@@ -1,0 +1,20 @@
+Vienna Game, Frankenstein-Dracula Variation
+
+The players have reached the base position of the Frankenstein-Dracula opening. Such variant owes its name to Tim Harding, a chess author that, in his 1973 book "Bishop’s Opening", commented that, because of its extreme sharpness, it would have been appropriate for a duel between the two literary monsters. Harding then explicitly introduced the name "Frankenstein-Dracula Variation" in his 1976 book about Vienna Opening.
+
+The position is, indeed, very delicate: White has a Rook more, but he is likely to lose the Knight in a8, so that he has actually only an exchange advantage. The backdraw of this material gain is the underdevelopment: during the first ten moves, White has touched four times his Queen's Knight that is about to be captured, and three times the Queen, so that his only developed light piece is the Bb3. Moreover, his Queen is in a risky position in the middle of the board, with very few escape routes in case she was attacked. On the contrary, Black has gained space with pawns, his Knights are active and the Bishops are ready to be placed on important diagonals. Black can therefore begin a dangerous attack.
+
+White must therefore consolidate his position. In parallel, he should prepare a counterattack against the opposite King, which is not well fortified. In the immediate, after a series of nearly forced moves, he has however various choices: he can try to recover his delay in development by playing moves such as d3, d4 or Nf3, bring the Queen to a safer place with Qf3, or even grab another pawn with Nxb6. According to the chess writer Carsten Hansen (as of 2000), this last choice is the main line. The move 11. d3 is instead described by Hansen as a previous main line, while Harding in 1998 considered it the most usual choice.
+
+Theory table
+
+.
+
+1. e4 e5 2. Nc3 Nf6 3. Bc4 Nxe4 4. Qh5 Nd6 5. Bb3 Nc6 6. Nb5 g6 7. Qf3 f5 8. Qd5 Qe7 9. Nxc7+ Kd8 10. Nxa8 b6
+
+11
+Nxb6 - | ∞
+d3 Bb7 | h4 - | ∞
+Nf3 - | ∞
+d4 - | ∞
+Qf3 - | ∞

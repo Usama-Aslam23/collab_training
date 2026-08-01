@@ -1,0 +1,46 @@
+1...d5 · Scandinavian defence
+
+Black takes on White's centre head on. They are determined to disrupt White's centre and immediately open up the board, even if they have to give up their own hopes of big centre and some tempo to do it.
+
+White could trade the pawn, defend it, or gambit it. 1...d5 is a very forcing response: almost invariably White captures, their plans derailed.
+
+Trade the pawn
+
+2. exd5 is almost always played. It's in White's interest to trade pawns.
+
+Usually Black recaptures with 2...Qxd5. This exposes chief drawback of the Scandinavian. Developing one's queen too early makes it a vulnerability, and White can develop 3. Nc3 while gaining tempo on it. For this reason, the modern variation follows up with 2...Nf6, intending to trade off knights first so that 4...Qxd5 can't be met with 5. Nc3.
+
+Defend the pawn
+
+Trying to defend the e pawn comes with trade offs, ranging from small (2. d3?! or 2. Nc3?!) to severe (2...f3?).
+
+- 2. d3?! lets Black trade pawns then queens, and White loses the right to castle 2... dxe4 3. dxe4 Qxd1 4. Kxd1. Black's achieved equality and the nice open position they wanted but the game is drawish. After 2... dxe4, White can play 3. Nc3!? exd3 4. Bxe3, giving up all their central pawns for some development and transposing into something called the Dunst-Perrenet Gambit.
+- 2. Nc3?! allows 2...d4, kicking White's knight. 3. Nce2 e5 4. Ng3 and Black has a strong centre while White is cramped, but this leads to some tricky positions and offers White practical chances. Alternatively, 2...dxe4 results in a roughly equal position.
+- 2. f3? defends e4 but is very unpleasant for White. If White intends 2... dxe4 3. fxe4, they may avoid the Scandinavian at the cost of a weakened kingside. However, if 2...e5 instead, leaving the tension, White's position is awful: they can't play Nf3 because their pawn is there, the king's bishop has no good squares, and Nc3 will be met by d4. White should probably play exd5 anyway, and end up the Scandinavian game they were wanting to avoid, but where they've also played f3.
+- 2. e5?! to avoid the pawn trade allows Black to clamp down on d4 with 2...c5, and/or play Bf5 then e6, achieving a superior French defence structure without its passive bishop.
+
+Gambit the pawn
+
+If White really wants to avoid the Scandinavian, then they'd do better to gambit the pawn instead.
+
+- 2. d4?! transposes into the Blackmar-Diemer gambit, usually seen after 1.d4 d5. It has some chance of leading Black awry if they do not play 1...d5 against 1. d4. If Black prefers to decline the gambit, they can steer the game into the French, Caro-Kann, or Nimzowitsch defences.
+- 2. Nf3?! is the Tennison gambit. At first it looks like a pre-move mistake, as 2... dxe4 will kick the knight. One plan for White is to win the pawn back only after getting ahead in development thanks to the threat on f7. It can lead to several tricky lines, including the internet-famous Intercontinental Ballistic Missile Gambit. Alternatively Black can decline and transpose into a number of different openings.
+
+Bad moves
+
+- 2. c3? allows White to regain the pawn after 2... dxe4 3. Qa4+. White decides that they would rather have their queen bullied about the board to give Black free tempi: 3...Nc6 4. Qxe4 Nf6 5. Qa4 and White is way behind in development.
+- 2. g4? is called the Zilbermints gambit.
+
+History
+
+The Scandinavian, or centre-counter defence, is one of the oldest chess openings, described in a 15th Century Valencian poem. In the 20th century, Bent Larsen revived the opening and defeated Anatoly Karpov with it in 1979.
+
+Its appeal to modern players is two-fold: firstly, 1...d5 is very forcing. Whereas with 1...e5, say, Black must be prepared to face a host of openings at White's choosing (the Italian, Spanish, Vienna, King's Gambit and so on), after 1...d5 2. exd5 almost always occurs so Black dictates the course of play. They may reliably reach 2...Qxd4 3. Nc3 Qa4 almost every time they face 1. e4 if they choose.
+
+Secondly is the character of the typical Scandinavian pawn structure, which results in quieter and easy play for Black. Matthias Wahls writes on the popularity of the Scandinavian,
+
+In the majority of all cases, the same standard pawn centre appears with a white pawn on d4 and black pawns on e6 and c6. The stability of this pawn constellation confers a static character on the position. Sharp, forcing lines are the exception. The Scandinavian is unquestionably a model opening... You can also steer the course through the opening moves relatively easily without extensive theoretical knowledge, simply by making use of patterns and structural rules.
+
+Theory table
+
+References

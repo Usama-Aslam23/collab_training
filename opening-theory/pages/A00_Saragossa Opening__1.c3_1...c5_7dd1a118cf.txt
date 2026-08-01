@@ -1,0 +1,41 @@
+Saragossa Opening
+
+If white plays 2.e4 it is a transposition to the Alapin. You can keep this as unique Saragossa theory by playing 2.d4, but this is also likely to transpose into a London System with c5 and cxd4. This is considered as a bad opening as it hinders white's immediate piece development and is rarely seen in master games. In the Lichess Masters Database this line (1.c3 c5) has only appeared 27 times.
+
+Theory Table
+
+{| class="wikitable"
++1.c3 c5
+!
+!2
+!3
+!
+-
+Transposition to the Sicilian Alapin
+e4
+...
+...
+...
+=
+-
+d4
+cxd4
+cxd4
+d5
+=
+-
+e3
+Nf6
+d4
+d5
+⩱
+-
+Nf3
+d5
+d4
+⩱
+-
+...
+b4
+⩱
+}

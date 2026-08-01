@@ -1,0 +1,12 @@
+Alekhine's Defence: Spielmann Gambit
+
+White gambits a pawn to provoke , which weakens Black's kingside structure and shuts off the bishops on c8 and f8.
+
+Theory table
+
+.
+
+1. e4 Nf6 2. Nc3 d5 3. e5 Nfd7 4. e6
+
+4 | 5
+... fxe6 | d4 c5

@@ -1,0 +1,5 @@
+White has to move the rook from e5. The safest square for it is back on e1:
+- 13. Re1
+There's also the sideline
+- 13. Re2
+which seems to be motivated as much by novelty as anything else - the defence of f2 isn't generally an important factor, and the rook on e2 cuts the White queen's contact with h5 which gives Black the option of retreating her own queen there (from h3, after ...Qh4 g3 Qh3) in some lines.

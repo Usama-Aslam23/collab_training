@@ -1,0 +1,16 @@
+Caro-Kann Defence: Exchange Variation
+
+White exchanges on d5, and black almost always responds with cxd5. This forms opposite-wing majorities. This usually will lead into a Panov-Botvinnik Attack, although independent lines can arise after 4.Bd3.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.exd5
+
+3
+... cxd5 | =
+... Qxd5 | =
+... Bf5
+... c5
+... Qa5

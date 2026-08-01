@@ -1,0 +1,13 @@
+5...Bf5 · Czech Variation
+
+Black develops their light-squared bishop. This is possible now because the threat of Qb3 is no longer present thanks to the pawn on c4.
+
+White should try to regain their pawn, which can be done in two ways.
+
+' is the Dutch variation'. This is the classical main line. White tries to capture the pawn with 7. Bxc4 and continues the game by castling and preparing to play e4.
+
+' is the central variation'. Instead of recapturing the pawn with the bishop, White tries to do so with their knight instead. This is White's most ambitious option and leads to sharper positions.
+
+', the Bled attack', is the chief sideline for White. Instead of going after the pawn, White first tries to get rid of Black's light-squared bishop. This move can be played in the Dutch variation too, and the positions may transpose into each other.
+
+Theory table

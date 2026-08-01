@@ -1,0 +1,16 @@
+King's Indian Attack
+
+2...c5
+
+Black claims more central space and controls d4.
+
+Theory table
+
+.
+- 1. Nf3 d5 2.g3 c5
+
+3 | 4 | 5 | 6
+Bg2 Nc6 | O-O e6 | d3 Bd6 | e4 Nge7 | =
+c4 Nf6 | cxd5 Nxd5 | Nc3 Nc6 | Bg2 e6 | =
+
+References

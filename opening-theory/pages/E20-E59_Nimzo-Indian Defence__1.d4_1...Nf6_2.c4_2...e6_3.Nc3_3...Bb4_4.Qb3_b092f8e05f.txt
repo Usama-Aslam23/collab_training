@@ -1,0 +1,13 @@
+Nimzo-Indian Defence
+
+White protects the knight while concurrently threatening the enemy bishop.
+
+Theory table
+
+.
+
+'1. d4 Nf6 2. c4 e6 3. Nc3 Bb4'
+
+4...
+
+References

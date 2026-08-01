@@ -1,0 +1,9 @@
+7...g5
+
+Black attacks White's bishop again, forcing it to retreat to g3.
+
+Unlike the Botvinnik variation, ? is a blunder in this position. After the sequence 8. Nxg5 hxg5 9. Bxg5 Black can defend the knight and break the pin with 9...Be7 and simply move the knight after e5.
+
+Theory table
+
+References

@@ -1,0 +1,27 @@
+4. Bxc6 · Exchange variation
+
+White chooses to trade off Black's knight for a bishop. This reduces Black's control of the centre, and alleviates the risk that White's bishop may become trapped on the queenside. Black gets the bishop pair, but at the cost of doubled pawns.
+
+4...dxc6 is the main move. Taking back this way, though it takes a pawn away from the centre, opens lines for Black's queen and queen's bishop to enter the game. Black's e5 pawn is still defended tactically for now: Nxe5 may be met with ...Qd4!, forking the knight and e4 pawn. So, before White can win it they must defend e4: either 5. O-O intending Re1, or 5. Nc3. An alternative is 5. d4, attacking e5 and opening the centre.
+
+4...bxc6?!, the Lutikov variation leaves White with a small advantage.
+
+After 4...bxc6 White can win a pawn but Black gets compensation. 5. Nxe5!? Qe7! (pins the knight to the e4 pawn) 6. d4 (to defend knight) d6 7. Nxc6 Qxe4+ (Black recovers one pawn) 8. Qe2 Qxe2+ 9. Kxe2. White is up a pawn but, having lost castling rights, the position is not cut-and-dry.
+
+More critical is to open the position and press their lead in development, e.g. 5. d4 exd4 6. Qxd4.
+
+History
+
+The Exchange Spanish was the main variation considered in 18th century analysis by the "Modenese masters" Ercole del Rio and Domenico Lorenzo Ponziani, leading them to prefer the 3. Bc4 over 3. Bb5. Later analysis favoured avoiding the exchange with 4. Ba4, which became the main line.
+
+Emanuel Lasker and later Bobby Fischer revived the Exchange in the 20th century.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bb5 a6 4.Bxc6
+
+4 | 5 | 6
+... dxc6 | O-O f6 | d4 Bg4 | =
+... bxc6?! | Nc3 d6 | d4 f6 | +=
+... bxc6?! | d4 exd4 | Qxd4 ... | +=

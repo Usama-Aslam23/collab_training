@@ -1,0 +1,5 @@
+Bishop's Opening: Berlin Defence, Greco Gambit
+
+5. Ke2?
+
+White tries to avoid the loss of their rook, but in fact this leads to a long checkmating sequence after 5...Qf2+ 6. Kd3 Nc5+, where Stockfish says that there is a forced mate in 12 after 6...Nc5+.

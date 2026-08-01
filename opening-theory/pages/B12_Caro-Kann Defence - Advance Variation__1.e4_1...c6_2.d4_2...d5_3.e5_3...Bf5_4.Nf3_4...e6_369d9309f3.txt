@@ -1,0 +1,19 @@
+Caro-Kann Defence - Advance Variation
+
+White seemingly has a large number of choices here, although 5.Be2 is most commonly played. 5.a3 and 5.c3 are two reasonable alternatives - none of the others have given white much success.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.e5 Bf5 4.Nf3 e6
+
+5
+Be2
+a3
+c3
+Be3 | -+
+Nbd2 | -+
+Nc3 | -+
+c4 | -+
+Bg5 | -+

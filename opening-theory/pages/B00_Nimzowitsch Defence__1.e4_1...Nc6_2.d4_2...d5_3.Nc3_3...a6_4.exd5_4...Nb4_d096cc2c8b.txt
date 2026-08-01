@@ -1,0 +1,14 @@
+Nimzowitsch Defence
+
+White's d5-pawn is now attacked twice, he can defend it again with  developing a piece.  Other moves such as  fail to 5... Bf5 when White must play 6. Bd3 to prevent the fork on c2.  This now allows 6... Bxd3 7. cxd3 Nxd5 where material is even and White's pawn structure is significantly worse due to his doubled isolated pawns.
+
+Theory table
+
+.
+
+1. e4 Nc6 2. d4 d5 3. Nc3 a6 4. exd5 Nb4
+
+5
+Bc4 ... | ∞
+
+References

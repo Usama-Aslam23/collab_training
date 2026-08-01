@@ -1,0 +1,14 @@
+Adams Defence
+
+1...Nh6?!
+
+The Adams Defense is considered a weak response to the King's Pawn Opening, as it develops the Knight to an inferior square, allows White quick and easy development, and opens no lines for developing Black's pieces. Therefore, the Adams Defense is very uncommon.
+
+Theory table
+
+1. e4 Nh6?!
+
+2 | 3
+Hippopotamus Defence | d4 g6 | c4 f6 | +/=
+
+References

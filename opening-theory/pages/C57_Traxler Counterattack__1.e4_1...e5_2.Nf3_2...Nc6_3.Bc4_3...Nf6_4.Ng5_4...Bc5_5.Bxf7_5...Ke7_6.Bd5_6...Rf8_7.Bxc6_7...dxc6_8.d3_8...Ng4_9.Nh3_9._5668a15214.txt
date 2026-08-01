@@ -1,0 +1,13 @@
+Traxler Counterattack
+
+9... Nxf2 Still a complex line, Black captures a pawn and awaits to see if White has any unspotted replies.
+
+Theory table
+
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5. Bxf7+ Ke7 6. Bd5 Rf8 7. Bxc6 dxc6 8. d3 Ng4 9. Nh3 Nxf2
+
+9 | 10
+1 | Bg5+ Ke8?! | Qh5+ - | +/=
+2 | ... Kd7 | Qe2 Qe8 | =
+
+References

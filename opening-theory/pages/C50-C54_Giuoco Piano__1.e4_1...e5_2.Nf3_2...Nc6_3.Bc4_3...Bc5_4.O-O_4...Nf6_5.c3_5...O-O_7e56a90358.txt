@@ -1,0 +1,13 @@
+Giuoco Piano
+
+5... O-O
+
+Theory table
+
+.
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O Nf6 5.c3
+
+6 | 7
+d4! exd4 | cxd4 | =
+Re1 d6 | d4! | =

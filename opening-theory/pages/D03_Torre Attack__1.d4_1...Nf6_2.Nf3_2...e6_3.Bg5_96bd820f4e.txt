@@ -1,0 +1,13 @@
+Torre Attack
+
+3.Bg5
+
+Theory table
+
+1. d4 Nf6 2.Nf3 e6 3.Bg5
+
+3 | 4
+Bg5 c5 | e3
+... h6 | Bh4
+
+References

@@ -1,0 +1,3 @@
+Alekhine's Defence: The Squirrel
+
+Black saves their Knight, which was attacked by the pawn on c4. Even though the knight moves forward, this move is not seen as best because the Knight is unstable on f4 and will likely have to move again to a worse square to save itself.

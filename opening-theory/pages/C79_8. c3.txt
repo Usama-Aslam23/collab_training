@@ -1,0 +1,8 @@
+Closed Main Line, (to) Marshall Gambit
+
+Black can now pull the trigger on the Marshall Gambit, sacrificing a pawn to quickly activate all her pieces while stripping the White kingside of defenders, with
+- 8...d5
+
+Alternatively,
+- 8...d6
+transposes back to the Closed Main Line (7...d6 8.c3 O-O). This move is actually more common than the Marshall Gambit, although it's the Marshall Gambit which makes 7...O-O into a significant alternative to 7...d6.

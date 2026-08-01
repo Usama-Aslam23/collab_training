@@ -1,0 +1,17 @@
+Ulvestad Variation
+
+7...Qxg2
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 b5 6.Bxb5 Qxd5 7. Nc2 Qxg2
+
+8 | 9 | 10
+Qf3 Qxf3 | Nxf3 Bd7 | O-O Bd6 | =
+
+Estimated next move likelihood
+
+Qf3 90%, Rf1 10%
+
+References

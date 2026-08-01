@@ -1,0 +1,21 @@
+Ware Opening - Symmetric Variation
+
+1...a5
+
+- This move is an unusual response to 1. a4, but it is not without merit. If an informed player is playing White, he will not try to develop the rook from a1 to a3 (as ...e5 will prevent it), but will instead wait for a chance to play a5 followed by Ra4. An early 1...a5 by Black prevents this tactic and helps to negate any value of playing 1. a4.
+
+All possible White's moves after 1. a4 a5
+
+{| cellspacing="0" cellpadding="10"
+style="text-align:left; vertical-align:top;"|QuickNavigation
+Ra3Na3Ra2
+style="vertical-align:top;"|b4b3
+style="vertical-align:top;"|c4c3Nc3
+style="vertical-align:top;"|d4d3
+style="vertical-align:top;"|e4e3
+style="vertical-align:top;"|f4f3Nf3
+style="vertical-align:top;"|g4g3
+style="vertical-align:top;"|h4h3Nh3
+}
+
+References

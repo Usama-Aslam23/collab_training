@@ -1,0 +1,11 @@
+Sicilian, Kan, 5.Nc3
+
+3...a6
+
+Theory table
+
+1.e4 c5 2.Nf3 e6 3.Nc3 a6
+
+4 | 5
+Sicilian, Kan, 5.Nc3 | d4 cxd4
+Sicilian | g3 b5

@@ -1,0 +1,63 @@
+1...c5 · Sicilian defence
+
+1...c5 is the Sicilian defence, a counter-attacking, asymmetric opening. Black controls the d4 square with a flank pawn, asserting that trading their flank c-pawn for White's d-pawn will surely be to their advantage, as it will leave them with two central pawns to White's one. Black would love to one day achieve d5, and exploit the c-file should it open.
+
+The main approach for White is the Open Sicilian: 2. Nf3 intending to bust open the position with 3. d4. This is the most testing approach, but as it is also normally what Black is most prepared for, a number of other approaches, the "anti-Sicilians", are also popular.
+
+Open the position
+
+The drawback of 1...c5 is that it does not help Black to develop (compare 1...e5, which both controls d4 and opens a line for the king's bishop). After 1...c5, Black must eventually play another pawn move before a bishop can come out. Therefore White will be able to develop faster, and the most principled way to press this advantage is to open the position.
+
+2. Nf3 is the Open Sicilian. This prepares 3. d4 cxd4 and White can recapture with the knight. They will have a centralised knight, clear lines to develop both bishops and their queen, and an open, attacking position. Black has a centre pawn majority and a half-open c-file. After the moves 2...Nc6 or 2...d6, White has the alternative 3. Bb5, the Rossolimo or Moscow variations respectively.
+
+White can also play 2. d4 immediately, without preparing it with 2. Nf3. This was the approach in the 19th century, can lead to positions where White plays in a compact, defensive way, prioritising castling before making any commitments on the queenside. White keeps the position closed, plays an early f4, Nf3, and castles. Not having played Nc3 yet they may play Nd2 and c3.
+
+2. g3, preparing the fianchetto, is the Lasker–Dunne attack. This can transpose into a Closed Sicilian or White can combine it with c3 and d4. However this does allow Black the sequence 2...d5 3. exd5 Qxd5 (threatening Qxh8) 4. Nf3 to open the position.
+
+2. e5?!, the so-called Pawn-push variation, seeks to take advantage of the fact that Black hasn't played ...e5. From e5, White's pawn will cramp Black's position and hamper development of their king's knight. However, Black can usually end up winning the pawn or trading it for development. Black is better after 2...Nc6 (attacking pawn and controlling d4) 3. Nf3 (defending pawn) Qc7 (attacking pawn) 4. Qe2 (defending pawn) f6! 5. exf6 Nxf6.
+
+2. Bd3 is the Kopec System, named after IM Danny Kopec
+
+2. Na3, utilised by GM Vadim Zvaginsev
+
+2. a4? and 2. h4? are each known as the Myers attack
+
+2. Qg4? is the delirious Amazon attack. White develops their queen out of order, only to allow Black to play ...Nf6 with tempo.
+
+2. Ke2? is the second worst possible move in the position (after 2. Ba6??). Though never played seriously it has for whatever reason a name, King David's opening, perhaps to evoke David sallying forth to battle Goliath in single combat and reminiscent of the Bongcloud opening.
+
+History
+
+The earliest analysis of 1...c5 comes from a 1594 codex by Giulio Polerio l'Apruzzese (c. 1555-1610). It was analysed by Pietro Carrera in his 1617 work Il Gioco degli Scacchi (The Game of Chess). Carrera was born in Sicily so it is believed to be for him that the name Sicilian defence was adopted.
+
+It was not originally considered to be a good opening for Black until it was used by La Bourdonnais in his 1834 match series against Alexander MacDonnell, a precursor to the modern world chess championship. La Bourdonnais's success led to a critical reappraisal: a few years later in 1842, Jaenisch wrote that 1...c5 was the best reply to 1. e4.
+
+Anderssen (1818―1879) and Paulsen (1833-1891) made major contributions to the theory in the 19th century, and by the early 20th century the Sicilian had entered the mainstream.
+-
+! Zvjaginsev Variation
+Na3   
+Utilised by GM Vadim Zvaginsev in the 2005 Russian Championship Superfinal, defeating Alexander Khalifman. Also known as the Kronberger Variation
+-
+!Grob Variation
+g4
+ 
+See also: Grob's Attack
+-
+!
+Qh5   
+Less common. Played twice in 2005 by Hikaru Nakamura, but the move is considered dubious. See also: Parham Attack
+-
+!Myers Attack, with a4
+a4
+ 
+Less common.
+-
+!Myers Attack, with h4
+h4
+ 
+Less common.
+-
+! King David's Opening
+Ke2   
+Less common. See also: The Bongcloud
+}

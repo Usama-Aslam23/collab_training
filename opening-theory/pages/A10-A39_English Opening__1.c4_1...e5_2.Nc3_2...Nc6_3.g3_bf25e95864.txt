@@ -1,0 +1,33 @@
+English Opening
+
+3. g3
+
+Theory Table
+
+.
+
+1.c4 e5 2.Nc3 Nc6 3. g3
+{
+-
+!
+! align="left" |  3
+! align="left" |  4
+!
+-
+! align="right"
+g3
+Bg2
+-
+! align="right"
+g6
+Bg7
+-
+! align="right"
+...
+Nf3
+-
+! align="right"
+Nf6
+}
+
+References

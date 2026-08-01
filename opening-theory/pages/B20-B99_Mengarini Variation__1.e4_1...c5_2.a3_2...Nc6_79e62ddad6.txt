@@ -1,0 +1,12 @@
+Mengarini Variation
+
+The most common and logical follow-up to 2. a3 in this situation is 3. b4, a delayed , with the idea to deflect the c5-pawn from the center.
+
+Theory table
+
+.
+
+1. e4 c5 2. a3 Nc6
+
+3 | 4 | 5 | 6
+b4 Nf6 | b5 Nd4 | c3 Ne6 | e5 Nd5 | =

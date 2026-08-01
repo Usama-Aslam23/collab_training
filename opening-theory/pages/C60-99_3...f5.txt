@@ -1,0 +1,19 @@
+Jaenisch Gambit
+
+The Jaenisch Gambit, also known as the Schliemann Defence, is arguably not a gambit. Despite the apparent similarity to the Latvian Gambit, the knight on c6 changes everything. White can't capture on e5 immediately, and capturing on e5 after exchanging on c6 doesn't win a pawn either because the usual Ruy Lopez rejoinder ...Qd4 wins it straight back. Capturing the other way with 4.exf5 is possible but then 4...e4 would embarrass the f3-knight and lead, surprisingly, to a draw by repetition after only 7 moves.
+
+So rather than blast the Jaenisch Gambit off the board, White must try to act natural and exploit the weakened Black kingside further down the line. The two moves that contribute to White's development while also defending the e4-pawn are
+- 4. Nc3, the Berger Variation, and
+- 4. d3, the Safe Variation.
+Black's next move is going to be ...fxe4, so choosing between these two moves amounts to choosing which piece you want to recapture with. A knight on e4 would immediately invite ...d5, to which White can react with a hair-raising temporary piece sacrifice. A pawn on e4 creates the prospect of preventing Black from castling with the remarkable manoeuvre Qd1-d3-c4. A little theory goes a long way in both cases!
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bb5 f5
+
+4 | 5 | 6 | 7 | 8 | 9
+1 | Nc3 fxe4 | Nxe4 d5 | Nxe5 dxe4 | Nxc6 Qg5 | Qe2 Nf6 | f4 Qh4+ | +/=
+2 | d4 fxe4 | Nxe5 Nxe5 | dxe5 c6 | Nc3 cxb5 | Nxe4 d5 | exd6 Nf6 | ∞
+3 | d3 Nf6 | exf5 Bc5 | Nc3 O-O | O-O Nd4 | Nxe5 d5 | Nf3 c6 | ∞
+4 | exf5 e4 | Qe2 Qe7 | Bxc6 dxc6 | Nd4 Qe5 | Nf3 Qe7 | Nd4 Qe5 | =

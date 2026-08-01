@@ -1,0 +1,15 @@
+6...Qxe7
+
+This is an important branching point in the classical French defence. While the main line '' occurs in the vast majority of the games, the alternatives are not much worse.
+
+'', the aforementioned main line, has been called the Steinitz variation, though he usually preferred lines such as 4. e5, only playing the move once in his career. After being very rare in the 19th century, the move gradually became dominant over the others during the 20th century.
+
+' is the Rubinstein variation', though it commonly transposes to the 7. f4 line. White seeks to quickly prepare queenside castling. Since queenside castling isn't safe for Black, it is not unlikely to result in a game with opposite side castling and vicious pawn storms on both sides of the board.
+
+' is the Alapin variation'. White threatens to fork Black's king and rook on c7. Black will generally at some point spend some tempi to chase the knight away. White will then have the option of rerouting the knight to a3 and subsequently c2, where it supports White's center.
+
+', the Pollock variation', sees White quickly go for a kingside attack with their pieces. While objectively equal according to engine analysis, Black will have to be careful.
+
+Theory table
+
+References

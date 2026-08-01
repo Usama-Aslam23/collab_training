@@ -1,0 +1,16 @@
+Trash Variation (Vienna Gambit)
+
+Black's move is a mistake. White should now play , practically forcing Nxe5, after which White will play  followed by 6. e5.
+
+Theory table
+
+.
+
+1. e4 e5 2. Nc3 Nf6 3. f4 Nc6
+
+4
+fxe5
+Nf3
+Bc4
+
+References

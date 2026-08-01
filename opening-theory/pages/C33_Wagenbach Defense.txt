@@ -1,0 +1,14 @@
+Wagenbach Defense
+
+The Wagenbach Defence is an unusual response to the King's Gambit, defined by:
+1.e4 e5 2.f4 exf4 3.Nf3 h5
+It was invented around 1991 by János (George) Wagenbach, an English club player (1936-2026) known for creative and chaotic play.
+
+The idea of 3...h5 is to support a pawn structure with ...g5 and ...h4, aiming to hold onto the f4 pawn and complicate the game. Although it breaks standard opening principles, it can be effective as a surprise weapon.
+
+Modern analysis considers the defence unsound, but it remains popular in casual and blitz games for its originality and tactical potential. It was regarded as a decent try against the King's Gambit before engines became strong enough to refute this line.
+
+The line gained a degree of local popularity, especially among players in the English Midlands, and was later analyzed in various amateur and semi-professional chess publications. It is discussed in works such as A Disreputable Opening Repertoire by English National Master Jonathan Tait (2022), where it is presented as a “fun” and provocative system.
+The Wagenbach Defence emerged from Janos' experimental approach to chess and his belief that:
+“You can play anything against the King’s Gambit – even 3...h5.”
+He may be the only non-master English chess player to get an opening line named after themselves.

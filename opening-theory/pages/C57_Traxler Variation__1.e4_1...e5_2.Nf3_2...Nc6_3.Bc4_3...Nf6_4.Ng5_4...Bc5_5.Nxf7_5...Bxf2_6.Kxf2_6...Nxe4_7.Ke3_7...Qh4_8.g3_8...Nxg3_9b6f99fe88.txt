@@ -1,0 +1,3 @@
+8...Nxg3
+
+White must capture back. A move like Nxh8 leads to mate in 2.

@@ -1,0 +1,25 @@
+__NOTOC__
+
+1. g4? · Grob's Attack
+
+Grob's Attack is generally considered to be one of the worst starting moves, and is possibly the single worst starting move, for White. However, if White knows enough theory and Black is caught by surprise, this opening can be playable even at relatively high levels. An unprepared player with Black can be led into dangerous territory, especially if they fixate on attempting to win the g4-pawn early.
+
+It is named after Swiss IM Henry Grob (1904-1971) who analysed it in great depth and played hundreds of correspondence games with it.
+
+With decent play from Black and slight inaccuracies by White, Black can establish a relatively large or even decisive advantage. White’s move significantly compromises their kingside's pawn structure, and places the g-pawn on an unusual square that is difficult to defend without giving Black the initiative and compromising the kingside further, as well as making kingside castling severely disadvantageous. Some players argue that, as compensation, White influences more kingside space and can fianchetto the kingside bishop, contributing to influence across the board, as well as discouraging ... Nf6 due to g5 kick. The general plan and idea is similar to the Polish Opening mirrored horizontally. But, kingside space is usually completely ignored since f5, g5, and h5 are rarely played by Black, and Black may just develop the kingside knight to e7, avoiding the kick threat. Also, Black can occupy and take control of the centre, and continually threaten the pawn, gaining initiative.
+
+After the most common 1...d5, 2. h3, e3, g5, and c4 are notable continuations.
+
+Grob's Attack can often lead to 'meme' openings, such as a series of increasingly bold gambits named after fizzy drinks following on from the Double Grob 1...g5
+
+Theory table
+
+1. g4
+1 | 2 | 3 | 4 | 5 | Eval
+Grob Gambit | g4? d5 | Bg2 c6 | h3 e5 | d4 e4 | c4 Bd6 | =/+
+... ... | ... Bxg4!? | c4 c6 | cxd5 cxd5 | Qb3 | -+
+Basman Gambit | ... ... | ... h5 | =/+
+... e5 | d3 d5 | Bg2 Nc6 | h3 Nge7 | -+
+Alessi Gambit | ... f5?! | -/+
+Double Grob | ... g5 | +/=
+Coca-Cola Gambit | ... ... | f4? | -+

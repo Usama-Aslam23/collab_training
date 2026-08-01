@@ -1,0 +1,7 @@
+Caro-Kann
+
+This move attacking the bishop again is inferior due to it wasting two tempi on moving the h-pawn.
+
+Nimzowitsch Variation: 7...Bh7 8. Rh4!?
+
+The Nimzowitsch Variation is a rare line of the Caro-Kann that develops the rook early but creates some complications for black.

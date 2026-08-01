@@ -1,0 +1,5 @@
+9. dxe5
+
+White exchanges the pawns in the center. Black doesn't have many valid options other than 9...Nxe5, recapturing the pawn.
+
+Theory table

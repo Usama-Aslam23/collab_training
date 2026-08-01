@@ -1,0 +1,14 @@
+Caro-Kann Defence:Classical Variation
+
+6... Nd7 is by far the most popular response, to prevent a possible Ne5
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. Nf3
+
+6
+... Nd7
+... Nf6
+... e6

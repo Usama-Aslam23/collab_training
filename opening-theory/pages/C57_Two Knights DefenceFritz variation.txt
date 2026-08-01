@@ -1,0 +1,14 @@
+Two Knights Defence:Fritz variation
+
+5 ... Nd4 The Fritz Variation of the Two Knights. This move put the Knight in a central position   and can lead to a number of tactical possibilities, however the Knight is always vulnerable to being attacked by a c3 pawn and then having few squares to retreat so the Knight is often exchanged or sacrificed.
+
+Theory table
+
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nd4
+
+5 | 6 | 7
+1 | ... Nd4 | Nc3 h6 | Nf3 Bg4 | ∞
+2 | ... ... | d6? Qxd6 | Bxf7+ Ke7 | ∞
+3 | ... ... | c3 b5 | Bf1 Nxd5 | ∞
+
+References

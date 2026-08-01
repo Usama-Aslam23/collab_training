@@ -1,0 +1,5 @@
+9...Nbd7
+
+This move develops the knight to it's most natural square, but also invites White to play ''. This move also sets up Nb6, attacking the light-squared bishop and uncovering the black queen's attack on the d4-pawn. This tactic can cost White a pawn if they are not careful with their pawn-advance.
+
+Theory table

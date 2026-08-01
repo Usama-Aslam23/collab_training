@@ -1,0 +1,19 @@
+Queen's Gambit Declined
+
+3...Nf6
+
+Here white can take an interesting departure from the typical QGD lines by playing 4. g3, transposing into a main line of the Catalan Opening. This colorful opening can be very aggressive, especially if black opens the long diagonal with ...dxc4 at some point. The piece play white obtains from such an opening of lines is often dangerous for black.
+
+At this point, white's other main continuations are 4. Nc3 and 4. Bg5, though 4. cxd5 is certainly possible.
+
+Theory table
+
+.
+
+1. d4 d5 2. c4 e6 3. Nf3 Nf6
+
+4. | Queen's Gambit Declined, Orthodox Defence | Nc3 ... | = | Catalan Opening | g3 ... | =
+Bg5 ... | =
+cxd5 ... | =
+
+References

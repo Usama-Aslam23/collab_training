@@ -1,0 +1,1 @@
+10...Qxd7 is a better recapture than 10...Kxd7, which would give up castling rights for no reason and leave the queen on a square where it would lose a tempo to Nb5.

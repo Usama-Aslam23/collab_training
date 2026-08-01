@@ -1,0 +1,21 @@
+Caro-Kann Defence
+
+This move challenges white's strong e4-knight but allows white to double black's pawns with Nxf6+.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.Nc3 dxe4 4. Nxe4 Nf6
+
+5
+Nxf6+
+Ng3
+Bd3
+Qd3
+Ng5
+Nc3
+f3
+Bg5
+
+References

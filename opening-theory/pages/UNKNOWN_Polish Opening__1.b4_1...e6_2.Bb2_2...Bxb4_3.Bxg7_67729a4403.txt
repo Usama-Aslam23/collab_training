@@ -1,0 +1,3 @@
+3. Bxg7
+
+This move wins a rook and the game to Black's greediness.

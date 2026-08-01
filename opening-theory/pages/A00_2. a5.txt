@@ -1,0 +1,6 @@
+2. a5
+
+White continues marching down the board with the a-pawn. This opening is considered dubious. Black has two options:
+
+- 2...a6, stopping White from advancing their pawn any further, or
+- 2...d5, taking the full center, unfazed by White's pawn push.

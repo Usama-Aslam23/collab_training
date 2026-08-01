@@ -1,0 +1,15 @@
+Traxler Counterattack
+
+6 .. Rf8. This rook developing move threatens to win the f2 pawn by Bxf2+, Kxf2 and Nxd5+ discovered check.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5. Bxf7+ Ke7 6. Bd5 Rf8
+
+7 | 8 | 9 | 10 | 11 | 12 | 13 | 14
+1 | O-O d6 | c3 Bg4 | Qb3 Bb6 | Bxc6 bxc6 | h3 h6 | hxg4 hxg5 | d4 Qd7 | Qd1 Qxg4 | =
+2 | Nf3 Nd4 | Nxd4 Bxd4 | O-O c6 | c3 Bb6 | Bb3 Nxe4 | =
+3 | Bxc6 dxc6 | d3 Ng4 | Nh3 Nxf2 | Bg5+ Kd7 | Qe2 Qe8 | ∞/=
+
+References

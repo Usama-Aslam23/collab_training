@@ -1,0 +1,11 @@
+6...Ne7
+
+Black places the knight on its best square.
+
+Although Black's c5 pawn is not defended, White rarely chooses this continuation ', because then White's tripled pawns on the c-file are very weak and Black has an easy time regaining the pawn with 7...Nd7. White's usual continuation from this position is the aggressive ', which threatens to capture Black's undefended g7 pawn.
+
+Alternatively White can also play the solid ' in order to prepare kingside castling, or they can play ' with the aim of developing their dark-squared bishop to a3.
+
+Theory table
+
+References

@@ -1,0 +1,15 @@
+Caro-Kann Defence, Endgame Offer
+
+Here White double attacks Black's h-pawn. While it is natural to defend the pawn (with 5...h6 or Nf6), White is also threatening a knight sacrifice to win Black's queen, which Black must address. Thus, moving their queen out of the way with 5...Qa5+ or blocking it with 5...Nd7 are Black's best choices.
+
+Theory table
+
+.
+- 1.e4 c6 2.d3 d5 3. Nf3 dxe4 4. Ng5 dxe3 5. Bxe3
+
+.. d5
+.. e5
+.. g6
+.. d6
+
+References

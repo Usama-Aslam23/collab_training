@@ -1,0 +1,5 @@
+Danish Gambit Accepted, Classical Defence
+
+10. fxg7
+
+Black's  only move to save the rook is 10...Rg8. Both 10...Qxd1+  11.Rxd1 Rg8 12.Nd5 and 10...Qe7+ 11.Nge2 Rg8 12.Nd5 are much worse for Black.

@@ -1,0 +1,11 @@
+4...cxd4 · Schara gambit
+
+Instead of the usual 4...exd5 Black opts to gambit a pawn for rapid development.
+
+The immediate '' runs into many tempo gaining moves, the first of which is 5...Nc6, making use of the fact that the pawn is pinned. The line continues 6. Qd1 exd5 7. Qxd5 and black can choose to play 7...Be6 going into the Von Hennig gambit, trading White's queen which was moved three times in the opening already.
+
+The main move is '', forcing Black to block the black queen's vision of the d5 pawn with a piece. This is usually done with the bishop, since the knight will be better placed on c6. After 5. Qa4+ play continues 5...Be7 6. Qxd4 exd5 7. Qxd5 and Black will use the white queen to quickly develop the minor pieces with tempo.
+
+Theory table
+
+References

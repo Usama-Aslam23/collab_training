@@ -1,0 +1,8 @@
+5...Ba5
+
+5...Ba5 is the main retreat after the Evans Gambit 5. c3, and it is considered the best attempt to "refute the gambit." However, it is not as safe as the retreat 5...Be7. Now, the most aggressive move for White is to play , when Black has four options:
+
+- 6...exd4
+- 6...d6
+- 6...Nf6
+- 6...b5

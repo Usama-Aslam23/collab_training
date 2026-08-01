@@ -1,0 +1,31 @@
+6. d4 · Gligorić variation
+
+White opens up the center with this move and attacks the e5-pawn.
+
+Black has two main moves, he can either take the d4-pawn with 6...exd4, or pin the knight with 6...Bg4.
+
+Theory table
+
+{| class="wikitable"
++
+!6
+!7
+!8
+!
+-
+...
+exd4
+Nxd4
+c5
+Ne2
+=
+-
+...
+Bg4
+dxe5
+Qxd1
+Rxd1
+fxe5
+=
+-
+}

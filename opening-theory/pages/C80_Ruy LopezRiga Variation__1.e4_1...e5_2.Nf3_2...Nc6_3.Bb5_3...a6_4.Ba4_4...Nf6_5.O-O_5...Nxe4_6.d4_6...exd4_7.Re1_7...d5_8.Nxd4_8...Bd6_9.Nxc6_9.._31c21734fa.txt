@@ -1,0 +1,5 @@
+Ruy Lopez, Riga Variation, Main Line
+
+Black takes the rook with the pawn, correctly. Now white's next move is forced: 12. Qd8+. This is the only move white has that will divert the black queen from the attack. Note that 12...Qxd8 is literally black's only legal move. White follows up thereafter with 13. Nxd8.
+
+References

@@ -1,0 +1,7 @@
+6...c4
+
+Black stops White from expanding on the queenside with b2-b4 because of an en passant capture on b3. Furthermore, Black restricts White's f1 bishop range of movement.
+
+Theory table
+
+References

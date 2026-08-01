@@ -1,0 +1,22 @@
+Trompowsky Attack
+
+2...Ne4
+
+2...Ne4 starts the Main Line Trompowsky Atack. Black attacks the bishop, thus forcing White to move it; the bishop usually moves to f4. Now both sides have moved a minor piece twice in two consecutive moves. Theory stretches out at this point, thus giving White and Black much freedom, which is why many players have committed this opening to memory.
+
+Usually Black follows up 3...c5 attacking the pawn, and the Black knight is often displaced from its post on e4 with the f-pawn.
+
+Theory table
+
+.
+
+- 1.d4 Nf6 2.Bg5 Ne4
+
+3
+Trompowsky Attack | Bf4 c5
+Edge Variation | Bh4 c5
+Bc1?! c5
+Raptor Variation | h4 Nxg5
+
+- Nunn's Chess Openings. 1999. John Nunn (Editor), Graham Burgess, John Emms, Joe Gallagher. .
+- Modern Chess Openings: MCO-14. 1999. Nick de Firmian, Walter Korn. .

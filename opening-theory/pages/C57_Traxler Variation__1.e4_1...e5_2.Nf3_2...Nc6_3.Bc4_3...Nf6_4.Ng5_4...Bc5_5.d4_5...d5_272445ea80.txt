@@ -1,0 +1,10 @@
+5... d5
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5. d4 d5
+
+5 | 6 | 7
+1 | ... d5 | Bxd5 Nxd5 | dxc5 Nb4
+2 | ... ... | Bxd5 Nxd4 | Bxf7 Ke7 | ∞

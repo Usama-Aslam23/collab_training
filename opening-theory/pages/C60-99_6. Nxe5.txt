@@ -1,0 +1,1 @@
+6...dxe4 captures 1 knight. All the other legal moves capture 0 knights.

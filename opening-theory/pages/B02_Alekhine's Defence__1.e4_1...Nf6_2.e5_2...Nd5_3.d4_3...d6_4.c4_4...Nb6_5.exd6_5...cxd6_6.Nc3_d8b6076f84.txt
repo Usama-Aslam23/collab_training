@@ -1,0 +1,15 @@
+Alekhine's Defence
+
+Black would very much like to put pressure on the d-pawn with ...Nc6 and ...Bg7. Playing 6...Nc6 now however runs into d4-d5, maybe even on the next move, and the knight will find itself kicked around the board. So Black is in most games patient, and plays 6...g6 to prepare 7...Bg7.
+
+{| border="0" cellspacing="0" cellpadding="4"
+-
+!
+! align="left" | 6
+-
+! align="right"
+...g6
+=
+}
+
+References

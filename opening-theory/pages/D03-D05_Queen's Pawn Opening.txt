@@ -1,0 +1,13 @@
+Queen's Pawn Opening
+
+3.c4
+
+Theory table
+
+.
+
+1. d4 Nf6 2. Nf3 d5 3.c4
+
+3 | 4
+Slav Defense | ... c6 | Nc3 | to 1...d5 2.c4 c6 3.Nf3 Nf6
+Queen's Gambit Declined | ... e6 | Nc3 | to 2.c4 e6 3.Nf3 d5

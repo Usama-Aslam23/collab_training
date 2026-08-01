@@ -1,0 +1,19 @@
+Alekhine Defense: O'Sullivan Gambit
+
+Black now threatens Qa5+ to threaten the bishop with check. Thus, 5. dxc5? is a mistake. The most common ways to deal with Qa5+ is 5. Bc4, c4, or c3.
+
+Theory table
+
+.
+
+'1.e4 Nf6 2.e5 Nd5 3.d4 b5 4.Bxb5 c5'
+
+3
+... d6 | =
+
+'1.e4 Nf6 2.e5 Nd5 3.d4'
+
+3
+... e6 | =
+
+References

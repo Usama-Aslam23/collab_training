@@ -1,0 +1,13 @@
+3...Bb4!? - Alapin Defence
+
+3...Bb4!?
+
+3...Bb4!? is a very odd response to the Ruy Lopez, named the Alapin Defence. This move copies White's move 3. Bb5 and has no clear idea. Everything that it attacks is defended, and white has two major options against this dubious defence:
+
+- 4. Bxc6 attempts to ruin Black's pawn structure by forcing them to double their pawns with either 4...bxc6 or 4...dxc6.
+
+- 4. c3 ignores the idea to double pawns and attacks the Bb4, and prepares to play d4 and rip the center open.
+
+Therefore, the Alapin Defence is a very dubious defence against the Ruy Lopez, and should not be played without proper planning.
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Bb4!?

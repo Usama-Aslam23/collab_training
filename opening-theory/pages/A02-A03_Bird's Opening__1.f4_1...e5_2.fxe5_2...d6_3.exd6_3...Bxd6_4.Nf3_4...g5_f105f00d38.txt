@@ -1,0 +1,23 @@
+4...g5
+
+This is the Lasker variation, the most aggressive and double edged line. Black now threatens g4 followed by Qh4+, Bxg3+, and mate to follow. The most common move, and, according to Lakdawala, "Our only hope of wresting the advantage". The game now turns into a full-blown firefight.
+
+Theory table
+
+{
++
+!5
+!6
+!
+-
+h3??
+Bg3#
+0-1
+-
+g3
+g4
+Nh4
++/=
+}
+
+References

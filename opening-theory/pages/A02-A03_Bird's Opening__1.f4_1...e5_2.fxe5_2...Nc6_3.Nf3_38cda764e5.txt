@@ -1,0 +1,31 @@
+3.Nf3
+
+This sound developing move wisely avoids d4? Qh4+ g3 Qxd4.
+
+Theory table
+
+{
++
+!3
+!4
+!5
+!
+-
+...
+g5!?
+d4
+g4
+Ng5
+d6
++/=
+-
+...
+d6
+exd6
+Bxd6
+d4
+Nf6
++/=
+}
+
+References

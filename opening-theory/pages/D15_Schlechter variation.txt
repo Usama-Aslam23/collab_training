@@ -1,0 +1,11 @@
+4...g6 · Schlechter variation
+
+Black intends to fianchetto the dark-squared bishop.
+
+White has the option of transposing into an exchange variation with ''. This is quite a popular way to meet the Schlechter at the master level, since 4...g6 isn't a very useful move for Black in the exchange variation.
+
+Apart from that, White can try to develop the dark-squared bishop outside of the pawn-chain with ' or . More popular, however, is ', preparing to develop the light-squared bishop and defending c4.
+
+Theory table
+
+References

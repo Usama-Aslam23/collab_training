@@ -1,0 +1,18 @@
+The white center is now very strong. Black has two main options to counter it.
+- attacks the d4 pawn. This pawn cannot be pushed as the e pawn would be left en prise.
+- is far riskier. After 7. d5, Black can be strangled. This game is going to be very tactical.
+
+ is also possible & keeps the option of ...c5 before ...Nc6, but it tends to transpose into 6...Nc6.
+
+Theory table
+
+.
+
+'1.e4 Nf6 2.e5 Nd5 3.d4 d6 4. c4 Nb6 5. f4 dxe5 6. fxe5'
+
+6
+... Nc6 | =
+... c5 | =
+... Bf5 | =
+
+References

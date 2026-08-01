@@ -1,0 +1,23 @@
+Scotch Gambit Accepted
+
+8…Qa5
+
+8…Qa5 moves the queen to safety. Now White can capture the knight on e4, while Black often soon castles queenside. However, Black remains up a pawn for the moment.
+
+Nxe4 is the more common capture.
+
+Theory table
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4.d4 exd4 5. O-O Nxe4 6. Re1 d5 7. Bxd5 Qxd5 8. Nc3 Qa5
+{| cellpadding="4" cellspacing="0" border="0"
+!
+!9
+!10
+-
+! align="right" |Main Line
+Nxe4
+Be6
+Neg5
+O-O-O
+∞
+}

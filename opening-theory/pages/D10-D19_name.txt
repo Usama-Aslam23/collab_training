@@ -1,0 +1,17 @@
+4. Nc3
+
+White develops his other knight onto the c3 square where it increases the pressure on d5 and also exerts control over the e4 square. Although this knight is sometimes developed onto the d2 square by Nbd2, the c3 square is slightly preferable since it does not block in white's bishop on c1.
+
+This is an important branching point. While all of Black's responses belong to the "Slav" family of openings, the arising positions are generally very different from each other.
+
+' leads to the Semi-Slav defence'. Black keeps their light-squared bishop inside of the pawn chain for the time being, but intends to free it with the pawn breaks c5 or e5.
+
+' is the Slav accepted', or "Pure Slav." Black intends to develop the light-squared bishop while White is busy recapturing the pawn.
+
+' enters the Chebanenko Slav', a more positional approach. This also enables Black to develop the light-squared bishop outside the pawn chain eventually.
+
+' is the Schlechter variation'. Black quickly fianchettos the dark-squared bishop and takes on a more positional approach similar to the Chebanenko Slav. However, this move is not nearly as popular as 4...a6 because if White chooses to transpose into an exchange variation, a6 would have been a more useful move than g6.
+
+Theory table
+
+References

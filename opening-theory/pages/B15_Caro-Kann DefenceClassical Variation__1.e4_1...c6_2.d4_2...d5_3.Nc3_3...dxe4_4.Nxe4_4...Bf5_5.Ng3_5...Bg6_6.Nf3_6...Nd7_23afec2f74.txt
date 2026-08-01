@@ -1,0 +1,19 @@
+Caro-Kann Defence:Classical Variation
+
+White again has a large list of options, some of which transpose to other lines. h4 will probably transpose to the most popular line (h4 is more commonly played on move 6).
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. Nf3 Nd7
+
+7
+h4
+Bd3
+Bc4
+Be2
+c3
+Nh4
+
+References

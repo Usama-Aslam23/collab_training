@@ -1,0 +1,13 @@
+Traxler Counterattack
+
+5. Bxf7+
+
+- The preferred move for most modern masters, preferring to capture the pawn and keep the position comparatively calm. This move is considered the best way to maintain an edge.
+
+Theory table
+
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5. Bxf7+
+
+5 | 6 | 7 | 8 | 9
+Bxf7 Ke7 | Bd5 Rf8 | O-O d6 | +/=
+Bxf7 Kf8 | Bb3 Qe8 | Nc3 d6 | +/=

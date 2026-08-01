@@ -1,0 +1,5 @@
+4...Qh4 · Steinitz variation
+
+The main line is 5. Nc3 Bb4 6. Be2, which gives up the pawn after 6...Qxe4 7. Nb5 Bxc3+ (or 7...Kd8 8.O-O Bxc3 9.Nxc3 Qd4) 8.bxc3 Kd8 9.O-O Nf6, or 6...Bxc3 7. bxc3 Qxe4. White can reply with a powerful attacking idea 8. Nb5, with slight edge. +-
+
+References

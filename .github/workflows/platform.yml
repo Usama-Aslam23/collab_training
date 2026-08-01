@@ -1,0 +1,33 @@
+name: Platform API
+
+on:
+  push:
+    paths:
+      - "platform/**"
+      - ".github/workflows/platform.yml"
+  pull_request:
+    paths:
+      - "platform/**"
+      - ".github/workflows/platform.yml"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: platform
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+          pip install pytest httpx
+      - name: Ruff (if installed)
+        continue-on-error: true
+        run: pip install ruff && ruff check packages services --ignore E501
+      - name: Pytest smoke
+        run: pytest tests/test_api_smoke.py -q

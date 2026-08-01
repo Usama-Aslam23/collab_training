@@ -1,0 +1,21 @@
+Caro-Kann Defence:Korchnoi Variation
+
+Viktor Korchnoi has played 5...exf6 many times (including in a world championship match). 5...exf6 is sounder than 5...gxf6!? of the Bronstein-Larsen Variation and offers Black rapid development.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6
+
+6
+Bc4
+c3
+Nf3
+g3
+Ne2
+Be2
+Bf4
+Be3
+
+References

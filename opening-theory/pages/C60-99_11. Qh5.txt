@@ -1,0 +1,3 @@
+All of Black's moves in this position look terrible! 11...Qf7?? runs into 12.Qb5+. Moving the king out to e7 also loses at least a pawn to 12.Qe5+. The computer recommends 11...Kd8 as the least bad option, although White could then swing the queen over to a5 threatening Nc6+ and so forcing the king straight back to e8, while potentially saving a tempo by not having to move the knight immediately.
+
+So the modern, active way of defending this position as Black is with 11...g6!? It doesn't sacrifice a whole rook, "only" an exchange, because White hasn't got time to capture on h8 and also save the knight.

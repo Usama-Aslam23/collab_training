@@ -1,0 +1,7 @@
+2...d5
+
+Black puts their pawn in the centre. Play can transpose into the Paulsen variation after ' or the Two-knights after '.
+
+'' transposes into the exchange French, but is somewhat inaccurate due to the knight blocking the c3-pawn, which would usually support the d4-pawn.
+
+Theory table

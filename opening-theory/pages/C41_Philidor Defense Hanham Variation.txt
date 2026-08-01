@@ -1,0 +1,30 @@
+4...Ne7??
+
+This move cramps Black's position even further and allows Ng5, when f7 cannot be comfortably defended. One example: d5 Qh5 (g6 Qf3 (Nf5 Bxd5) f5 Ne6 wins the queen) Ng6 Bxd5, and Black won't live very long due to f7.
+
+Theory table
+
+{
++
+!5
+!6
+!7
+!
+-
+Ng5
+d5
+Qh5
+Ng6
+Bxd5
++-
+-
+g6
+Qf3
+f5
+Ne6
++-
+-
+Nf5
+Bxd5
++-
+}

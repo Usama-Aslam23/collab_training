@@ -1,0 +1,75 @@
+1. ...e5
+
+Black plays the most common continuation. They can obtain a slight advantage by playing obvious developing moves, as White has merely wasted time and has allowed Black to get a larger portion of the centre than they would normally obtain.
+
+Theory table
+
+{| cellpadding="4" cellspacing="0" border="0"
+!
+! align="left" |2
+! align="left" |3
+! align="left" |4
+! align="left" |5
+! align="left" |6
+!7
+!
+-
+! align="right"
+a3
+d5
+c4
+c6
+cxd5
+cxd5
+d3
+Nc6
+=+
+-
+! align="right"
+...
+...
+d3
+c5
+e4
+Nf6
+=+
+-
+! align="right"
+...
+...
+e3
+Be6
+d4
+Nc6
+=+
+-
+!
+c4
+Nc6
+d3
+Nf6
+a3
+d5
+cxd5
+Nxd5
+Nf3
+Bd6
+Nbd2
+O-O
+=+
+-
+!
+...
+...
+...
+...
+...
+...
+...
+...
+...
+...
+e4
+Nde7
+=+
+}

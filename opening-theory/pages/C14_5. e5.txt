@@ -1,0 +1,13 @@
+5. e5
+
+White attacks the f6 knight and prevents the e-pawn from being taken. Black's knight has three useful retreating moves:
+
+'' is the main line, putting pressure on White's center and potentially rerouting the knight to b6 or recapturing on c5 later on.
+
+', the Tartakower variation', sees both sides quickly trading both the bishop and the knight.
+
+' is the Vistaneckis variation', intending to recapture the bishop with the knight.
+
+Theory table
+
+References

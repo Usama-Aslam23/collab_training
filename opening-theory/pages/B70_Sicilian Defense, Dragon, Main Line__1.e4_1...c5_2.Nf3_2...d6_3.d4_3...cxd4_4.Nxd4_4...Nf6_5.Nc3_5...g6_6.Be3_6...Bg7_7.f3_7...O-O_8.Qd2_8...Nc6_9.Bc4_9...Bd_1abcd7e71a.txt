@@ -1,0 +1,30 @@
+Sicilian Defense, Dragon, Main Line
+
+White castles queenside. Black should aim at White's king with Rc8 or Qa5 next, but other moves such as Ne5 are possible. Both sides often use their pawns on a6 and b6 (Black) or g2 and h2 (White) to open lines on the side they are attacking.
+
+Theory Table
+
+{| class="wikitable"
++
+10
+11
+12
+-
+Old Line
+...
+Rc8
+Bb3
+Ne5
+h4
+h5
+∞
+-
+10...Qa5
+...
+Qa5
+Bb3
+Rfc8
+h4
+Ne5
+∞
+}

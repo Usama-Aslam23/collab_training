@@ -1,0 +1,12 @@
+Caro-Kann Defence:Burris Gambit
+
+Accepting the gambit seems particularly risky for black, where White gets very good development and an open game.
+
+5
+Burris Gambit Accepted | Qxd4 | +/=
+Burris Gambit Declined | Bg6 | =
+Burris Gambit Declined | e6 | =
+Burris Gambit Declined | Bxe4 | =
+Burris Gambit Declined | Nd7 | =
+
+References

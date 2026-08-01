@@ -1,0 +1,16 @@
+Queen's Pawn Game
+
+2...e6
+
+Theory table
+
+.
+
+- 1.d4 d5 2.e3 e6
+
+3
+Nf3 | to 2.Nf3 e6 3.e3
+c4 | to 2.c4 e6 3.e3
+
+- Nunn's Chess Openings. 1999. John Nunn (Editor), Graham Burgess, John Emms, Joe Gallagher. .
+- Modern Chess Openings: MCO-14. 1999. Nick de Firmian, Walter Korn. .

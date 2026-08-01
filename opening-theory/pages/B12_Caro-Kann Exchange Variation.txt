@@ -1,0 +1,27 @@
+Caro-Kann Defence: Exchange Variation
+
+Main line: 4. Bd3
+
+The main line begins with 4. Bd3 (to prevent ...Bf5 while still developing) 4...Nc6 5. c3 Nf6 6. Bf4 Bg4 7. Qb3. This line is considered to offer White a slightly better game and was tried by Bobby Fischer. The pawn structure resembles a Carlsbad structure with reversed colours, so some of the strategic ideas are analogous to the Queen's Gambit Declined, Exchange Variation (1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5).
+
+Panov-Botvinnik Attack
+
+This almost always leads to the Panov-Botvinnik Attack after c4, unless White plays 4. Bd3. Note that 4. Nc3?! would be a poor move due to the fact that the knight doesn't do much. e4 is poison, while e6 will turn d5 into a rock. Therefore, c4 followed by Nc3 is far better since then, there would be pressure on d5.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.exd5 cxd5
+
+4 | 5 | 6 | 7
+Panov-Botvinnik Attack | c4 -
+Main line | Bd3 Nc6 | c3 Nf6 | Bf4 Bg4 | Qb3 - | +/=
+Nf3 -
+c3 -
+Nc3 -
+Bf4 -
+Bb5+ -
+Be2 -
+h3 -
+Qf3 -

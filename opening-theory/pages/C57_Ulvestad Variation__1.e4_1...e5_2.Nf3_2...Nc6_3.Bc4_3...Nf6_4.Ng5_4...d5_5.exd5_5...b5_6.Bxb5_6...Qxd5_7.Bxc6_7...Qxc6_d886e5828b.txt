@@ -1,0 +1,14 @@
+Ulvestad Variation
+
+7 ... Qxc6. Taking the bishop and the attack on g2 remains.
+
+Theory Table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 b5 6.Bxb5 Qxd5 7 Bxc6
+
+7 | 8 | 9 | 10 | 11 | 12
+Bxc6 Qxc6 | O-O Bb7 | Qf3 e4 | Qb3 Bc5
+... ... | Qf3 e4 | Qb3 Bc5 | Qxf7 Kd8 | O-O Rf8 | Qxg7 -
+
+References

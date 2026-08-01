@@ -1,0 +1,5 @@
+3...Qe7
+
+Black tries to do the best in the position. Black develops the queen and attacks the knight, but it also blocks in the dark squared bishop. For this reason, after the white knight moves, black's move might be something like 4...g6.
+
+1. e4 e5 2. Nf3 c5? 3. Nxe5! Qe7

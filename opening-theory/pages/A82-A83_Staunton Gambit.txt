@@ -1,0 +1,15 @@
+Staunton Gambit
+
+2. e4
+
+The type of approach one might expect to be successful against the Dutch in view of the weak h5-e8 diagonal. Practice has shown that Black has adequate resources; it is difficult for white to show much after a skirmish to recover the pawn sacrifice.
+
+Theory table
+
+1. d4 f5 2. e4
+
+2 | 3 | 4 | 5 | 6 | 7
+e4 fxe4 | Nc3 Nf6 | Bg5 c6 | f3 d5 | fxe4 dxe4 | Bc4 Bg4 | =
+... ... | ... ... | ... Nc6 | d5 Ne5 | Qd4 Nf7 | Bxf6 exf6 | =
+Kingston Defence by transposition | ... e6 | exf5 exf5 | Bd3 Nc6 | Nf3 | +=
+Balogh Defence by transposition | ... d6 | Nc3 Nf6 | Bd3 fxe4 | Nxe4 Nxe4 | +=

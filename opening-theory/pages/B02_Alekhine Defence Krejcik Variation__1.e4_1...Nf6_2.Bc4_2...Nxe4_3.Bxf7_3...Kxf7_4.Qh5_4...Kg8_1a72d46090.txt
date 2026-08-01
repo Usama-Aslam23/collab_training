@@ -1,0 +1,14 @@
+Alekhine Defence:Krejcik Variation
+
+Black declines to move a pawn, protecting their already fragile kingside pawn structure. This move also prepares for castling by hand.
+
+Theory table
+
+.
+
+'1.e4 Nf6 2.Bc4 Nxe4 3.Bxf7+ Kxf7 4.Qh5+ Kg8'
+
+5
+Qd5+ - | =
+
+References

@@ -1,0 +1,17 @@
+Anti-Meran Variation
+
+6...Bd6
+
+Black develops his dark-squared bishop, and may castle next.
+
+Theory table
+
+.
+
+1. d4 d5 2. c4 e6 3. Nf3 Nf6 4. Nc3 c6 5. e3 Nbd7 6. Qc2 Bd6
+
+7
+Karpov Variation | Bd3
+Shirov–Shabalov Gambit | g4
+
+References

@@ -1,0 +1,16 @@
+Vienna Gambit
+
+Black should not play  because after 4. e5, the black knight has no free square but its home square. The correct move here is .
+
+Theory table
+
+.
+
+1. e4 e5 2. Nc3 Nf6 3. f4
+
+3
+... d5 | =
+... d6
+... exf4 | +/-
+
+References

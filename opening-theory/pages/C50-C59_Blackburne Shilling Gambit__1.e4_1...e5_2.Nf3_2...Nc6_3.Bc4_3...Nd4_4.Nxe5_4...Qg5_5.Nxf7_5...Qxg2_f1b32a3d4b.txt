@@ -1,0 +1,30 @@
+5...Qxg2!
+
+Qxg2 is the accurate followup and the dream of Blackburne Shilling Gambit players. White has to give away a major piece to stop checkmate.
+
+Theory table
+
+{| class="wikitable"
++
+!6
+!7
+!
+-
+Rf1
+Qxe4+
+Qe2
+Nxe2
+-/+
+-
+...
+...
+Be2??
+Nf3#
+0-1
+-
+Ng5
+Qxh1+
+Bf1
+Be7
+-/+
+}

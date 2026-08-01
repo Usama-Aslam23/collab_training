@@ -1,0 +1,17 @@
+Mengarini Variation
+
+This opening is an interesting variation of the Wing Gambit. The idea is to prepare b4 with a3. The main continuation is  although many moves are possible.
+
+Theory table
+
+.
+
+1.e4 c5 2.a3
+
+2
+... Nc6 | =
+... d5 | =
+... e6 | =
+... g6 | =
+... d6 | =
+... e5 | +/=

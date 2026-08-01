@@ -1,0 +1,21 @@
+4...dxc4 · Slav accepted
+
+Black finally takes the sacrificial pawn with dxc4. Despite being known as the "Pure Slav," this move has about half the popularity of 4...e6, the Semi-Slav.  The idea of this move is to threaten a pawn advance onto White's queenside. White can choose to either allow the queenside expansion and gambit the c-pawn, or they can prevent it and give Black time to develop the light-squared bishop.
+
+Preventing 5...b5
+
+White can prevent Black's pawn advance by playing ', known as the Alapin variation'. This move directly stops 5...b5 but gives Black valuable tempi while White is trying to regain the pawn. Nonetheless, this is White's most promising option and thus considered to be the main line, with many branches to follow.
+
+Gambitting the pawn
+
+Instead of spending valuable tempi to regain the pawn, White can opt to gambit the pawn in exchange for a development advantage. This can be done in multiple ways.
+
+', the Slav gambit' (also known as the Geller gambit) is the most popular way to achieve this. White takes over the center while Black expands on the queenside. While the main line of this variation has been studied by many players and is even considered to be good for Black, there is still some venom in more unexplored continuations.
+
+' is less ambitious than 5. e4, but keeps White's center more stable. Known as the Alekhine variation', White tries to provoke Black to over-extend their queenside pawns and chip them away later.
+
+Some rarer moves include ', prioritizing development over central expansion, and ', going for g3, Bg2 and generating tension on the a8-h1 diagonal.
+
+Theory table
+
+References

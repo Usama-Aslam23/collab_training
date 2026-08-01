@@ -1,0 +1,9 @@
+5. e4 · Slav gambit
+
+White occupies the center with his pawns. In doing so, Black gets the chance to hold onto the c4-pawn with the move b5, expanding on the queenside.
+
+The main line continues 6. e5 Nd5 7. a4 e6 8. axb5 Nxc3 9. bxc3 cxb5 after which Black has to ward off White's attack on the kingside. In practice, Black scores well in this line. This is also backed by computer evaluations, which tend to prefer Black.
+
+A better try for White is to play 6. Be2, where White tries to castle quickly and chip away at Black's queenside pawns with moves like b3.
+
+Theory table

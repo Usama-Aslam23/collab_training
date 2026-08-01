@@ -1,0 +1,14 @@
+Caro-Kann Defence:Classical Variation
+
+The white knight on e5 is usually seen as too powerful, and black normally chooses Nd7 to prevent this.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4 h6 7. Nf3
+
+7
+... Nd7
+... Nf6
+... e6

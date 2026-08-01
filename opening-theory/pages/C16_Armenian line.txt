@@ -1,0 +1,20 @@
+6...cxd4 · Armenian line
+
+By taking on d4, both White's knight and Black's bishop are now hanging. White has two popular responses in this position.
+
+7. Nb5 threatens the d4-pawn and eyes c7. It can potentially move to d6, where it can't be pushed away by pawns. With the bishop still hanging, Black should retreat it. 7...Bb6 protects the d4-pawn, but not d6, where White will be able to put an uncontested knight. Therefore 7...Bc7 is more preferable, gaining a tempo on White's e5-pawn. After 8. f4, protecting the pawn, both sides should do fine with basic developing moves. White does generally exchange the knight for the dark-squared bishop when threatened (after 8...Bd7 9. Nxc7+ for example).
+
+7. Qg4 is more aggressive. White leaves their knight hanging for now, and focuses on attacking Black's kingside, where the bishop is no longer defending. Black can't take the knight, since after 7...dxc3?? 8. Qxg7 Bc7 9. Qxh8  White is up a rook and Black's king is in danger.
+
+Instead, Black can respond with either 7...Ne7, playing in a style similar to the poisoned pawn variation, or with 7...Kf8. After 7...Ne7 8. bxa5 dxc3 9. Qxg7 Rg8 10. Qxh7 Nbc6 Black is in a lot of trouble. Black may try to castle queenside, but White has the looming threat of a6, after which Black will have a severely weakened queenside no matter their response.
+
+If 7...Kf8 8. Nb5!? Bb6 and White's knight is placed beautifully on Black's queenside. No matter which way you slice it, the position looks very daunting for Black.
+
+Note that 7. bxa5? isn't great. after 7...dxc3 8. Qg4 Kf8 Black isn't under much pressure at all. If the bishop and the knight had still been there, it would have been much more dangerous for Black.
+
+History
+
+This variation gets its name from being used by the Armenian grandmasters Rafael Vaganian and Smbat Lputian.
+It has, however, been employed quite frequently before attaining this name, becoming popular in the 1950s. It had been deployed most notably in the world championship match between Vasily Smyslov and Mikhail Botvinnik.
+
+Theory table

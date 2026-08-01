@@ -1,0 +1,15 @@
+Falkbeer Countergambit
+
+3.Nf3
+
+Theory table
+
+.
+
+1. e4 e5 2.f4 d5 3.Nf3
+
+3
+King's Gambit Accepted, Abbazia Defense | ... exf4 | exd5 | to 2...exf4 3.Nf3 d5
+... dxe4
+
+References

@@ -1,0 +1,16 @@
+English Opening, Anglo-Indian Defense, King's Indian Formation
+
+2...g6
+
+Theory table
+
+.
+
+1.Nf3 Nf6 2.c4 g6
+
+2
+King's Indian Defense | d4 Bg7 | to 1.d4 Nf6 2.c4 g6 3.Nf3
+King's Indian | Nc3 Bg7
+English | g3 Bg7
+
+References

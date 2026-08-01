@@ -1,0 +1,12 @@
+Sicilian - Taimanov
+
+Theory table
+
+1.e4 c5 2.Nf3 e6 3.d4 cxd4 4.Nxd4 Nc6 5.Nc3
+
+5 | 6 | 7
+Bastrikov variation | ... Qc7 | Be3 a6 | Qd2 Nf6 | =
+Sicilian Four Knights | ... Nf6 | Ndb5 d6 | Bf4 e5 | =
+... a6 | Nxc6 bxc6 | Bd3 d5 | =
+
+References

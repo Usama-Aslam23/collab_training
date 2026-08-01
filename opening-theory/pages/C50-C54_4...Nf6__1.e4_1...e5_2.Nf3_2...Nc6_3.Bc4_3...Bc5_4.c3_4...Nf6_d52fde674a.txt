@@ -1,0 +1,15 @@
+Giuoco Piano
+
+4... Nf6
+
+The most common reply. It attacks the pawn on e4, develops the knight, and allows black to castle later on.
+
+Theory table
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6
+
+5 | 6 | 7 | 8
+Center Attack | d4 exd4 | cxd4 Bb4+ | Bd2 Nxe4 | Bxb4 Nxb4 | =
+Giuoco Pianissimo | d3 d6 | O-O O-O | h3 h6 | Re1 Be6 | =
+Bird's Attack | b4 Bb6 | d3 d6 | a4 a5 | b5 Ne7 | =
+Albin Gambit | O-O Nxe4 | d4 Nf6 | d4 Nf6 | d4 Nf6 | =

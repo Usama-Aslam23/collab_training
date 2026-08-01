@@ -1,0 +1,14 @@
+7. Nxe5
+
+One sane move here: dxe5
+
+Theory table
+
+{
++Theory
+Nxe56...
+dxe5
+Qh5!
+g6
+Qxe5
+}

@@ -1,0 +1,20 @@
+Accelerated Panov Attack
+
+3.  exd5
+
+Theory Table
+
+.
+
+1.e4 c6 2.c4 d5
+{| border="0" cellspacing="0" cellpadding="4"
+                !
+                ! align="left" |3
+                ! align="left" |4
+        |-
+                ! align="right" |Accelerated Panov Attack
+                |exd5cxd5
+        |-
+                ! align="right" |Pseudo-Scandinavian
+                |exd5Qxd5??
+        |}

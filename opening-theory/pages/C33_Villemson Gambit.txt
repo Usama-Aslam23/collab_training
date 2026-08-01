@@ -1,0 +1,17 @@
+Villemson Gambit
+
+3. d4
+
+Just like the Queen’s gambit, this move reveals an attack on the f4 pawn. However, the Villemson Gambit can cause black to wreak havoc with Qh4+. White is forced to play Ke2 because if white plays g3?? black can respond fxg3 and the h2 pawn is pinned.
+
+Theory table
+
+.
+
+1.e4 e5 2.f4 exf4 3. d4
+
+3 | 4
+Villemson Gambit | ... Qh4+ | Ke2 …
+… Qh4+ | g3?? …
+
+External links

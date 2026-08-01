@@ -1,0 +1,6 @@
+1...e6
+
+This move takes advantage of White's exposed f4-pawn.
+Also, if White blunders with 2. g4??, Black may apply Fool's mate with 2...Qh4#.
+
+The most common move in this position is .

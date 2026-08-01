@@ -1,0 +1,19 @@
+Caro-Kann Exchange Variation
+
+This move develops the knight and threatens to develop the light-squared bishop to g4, attacking the queen. White usually continues with 6. Bf4, allowing 6...Bg4, where white plays 7. Qb3, putting pressure on black's b- and d-pawns. White may also play 6. h3, still not allowing the prefered development of the c8-bishop.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.exd5 cxd5 4. Bd3 Nc6 5.c3 Nf6
+
+6
+Bf4
+h3
+Nf3
+Bg5
+Ne2
+Nd2
+Qe2
+f4

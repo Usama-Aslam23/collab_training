@@ -1,0 +1,5 @@
+__NOTOC__
+
+White makes the good decision to capture an important center pawn. But White must still be careful as black may catch them off guard and turn the tables.
+
+1.e4 e5 2.Nf3 c6 3.Nxe5

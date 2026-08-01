@@ -1,0 +1,15 @@
+6. Nf7! - Caro-Kann Defence, Endgame Offer
+
+Black's best move now is to lose their queen for a bishop and knight with 6...Qxd3 7. Qxd3 Kxf7 and White will be up 3 points in material. If Black captures White's knight with 6...Kxf7, White has a forced mate in 6 moves beginning with 7. Qh5+. In any other case, White will win Black's rook and have both bishops and queen lined up on the diagonals to potentially checkmate (such as 6...Qb6 7. Nxh8 Nf6 8. Bg6#).
+
+Theory table
+
+.
+- 1.e4 c6 2.d3 d5 3. Nf3 dxe4 4. Ng5 dxe3 5. Bxe3 h6 6. Nf7
+
+.. d5
+.. e5
+.. g6
+.. d6
+
+References

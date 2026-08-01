@@ -1,0 +1,12 @@
+Barnes Opening/Horn Attack
+
+2. c3?!
+
+This move blocks the Queen's Knight from going to c3.
+It does control d4, but will have to contest with the e pawn.
+
+2. c3
+1 | 2
+f3 e5 | c3 d5
+
+This move is unusual and is not seen frequently.

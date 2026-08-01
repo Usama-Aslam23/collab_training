@@ -1,0 +1,5 @@
+10...Nfd7
+
+This move defends the pinned knight. White no longer has any moves to increase the pressure on the e5 knight, so play usually continues by developing the light-squared bishop with 11. Bg2.
+
+Theory table

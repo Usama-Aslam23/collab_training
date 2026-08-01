@@ -1,0 +1,14 @@
+Traxler Counterattack
+
+7... dxc6. Taking with the queens pawn continues in Black's effort to maintain an active position, now the Black Queen is free to move on the d-file especially to the square d4 if required.
+
+Theory table
+
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5. Bxf7+ Ke7 6. Bd5 Rf8 7. Bxc6 dxc6
+
+8 | 9 | 10 | 11
+1 | d3 Ng4 | Nh3 Nxf2 | Bg5+ Kd7 | Qe2 Qe8 | =/+
+2 | Qe2 Ng4 | f3 Nf6 | =
+3 | Nf3 -
+
+References

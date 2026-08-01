@@ -1,0 +1,7 @@
+Alekhine Defense: Krejcik Variation
+
+4...Kf6?!
+
+This odd move tries to avoid the knight fork, however white can still win the knight back with 5. Qf3+!, while black's king is in the center and exposed to big danger.
+
+1.e4 Nf6 2. Bc4 Nxe4 3. Bxf7+ Kxf7 4. Qh5+ Kf6?!

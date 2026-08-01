@@ -1,0 +1,5 @@
+7. Nxh8
+
+At the moment, White has a deceivingly uncoordinated attack on the Black king, but things can go very wrong very fast if Black allows moves like Bf7+ or Qh5+, preventing the Black king from ever castling to safety. For this reason, Black cannot afford a tempo moving their f2 bishop away or capturing with Nxe4. Instead, their best move is to cut off White's bishop with the move 7...d5.
+
+This is not simply a free pawn, and leads to interesting offensive opportunities for Black.

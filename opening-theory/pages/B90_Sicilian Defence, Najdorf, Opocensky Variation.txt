@@ -1,0 +1,17 @@
+Sicilian Defence, Najdorf, Opocensky Variation
+
+Moves: 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2
+
+6. Be2 is not played as often in response to black pushing 5. ...a6 as is  or , but it is a solid move. White's bishop at e2 can keep an eye on g4 while allowing for a king side castle.
+
+Theory table
+
+.
+
+1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6 6. Be2
+
+7 | 8 | 9
+... e5 | Nb3 Be7 | O-O O-O | ∞
+... e6 | O-O Be7 | f4 O-O | ∞
+
+References

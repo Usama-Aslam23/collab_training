@@ -1,0 +1,14 @@
+Scandinavian Defense: Blackburne Gambit
+
+Black  plays this gambit to gain a developmental advantage with Nxc6. Black can also go for the dubious Kloosterboer Gambit with 3...e5 after the accepted variation with 3.dxc6.
+
+Theory table
+
+.
+
+1. e4 d5 2. exd5 c6
+
+3
+dxc6 Nxc6 | +=
+
+References

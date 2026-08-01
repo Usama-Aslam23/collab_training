@@ -1,0 +1,9 @@
+10. e4
+
+White takes up the full center. If Black simply plays '' we are once again following the main line.
+
+One thing that sets this position apart from 8...O-O 9. Qe2 9...Bg6 is that White was actually able to play e4. Black can take the pawn but it is not free. 10...Bxc3 removes an important defender of e4. After 11. bxc3 Nxe4 12. Ba3! Black is up a pawn, but White has prevented them from castling king-side. Black will have to castle queen-side, where White has the open b-file and the far-advanced a-pawn.
+
+If Black gets greedy and tries to win more pawns with 12...Nxc3? White is quick to get the upper hand after 13. Qb2!, forking the knight and the pawn on b7.
+
+Theory table

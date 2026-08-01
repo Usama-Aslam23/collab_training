@@ -1,0 +1,15 @@
+Classical Defence/Steinitz Variation
+
+Black retreats their Knight to d7, and now it is up to white to decide how to continue. White's most common response by far is 5. f4, gaining a significant space advantage whilst opening the e1-h4 diagonal to White's King. Black then typically responds with 5...c5, striking back in the center against White's strong pawn front.
+
+Other uncommon moves here by white include Nf3, Nce2 and Be3.
+
+Theory table
+
+.
+
+1. e4 e6 2. d4 d5 3. Nc3 Nf6 4. e5 Nfd7
+5
+Main Line | f4 c5 | =
+
+References

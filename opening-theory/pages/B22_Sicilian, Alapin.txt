@@ -1,0 +1,30 @@
+Sicilian, Alapin
+
+This move continues development for Black. It puts pressure on the e pawn, and aims to protect the d5 square. This variation is marginally preferred to the 2...d5 response, and is statistically a better win-rate for Black (as per ChessBase.com).
+
+White’s Responses
+
+3.e5 immediately pressures the Black knight, and is by far the most popular response. It also continues White’s assault on the centre, and aims to reinforce with d4.
+
+3.d3 and 3.d4 are playable, but more passive. d3 aims to protect the e pawn, while d4 simply continues with White’s original plan of controlling the d4 square - the goal of the Alapin opening.
+
+Theory table
+
+.
+
+- 1.e4 c5 2.c3 Nf6
+
+{| border="0" cellspacing="0" cellpadding="4"
+-
+!
+! align="left" | 3
+-
+! align="right" | Sicilian, Alapin
+e5Nd5 |
+-
+! align="right"
+d3Nc6 |
+}
+
+- Nunn's Chess Openings. 1999. John Nunn (Editor), Graham Burgess, John Emms, Joe Gallagher. .
+- Modern Chess Openings: MCO-14. 1999. Nick de Firmian, Walter Korn. .

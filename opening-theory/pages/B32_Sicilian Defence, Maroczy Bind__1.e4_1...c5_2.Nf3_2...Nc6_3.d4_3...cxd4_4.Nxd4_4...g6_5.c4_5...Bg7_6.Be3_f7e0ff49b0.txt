@@ -1,0 +1,7 @@
+Sicilian Defence, Maroczy Bind
+
+Moves:1.e4 c5 2.Nf3 Nc6 3.d4 cxd4 4.Nxd4 g6 5.c4 Bg7 6.Be3
+::
+6...Db6
+
+References

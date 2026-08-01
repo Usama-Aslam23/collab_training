@@ -1,0 +1,1 @@
+Black pushes the pawn to kick out the knight. The Knight should now be rerouted to a better square via Nh3-f4.

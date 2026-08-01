@@ -1,0 +1,16 @@
+4...a6 · Kan Sicilian
+
+The Kan is a highly dynamic opening. Black intends to put their pawns on light squares and control the dark squares with their pieces. For now they take a "wait-and-see" approach, developing only after White has committed their pieces.
+
+:
+:
+- Sicilian, Kan, Maroczy bind (Reti variation)
+
+Theory table
+
+1.e4 c5 2.Nf3 e6 3.d4 cxd4 4.Nxd4 a6
+
+5 | 6 | 7
+Bd3 Nf6 | O-O Qc7 | Qe2 d6 | +=
+Nc3 Qc7 | Bd3 Nf6 | O-O Nc6 | =
+c4 Nf6 | Nc3 Bb4 | Qd3 Qc7 | =

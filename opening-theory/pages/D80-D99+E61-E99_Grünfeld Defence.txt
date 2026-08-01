@@ -1,0 +1,24 @@
+3...d5 · Grünfeld Defence
+
+This is the classic, and most common, starting position of the Grünfeld Defence, although d5 can be delayed if White has delayed e4 which typically happens if Nf3 is played at some stage. Most notably, the famous Game of the Century by Bobby Fischer originated from the Grünfeld Defence.
+
+The Grünfeld Defence often becomes incredibly sharp and tactical due to Black quickly striking at White's vulnerable center. Unlike the King's Indian Defence, where Black immediately fianchettoes the king bishop, here Black immediately plays 3...d5 to stop e4 (at least temporarily) and challenge White's occupation of the center. White has a range of choices, the main one is to exchange the pawns on d5 and follow up with e4 in order to displace Black's pieces.
+
+During the 1920s, European chess was in revolution, with the entry of the Nimzo-Indian Defence into mainstream opening theory. The masters of the day termed this the "Modern style". Then, in 1922, a well-known master named Ernst Grünfeld came up with a new system that started bashing the great masters of the day, including Kostic, Sämisch, Colle, and Alekhine (who famously threw his king across the room in frustration after losing to it). This came to be known as the new "hypermodern" style, and Grünfeld, true to hypermodern tastes, showed in pure form how the previously accepted classical dogma could be wrong, and that a pawn center could be an object of attack as well as a boon.
+
+The main battleground of philosophies is the Exchange Variation, 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3. White's pawn center gains space, but Black has excellent play along the long, dark diagonal from a1 to h8, and can eventually target d4 with moves like ...Bg7, ...Rd8, ...c5, ...Nc6, and occasionally ...Qa5. Eventually he may also bring a bishop to fianchetto on the other diagonal, targeting e4.
+
+The more classical moves are ', , and , which are more conservative ways to fight Black's system. The pawn center still remains, but Black's counterplay is still adequate. The most positional move is '.
+
+Theory table
+
+1. d4 Nf6 2. c4 g6 3.Nc3 d5
+
+4 | 5 | 6 | 7 | 8
+Exchange Variation | cxd5 Nxd5 | e4 Nxc3 | bxc3 Bg7 | Bc4 O-O | Ne2 Nc6 | +/=
+Nadanian Variation | cxd5 Nxd5 | Na4 Bg7 | e4 Nb6 | Be3 O-O | Nf3 Bg4 | =
+Brinckmann Attack | Bf4 Bg7 | e3 c5 | dxc5 Qa5 | Rc1 Ne4 | cxd5 Nxc3 | +/=
+Russian System | Nf3 Bg7 | Qb3 dxc4 | Qxc4 O-O | e4 Nc6 | Be2 Bg4 | =
+Stockholm Variation | Bg5 Ne4 | Bh4 Nxc3 | bxc3 dxc4 | e3 Be6 | Qb1 b6 | =
+Lutikov Variation | f3 Bg7 | e4 dxe4 | fxe4 c5 | e5 Nh5 | +/=
+Schlechter Variation, Makogonov Variation | e3 Bg7 | =/=

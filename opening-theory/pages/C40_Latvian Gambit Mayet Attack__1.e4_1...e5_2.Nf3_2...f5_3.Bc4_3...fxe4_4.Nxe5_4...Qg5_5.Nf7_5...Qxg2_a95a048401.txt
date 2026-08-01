@@ -1,0 +1,3 @@
+Latvian Gambit: Mayet Attack
+
+Black turns the tables on White by taking the pawn on g2 and attacking the rook on h1. White will definitely want to save the rook, so 6. Rf1 is the only move (6. Ke2?? Qf3+! forces the White king back to the first rank where the queen on d1 no longer see the rook).

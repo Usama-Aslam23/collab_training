@@ -1,0 +1,20 @@
+Blackmar-Diemer Gambit (BDG): Zeller Defense
+
+3. Bf5
+
+Bf5 defends the pawn on e4 and develops the queenside bishop, with intentions of keeping the pawn as it is a thorn to White who can't play Nf3 or Bd3, otherwise the knight/bishop will be taken by the pawn.
+
+Responses
+
+White usually responds with 3. f3?!, which attacks the e4 pawn albeit blocking the development of the knight to f3, which can be rectified after exd3. A rare option that is preferred by computers is g4, kicking the bishop away with the intention of creating a pawn storm with h4 and h5, forcing Black to play defensively.
+
+Other than that, other options can block pieces from developing, get kicked away by pawns, or just do nothing.
+
+Theory Table
+
+- d4 d5 2. e4 dxe4 3. Nc3 Bf5
+4 | 5 | 6 | 7 | 8
+Queen Attack | f3 exf3 | Qxf3 Bc8?! | Be3 Nf6 | O-O-O e6 | d5 Nxd5 | =
+Pawn Storm | g4 Bg6 | h4 h6 | h5 Bh7 | Bg2 Nf6 | g5 hxg5 | ⩱
+
+References

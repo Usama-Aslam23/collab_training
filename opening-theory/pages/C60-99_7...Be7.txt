@@ -1,0 +1,3 @@
+White accepts the gambit with 8. Bxc6, planning to capture on e5 once the guard is removed.
+
+Castling kingside is still sub-optimal due to the ...Nd4 option (compare the position after 6...Qxf6).

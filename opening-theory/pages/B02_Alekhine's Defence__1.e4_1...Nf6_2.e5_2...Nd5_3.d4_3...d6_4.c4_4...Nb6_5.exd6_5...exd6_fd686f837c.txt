@@ -1,0 +1,30 @@
+Alekhine's Defence
+
+Theory table
+
+.
+
+1.e4 Nf6 2.e5 Nd5 3.d4 d6 4. c4 Nb6 5.exd6 exd6'
+
+{| border="0" cellspacing="0" cellpadding="4"
+-
+!
+! align="left" | 6
+-
+! align="right"
+Nf3
+-
+=
+-
+! align="right"
+Nc3
+-
+=
+-
+! align="right"
+Bf4
+-
+=
+}
+
+References

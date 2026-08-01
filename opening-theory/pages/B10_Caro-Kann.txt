@@ -1,0 +1,13 @@
+Accelerated Panov Attack
+
+2...d5
+
+Theory Table
+
+.
+
+1.e4 c6 2.c4 d5
+
+3 | 4
+Caro-Kann | exd5 cxd5
+Caro-Kann | cxd5 cxd5

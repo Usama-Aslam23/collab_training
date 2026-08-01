@@ -1,0 +1,5 @@
+Nakhmanson Gambit, Kf6 Defence, Rook  Attack
+
+11...d5
+
+Black  is threatening to unpin the knight with ...Qd7 or ...Qd6. White's hopes of  capturing the knight rest on immediately driving off one of its three  defenders, while keeping three attackers on it (so, not blocking the rook  with Ne5+). The only move that accomplishes this is 12.  Qf4+, intending Qh4.

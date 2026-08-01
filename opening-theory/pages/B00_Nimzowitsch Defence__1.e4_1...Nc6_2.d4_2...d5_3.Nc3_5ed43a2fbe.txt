@@ -1,0 +1,19 @@
+Nimzowitsch Defence
+
+Black now faces a strong gambit that if accepted allows white to gain time by attacking the queen's knight.  There are several options for black:
+- accepts the gambit.  White should play d5 to attack the knight.
+- transposes into an inferior variation of the French Defence with the knight blocking the c-pawn.
+- an interesting way to decline the gambit as it ignores the attack on d5.
+
+Theory table
+
+.
+
+'1. e4 Nc6 2. d4 d5 3. Nc3'
+
+3
+dxe4 ... | =
+e6 ... | =
+a6 ... | ∞
+
+References

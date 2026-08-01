@@ -1,0 +1,9 @@
+6...dxe5
+
+Black takes the hanging knight.
+
+The main move here is 7. dxe5, keeping queens on the board.
+
+7. Qxe5 is an alternative, going into an equal endgame (Black can recover the pawn without difficulty).
+
+Theory table

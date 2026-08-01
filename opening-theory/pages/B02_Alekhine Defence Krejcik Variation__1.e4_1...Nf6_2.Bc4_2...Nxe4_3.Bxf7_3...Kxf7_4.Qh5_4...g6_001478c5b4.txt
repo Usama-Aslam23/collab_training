@@ -1,0 +1,14 @@
+Alekhine Defence:Krejcik Variation
+
+Black moves a pawn to block the Queen, affecting their pawn structure. Now the Knight can be regained with Qd5+.
+
+Theory table
+
+.
+
+'1.e4 Nf6 2.Bc4 Nxe4 3.Bxf7+ Kxf7 4.Qh5+ g6'
+
+5
+Qd5+ - | =
+
+References

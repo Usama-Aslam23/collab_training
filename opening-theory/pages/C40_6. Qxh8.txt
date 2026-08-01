@@ -1,0 +1,5 @@
+6. Qxh8
+
+This is the only move that wins in this position. Up a rook, white has a very high chance of winning the game.
+
+1.e4 e5 2.Nf3 c5? 3.Nxe5! f6? 4.Qh5+! g6 5.Nxg6!! hxg6 6.Qxh8

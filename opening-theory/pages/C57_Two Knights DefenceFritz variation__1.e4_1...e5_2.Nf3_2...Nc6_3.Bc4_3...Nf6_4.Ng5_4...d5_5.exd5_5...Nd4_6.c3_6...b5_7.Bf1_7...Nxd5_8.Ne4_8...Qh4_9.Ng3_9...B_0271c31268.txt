@@ -1,0 +1,13 @@
+Two Knights Defence:Fritz variation
+
+9 ... Bg4  Attacking the White Queen. A slightly startling move as after 10. f3 Black has two piece hanging.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 b5 6.Bf1! Nd4 7.c3 Nxd5 8.Ne4 Qh4 9. Ng3 Bg4
+
+10 | 11 | 12
+f3 e4 | cxd4 Bd6 | Bxb5+ Kd8
+
+References

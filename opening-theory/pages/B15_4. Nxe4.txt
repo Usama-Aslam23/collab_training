@@ -1,0 +1,27 @@
+4. Nxe4
+
+4. Nxe4 is an obvious recapture. This is the traditional treatment of the Caro-Kann and may arise from either the 3. Nc3 or 3. Nd2 variations.
+
+Black has three main alternatives.
+
+4...Bf5 is the classical variation. The bishop ends up controlling the long diagonal first from g6 via the manoeuvre 5. Ng3 Bg6, then from h7 after 6. h4 h6 7. Nf3 Nd7 8. h5 Bh7.
+
+4...Nf6, developing the knight instead, leads to 5. Nxf6+ exf6, the Tartakower variation. This is perfectly playable but Black has to accept doubling their pawns.
+
+4...Nd7 is the Smyslov or Karpov variation. This looks slower, as the knight will have to move again before the light-square bishop can enter the game. If Black ends up trading their knight on f6, they may recapture with another knight rather than double their pawns: 5. Nf3 Ngf6 6. Nxf6 Nxf6. Otherwise, the main move is 5. Ng5.
+
+None of the other alternatives have seen significant use. 4...h6 is known as the Finnish variation.
+
+Theory table
+
+4 | 5 | 6 | 7
+Classical Variation | Nxe4 Bf5 | Ng3 Bg6 | h4 h6 | Nf3 Nd7 | =
+Smyslov/Karpov Variation | ... Nd7 | Bc4 Ngf6 | Ng5 e6 | Qe2 Nb6 | =
+... Nf6 | Nxf6+ gxf6 | c3 Bf5 | Nf3 Nd7 | =
+... e6 | Nf3 Nd7 | c4 Ngf6 | Bg5 Qb6 | =
+... g6 | Nf3 Bg7 | h3 Bf5 | Ng3 Be6 | =
+... h6 | Nf3 Bf5 | Ng3 Bh7 | Bd3 Bxd3 | +=
+... e5 | Nf3 exd4 | Qxd4 Qxd4 | Nxd4 Nd7 | +=
+... Qd5 | Nc3 Qa5 | Nf3 Nf6 | Bc4 Bf5 | +=
+... Qc7 | Bd3 Bf5 | Nf3 Nd7 | 0-0 e6 | +=
+... f6 | Nf3 | +=

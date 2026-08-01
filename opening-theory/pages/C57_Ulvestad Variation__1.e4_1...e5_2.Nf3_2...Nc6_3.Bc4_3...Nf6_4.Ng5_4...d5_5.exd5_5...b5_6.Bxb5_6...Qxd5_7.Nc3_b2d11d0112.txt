@@ -1,0 +1,17 @@
+Ulvestad Variation
+
+7. Nc3
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 b5 6.Bxb5 Qxd5
+
+7 | 8 | 9 | 10
+Nc3 Qxg2 | Qf3 Qxf3 | Nxf3 Bd7 | O-O Bd6 | =
+
+Estimated next move likelihood
+
+Qxg2 100%
+
+References

@@ -1,0 +1,16 @@
+2...d5
+
+2...d5 commonly transposes to the Richter-Veresov Attack after 3. Bg5 or the Jobava London after 3. Bf4.
+
+Theory table
+
+- 1.d4 Nf6 2.Nc3 d5
+
+3 | 4 | 5 | 6 | 7
+Richter-Veresov Attack | Bg5 Nbd7
+Jobava London | Bf4
+Hübsch Gambit | e4 Nxe4
+Queen's Pawn opening, Chigorin Variation | Nf3 a6 | e3 c5 | Bd3 Bg4 | Be2 c4 | Ne5 Bxe2 | Nxe2 e6 | Nf4 Bb4+ | c3 Bd6 | 0-0 Nbd7 | =+
+Nf3 g6 | Bf4 Bg7 | e3 Nh5 | Bg3 Nxg3 | hxg3 Nc6 | Bd3 Bg4 | Qd2 Qd7 | 0-0-0 a6 | Rde1 b5 | =+
+
+References

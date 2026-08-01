@@ -1,0 +1,18 @@
+Sicilian Defence
+
+Black captures White's d-pawn with cxd4 to reduce White's control of the centre, expecting the pawn to be recaptured.
+
+White usually plays 4. Nxd4 so that the knight may subsequently move to b3 to assist in the defence of their king following queenside castling. A knight on d4 also eyes the f5 square and once the king is safe on the queenside can support the advance of a barrage of pawns at Black's castled position.
+
+Also in keeping with the position is the gambit 4. c3, usually transposing into the Morra Gambit. White obtains a lead in development and aims to fully open the c-file to counter Black's influence thereof.
+:
+
+Theory table
+
+.
+
+1.e4 c5 2.Nf3 e6 3.d4 cxd4
+
+4 | 5
+Nxd4 a6 | Bd3 Nf6 | +=
+Qxd4 Nc6 | Qd1 Nf6 | =+

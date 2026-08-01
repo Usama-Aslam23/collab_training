@@ -1,0 +1,20 @@
+Sicilian Defence, Dragon Variation
+
+The most played move in this position is 7. f3, intending to guard the g4 square from an annoying Ng4, when the previously mentioned Bb5+ can be met with Kf8 and black has sufficient compensation for his loss of castling rights. It also propels white's future assault (g4-h4-g5-h5) where the pawn on f3 acts as an anchor against possible future attacks. In addition, this move also guards the e4-pawn for a second time, enabling the c3-knight to move without losing a pawn.
+
+7. Be2 is an interesting sideline - White enters the classical variation but also preserves the option to quickly trade off the dark squared bishop. This sideline is much quieter but has been seen by many players in the past.
+
+7. Qd2 allows Ng4 which was mentioned above, and therefore not a good move.
+
+Finally, 7. Bc4 almost always transposes into the mainline.
+
+Theory table
+
+.
+
+1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 g6 6.Be3 Bg7
+
+7 | 8
+Yugoslav Attack | f3 O-O | Qd2 Nc6 | +=
+Be2 Nc6 | O-O O-O | =
+Qd2 | =

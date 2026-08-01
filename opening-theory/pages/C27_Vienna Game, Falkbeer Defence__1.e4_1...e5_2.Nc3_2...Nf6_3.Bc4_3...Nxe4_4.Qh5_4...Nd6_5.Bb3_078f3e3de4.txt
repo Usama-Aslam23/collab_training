@@ -1,0 +1,21 @@
+Vienna Game, Falkbeer Defence
+
+The position is imbalanced; Black is ahead by a pawn but behind in development. In searching for his next move he may choose two radically different developments: with
+
+- ,
+
+an apparently strength-cementing move, he enters into an extremely tactical opening, the so-called Frankenstein-Dracula variation, leading to a forced exchange sacrifice and a highly sharp position. On the contrary, with
+
+:
+
+he opts for a quiet continuation.
+
+Theory table
+
+.
+
+1. e4 e5 2. Nc3 Nf6 3. Bc4 Nxe4 4. Qh5 Nd6 5. Bb3
+
+5 | 6 | 7 | 8 | 9 | 10
+Frankenstein-Dracula variation | ... Nc6 | Nb5 g6 | Qf3 f5 | Qd5 Qe7 | Nxc7+ Kd8 | Nxa8 b6 | ∞
+... Be7 | Nf3 Nc6 | Nxe5 g6 | =

@@ -1,0 +1,56 @@
+4. Nxe5 - Halloween Gambit Accepted
+
+4...Nxe5
+
+Blacks accepts the gambit and takes the knight, thinking they're good. Previous move may seem like a blunder, but this position gives you 53% on win. On the meanwhile White can launch a good attack by playing d4 and pressuring the center. This move can lead to many variations.
+
+For Black to succeed the most, they have to play in a way that undevelops their pieces at first, which seems very strange, but then as White develops their queen, making sure not to lose defense of the b7 pawn by moving their bishop, and pushing back White's threats possibly a turn in advance. Eventually, Black will gain back space and will be able to develop their pieces again.
+
+Theory Table
+
+1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. Nxe5 Nxe5
+{| class="wikitable" border="0" cellspacing="0" cellpadding="4"
+!
+! align="left" |5
+! align="left" |6
+! align="left" |7
+! align="left" |8
+! align="left" |9
+! align="left" |10
+! align="left" |11
+Evaulation
+-
+! align="right"
+d4
+Nc6
+d5
+Bb4
+dxc6
+Nxe4
+Qd4
+Qe7
+Be3
+Nxc3
+Qxg7
+Nd5+
+c3
+Rf8
+=/+
+-
+! align="right"
+...
+Ng6
+e5
+Ng8
+Bc4
+d5
+Bxd5
+c6
+Bb3
+Bb4
+O-O
+Bxc3
+bxc3
+N8e7
+=+
+}

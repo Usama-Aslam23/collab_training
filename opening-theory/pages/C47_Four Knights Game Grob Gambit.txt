@@ -1,0 +1,8 @@
+Four Knights Game: Grob Gambit
+
+Interesting move. White sacrifices a pawn.
+
+Black's responses
+
+- 4...Nxg4 Black accepts the pawn sacrifice.After 5. Rg1 Nf6 6. d4 exd4 7. Nxd4 White has compensation for the sacrificed pawn.
+- 4...d5 strong move. Black fights for the center.

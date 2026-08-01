@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "chessapp": {
+      "command": "/ABSOLUTE/PATH/chessapp/mcp/.venv/bin/python",
+      "args": ["-m", "chessapp_mcp"],
+      "cwd": "/ABSOLUTE/PATH/chessapp/mcp",
+      "env": {
+        "OPENING_TRAINER_API_URL": "http://127.0.0.1:8000",
+        "CHESSAPP_API_URL": "http://127.0.0.1:8001",
+        "CHESSAPP_USER_ID": "1",
+        "DEFAULT_CLIENT_ID": ""
+      }
+    }
+  }
+}

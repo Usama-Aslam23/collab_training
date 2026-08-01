@@ -1,0 +1,11 @@
+__NOTOC__
+
+1. f3? · Barnes Opening
+
+The Barnes Opening is a rarely-played and passive first move that gives Black a slight advantage. In fact, it is arguably White's worst possible first move. It deprives the white king's knight of the f3 square. It opens the e1–h4 diagonal, exposing the white king. While it controls e4, White could have done that by playing 1. e4 right away.
+
+This move is usually a way for White to taunt Black, especially if White's rating is much higher, by giving Black an immediate edge. Due to this, White often follows with 2.Kf2.
+
+Black's best response to 1. f3? is 1... e5, controlling the center and preparing to take advantage of the weaknesses along the e1–h4 diagonal. Black has an advantage. This opening can also lead to the fool's mate after 2. g4?? Qh4#!.
+
+If Black replies with the slightly inferior 1... d5, play could go into a Dutch Defence with colors reversed after 2. f4. Another possibility for White is to transpose into a Blackmar-Diemer Gambit: 1. f3 d5 2. e4 dxe4 3. Nc3 exf3 4. Nxf3 Nf6.

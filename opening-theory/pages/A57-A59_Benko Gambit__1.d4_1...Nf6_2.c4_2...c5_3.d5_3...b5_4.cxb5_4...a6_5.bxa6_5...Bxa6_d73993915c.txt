@@ -1,0 +1,16 @@
+Benko Gambit
+
+5. ... Bxa6
+
+The most common move. 5... g6 is more flexible. Here in case white continues b3 to oppose the black bishop on g7, black can't capture with the knight on a6 to pressurise d5.
+
+Theory table
+
+.
+
+1. d4 Nf6 2. c4 c5 3. d5 b5 4. cxb5 a6 5. bxa6 Bxa6
+
+6 | 7
+g3 d6 | Bg2 g6 | b3! Bg7 | Bb2 0-0 | Nh3 Nbd7 | 0-0 -+
+
+References

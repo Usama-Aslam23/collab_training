@@ -1,0 +1,37 @@
+5. Nxf7??
+
+Here 5. Nxf7?? is a blunder. White would be better off losing their knight for two pawns with 5. Bxf7+, but Nxf7 loses a major piece or the game to 5...Qxg2.
+
+Theory table
+
+{| class="wikitable"
++
+!5
+!6
+!7
+!
+-
+...
+Qxg2
+Rf1
+Qxe4+
+Qe2
+Nxe2
+-/+
+-
+…
+…
+...
+...
+Be2??
+Nf3#
+0-1
+-
+...
+...
+Ng5
+Qxh1+
+Bf1
+Be7
+-/+
+}

@@ -1,0 +1,26 @@
+2...d5
+
+The position has turned symmetrical again. White has many options to choose from, each one leading to very different opening systems.
+
+'' is the most popular, transposing into a Queen's Gambit. White may choose this move order to avoid certain openings, like the Budapest defence, which would have been playable had White not placed their knight on f3 in advance.
+
+'' is the second-most popular, turning the game into a London System.
+
+'' sees White going for the Colle System. This is the main move-order used by practitioners of this system.
+
+'' turns the game into a Catalan-like position, but through a less accurate move-order. Black gets to place their light-squared bishop outside of the pawn-chain without any troubles.
+
+'' is the relatively rare Torre Attack. Unless White tries to double Black's pawns by exchanging the bishop for the f6 knight, this is an independent line. Otherwise it will likely transpose into typical Queen's Gambit declined lines.
+
+A move like 3. Nc3 is certainly not bad, but it doesn't put much pressure on Black. White's c-pawn plays a key role in control of the centre, and moving the knight to c3 earlier usually allows Black easy equality.
+
+Theory table
+
+1. d4 Nf6 2. Nf3 d5
+
+3 | 4 | 5
+Queen's Gambit | c4 e6 | Nc3 e6 | Nf3 Be7 | =
+Colle System | e3 - | Nf3 - | Bd3 - | =
+g3 c6 | Bg2 Bf5 | O-O e6 | = | London System with an early Nf3 before Bf4 | Bf4 | = | Torre Attack | Bg5 Ne4 | Bf4 c5 | e3 Qb6 | =
+
+References

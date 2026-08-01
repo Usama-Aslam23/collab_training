@@ -1,0 +1,11 @@
+7...Qxe4+
+
+Black recaptures the piece. This is the starting point of the Marshall gambit. White has two main ways of blocking the check, both leading to complex positions where White has to find a way to convert their lead in development into a tangible advantage. White should generally avoid trading pieces, especially queens, as any endgame will favour Black.
+
+'' is the main line, blocking the check with the bishop. This leaves the g2-pawn undefended, but taking it would be unwise, since it allows White to develop even more quickly with Bf3, Ne2 and then Rg2 comes with tempo.
+
+'' is less popular, but still very often played. This leaves the c4-pawn undefended, but taking it is once again way too dangerous for Black because of Qd6!, infiltrating on the weakened dark squares. The main continuation in this line ends up restoring material equality.
+
+Theory table
+
+See also

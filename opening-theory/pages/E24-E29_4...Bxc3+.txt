@@ -1,0 +1,5 @@
+4...Bxc3+
+
+Black takes the knight with 4...Bxc3+. White must recapture with ''. White will have the bishop-pair and a large center, but Black will have counterplay against the weak c4-pawn.
+
+Theory table

@@ -1,0 +1,13 @@
+3. Nc3
+
+This is White's most popular and ambitious response. White decides to counter-attack Black instead of defending their d-pawn. Black has many options:
+
+'' is the main line. This gives up some control of the centre, but opens up an attack on White's d4-pawn. White will have to either defend the pawn with 4. Nf3, or push it with 4. d5.
+
+' defends the d5-pawn with another piece. Depending on the following moves, the position can resemble a Queen's gambit declined (4. Nf3 e6), a Queen's gambit accepted (4. Nf3 dxc4) or a Grünfeld Defence' (4. cxd5 Nxd5 5. e4).
+
+' is the unorthodox Tartakower gambit, similar in spirit to the Albin countergambit'. Contrary to the Albin, White should not take the e5-pawn in this position. Instead, 4. cxd5 leads to White being able to extract a few extra tempi from Black's knight.
+
+3...e6 leads to more Queen's gambit declined-like positions, but with the knight on c6. This is not a great place for the knight in the QGD, since Black usually has the plan of protecting d5 with c6, or to play c5 in order to attack White's centre.
+
+Theory table

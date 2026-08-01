@@ -1,0 +1,3 @@
+Najrdof Sicilian, Dutch Variation
+
+The Dutch Variation is an aggressive variation of the Najdorf Sicilian where white aims to take black's knight doubling black's pawns on f7, when black tries to defend with moves like Nbd7 and Be7, white will play Be2, O-O-O, and g4, also, the move Rg1 is possible, because after Bxf6, white will play g5, and gain a tempo, if a piece takes, now, if after Bxf6, black play gxf6, then white will just keep in mind that black's doubled pawns are big weakness, and if in this variation, black decides to play the move O-O, then white can start a big attack, the only problem of this variation, is that if black plays carefully, they can achieve a drawish, or even a better position, depending on white's play.

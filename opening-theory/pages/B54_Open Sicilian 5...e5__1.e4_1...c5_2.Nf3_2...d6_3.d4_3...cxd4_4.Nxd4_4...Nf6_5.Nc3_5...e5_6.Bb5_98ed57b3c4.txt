@@ -1,0 +1,11 @@
+Open Sicilian 6.Bb5+
+
+Theory table
+
+1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5. Nc3 e5 6.Bb5+
+
+6
+Bb5+ Nbd7 | Nf5 a6 | +=
+... Bd7
+
+References

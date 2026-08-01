@@ -1,0 +1,15 @@
+Van 't Kruijs Opening
+
+1. e3 d5
+
+The response 1...d5 by black to the opening 1.e3 can be a choice to move the game closer to a variation of the Queens pawn opening, especially if white responds with 2. d4
+
+Statistics
+
+Not enough data as opening is rarely played.
+
+Theory table
+
+.
+
+- 1. e3 d5

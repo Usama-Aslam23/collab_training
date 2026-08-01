@@ -1,0 +1,15 @@
+English, Symmetrical
+
+3...e6
+
+Theory table
+
+.
+
+1.Nf3 Nf6 2.c4 c5 3.Nc3 e6
+also 1.Nf3 Nf6 2.c4 e6 3.Nc3 c5
+
+4 | 5
+English, Symmetrical | g3 b6 | =
+Queen's Pawn Game | d4 d5 | = see 1. d4 Nf6 2. c4 e6 3. Nf3 c5 4. Nc3
+e3 Nc6 | =

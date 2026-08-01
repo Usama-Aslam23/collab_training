@@ -1,0 +1,3 @@
+4...axb5
+
+Black trades pawns on b5. White should recapture with the obvious , as their rook on a1 is defended by the bishop on b2 so Rxa1 would be a trade.

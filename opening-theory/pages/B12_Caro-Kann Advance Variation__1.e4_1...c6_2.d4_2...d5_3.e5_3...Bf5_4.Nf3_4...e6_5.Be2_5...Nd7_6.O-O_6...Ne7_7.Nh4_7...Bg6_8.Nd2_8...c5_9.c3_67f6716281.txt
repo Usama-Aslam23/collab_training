@@ -1,0 +1,12 @@
+Caro-Kann Advance Variation
+
+The most common move in this position is , forcing 10. Nxg6 hxg6 11. Nf3.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.e5 Bf5 4. Nf3 e6 5. Be2 Nd7 6. O-O Ne7 7. Nh4 Bg6 8. Nd2 c5 9. c3
+
+9 | 10 | 11
+... Nc6 | Nxg6 hxg6 | Nf3

@@ -1,0 +1,23 @@
+Caro-Kann Exchange Variation
+
+c3 is probably the only sound response. Nf3 has a terrible record, while Ne2, or tying up the dark bishop with Be3, both seem unsound.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.exd5 cxd5 4. Bd3 Nc6
+
+{| border="0" cellspacing="0" cellpadding="4"
+-
+!
+! align="left" | 5
+-
+c3
+-
+Nf3 || -+
+-
+Ne2 || -+
+-
+Be3 || -+
+}

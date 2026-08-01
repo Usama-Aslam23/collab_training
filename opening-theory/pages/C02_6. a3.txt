@@ -1,0 +1,15 @@
+6. a3
+
+By playing 6. a3 White eliminates any possibility of a b4 intrusion. White is also preparing to assert themselves on the queenside via b2-b4. Furthermore, b2-b4 frees the c1 bishop from minding the b2 pawn.
+
+Black has three main options in this position.
+
+'' is the main line. Black relieves the pressure in the centre and prevents White from playing b4.
+
+' is the Lputian variation'. Black tries to route the kingside knight to f5 without obstructing the dark-squared bishop's view of c5. Taking the knight with 7. Bxh6? would be unwise.
+
+'' is a quieter variation. Bd7 is going to be a useful move in nearly all advance French positions. Black is postponing the development of the kingside knight for now.
+
+Theory table
+
+References

@@ -1,0 +1,15 @@
+St. George Defence
+
+2.d4
+
+Logically, Black should now play . He may eventually delay it and play .
+
+Theory table
+
+'1.e4 a6 2.d4'
+
+2
+Main line | ... b5 | =
+... e6 | =
+
+References

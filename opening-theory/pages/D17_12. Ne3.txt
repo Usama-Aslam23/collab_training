@@ -1,0 +1,7 @@
+12. Ne3
+
+White decides to exchange the bishop pair with Black. After 12...gxf4 13. Nxf5 both sides will have one bishop left.
+
+There are no alternatives to 12...gxf4, as they all lose material or give White a lot of initiative.
+
+Theory table

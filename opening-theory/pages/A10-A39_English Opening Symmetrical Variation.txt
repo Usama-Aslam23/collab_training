@@ -1,0 +1,11 @@
+2...Nc6
+
+This continues the main line of the Symmetrical Variation.
+
+Theory table
+
+1.c4 c5 2.Nf3 Nc6
+3 | 4 | 5
+Nc3 e5 | g3 g6 | Bg2 Bg7 | a3 Nge7 | =
+d4 cxd4 | Nxd4 Nf6 | Nc3 e6 | a3 Be7 | =
+Three Knights Fianchetto | g3 g6 | Bg2 Bg7 | Nc3 d6 | O-O | =

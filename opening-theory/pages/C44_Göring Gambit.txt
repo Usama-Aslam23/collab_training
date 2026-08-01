@@ -1,0 +1,17 @@
+Göring Gambit
+
+Similar to the Danish Gambit, this opening sacrifices another pawn in return for faster development after 5. Nxc3.
+
+Theory table
+
+.
+
+1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4.c3
+
+4 | 5 | Eval
+c3 d5 | exd5 Qxd5 | =
+... dxc3 | Nxc3 Bb4 | =
+... Nf6 | e5 Ne4 | =
+... d3 | Bxd3 d6 | +=
+
+References

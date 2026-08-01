@@ -1,0 +1,15 @@
+Caro-Kann Exchange Variation
+
+Nc6 is most common here, threatening the pawn.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.exd5 cxd5 4. Bd3
+
+4
+Nc6
+Nf6
+Ng6
+e6

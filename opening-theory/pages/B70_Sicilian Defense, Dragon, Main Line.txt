@@ -1,0 +1,21 @@
+Sicilian Defense, Dragon, Main Line
+
+Bc4 develops the bishop to a good square, pinning the f7 pawn and aiming at the Black king and kingside to attack. On the next move White will castle queenside and a fierce attack is on!
+
+Theory Table
+
+{| class="wikitable"
++
+9
+10
+11
+-
+Main Line (towards Old Line)
+...
+Bd7
+O-O-O
+Rc8
+Bb3
+Ne5
+∞
+}

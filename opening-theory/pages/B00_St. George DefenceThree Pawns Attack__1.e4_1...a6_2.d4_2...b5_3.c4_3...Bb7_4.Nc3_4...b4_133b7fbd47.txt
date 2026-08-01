@@ -1,0 +1,14 @@
+St. George Defence/Three Pawns Attack
+
+Most knight moves would lose a pawn - but  prevents this and grabs at the centre. White can also play  - which is the recommended move.
+
+Theory table
+
+.
+
+1.e4 a6 2.d4 b5 3.c4 Bb7 4. Nc3 b4
+
+4
+Qb3 - | =
+
+References

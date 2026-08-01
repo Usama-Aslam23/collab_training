@@ -1,0 +1,13 @@
+Variation Be3
+
+White moves the queenside bishop, allowing White to develop the bishop and make preparations for a queenside castling.   Often, Black responds with Nf6.
+
+Theory table
+
+.
+
+1.e4 e6 2.d4 d5 3.exd5 exd5 4.Be3
+4 | 5
+... Nf6 | Qd3 Be7 | =
+
+References

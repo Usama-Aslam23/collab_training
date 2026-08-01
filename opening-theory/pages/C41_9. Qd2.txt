@@ -1,0 +1,19 @@
+9. Qd2
+
+White interposes the check while counter-attacking Black's bishop.
+
+9...Bxd2+, recovering the queen, is the only good move of course. After 9...Bxd2+ 10. Nxd2 (defends the e-pawn), the queens and bishops have been traded and White remains up a pawn.
+
+Theory table
+
+{
++
+!9
+!10
+!
+-
+Qd2
+Bxd2+
+Nxd2
++/-
+}

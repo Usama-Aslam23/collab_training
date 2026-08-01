@@ -1,0 +1,19 @@
+Two Knights Defence
+
+9. Nf3
+
+White retreats the knight to f3, and prepares to castle on the next turn. White also attacks the e5 pawn, therefore Black almost always defends the pawn with 9...Bd6.
+
+Theory table
+
+{| border="0" cellspacing="0" cellpadding="4"
+! align="left" |9
+! align="left" |10
+-
+Nf3
+Bd6
+0-0
+0-0
+}
+
+References

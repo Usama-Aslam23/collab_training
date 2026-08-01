@@ -1,0 +1,16 @@
+Pirc Defence
+
+Black must now choose between going on in a modern defence with  or transposing into another defence with  or .
+
+Theory table
+
+.
+
+1.e4 d6 2.Nf3
+
+2
+Sicilian Defence (by transposition) | ... c5 | =
+Philidor Defence (by transposition) | ... e5 | =
+... g6 | =
+
+References

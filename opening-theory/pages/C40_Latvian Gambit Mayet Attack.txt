@@ -1,0 +1,9 @@
+Latvian Gambit: Mayet Attack
+
+White declines Black's Latvian Gambit and instead develops a bishop and prepares Nxe5 with a threat on f7. Black's best and obvious move is 3...fxe4, otherwise why would Black bother with attacking White's e4 pawn?
+
+Despite 3...fxe4 being the move that makes sense, there are a few alternatives to consider.
+
+- 3...Nf6, the Morgado Defence, the most common amateur move, usually played by people who are used to the Latvian Gambit Accepted.
+- 3...Nc6 transposes into the Rousseau Gambit of the Italian Game.
+- 3...b5!? is a rare and dubious gambit named the Strautins Gambit, trying to distract the White bishop from the a2-f7 diagonal.

@@ -1,0 +1,16 @@
+English, Three Knights System
+
+3. Nf3
+
+Theory Table
+
+.
+
+1.c4 e5 2.Nc3 Nc6 3.Nf3
+
+3 | 4
+Nf3 Nf6 | g3 Bb4
+... g6 | d4 exd4
+... f5 | d4 e4
+
+References

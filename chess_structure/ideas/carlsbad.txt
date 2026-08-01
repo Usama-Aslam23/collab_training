@@ -1,0 +1,39 @@
+Structure:
+White has d4-e3 pawns and black has d5-c6 pawns or d5-c7 pawns. Black doesnt have e pawn while white doesnt have c pawn
+
+White's plans
+This position offers cwo main lines of attack for
+Whice:
+1 . Pursuing che so-called minority attack with
+b2-b4-b5 in order co create a queenside
+weakness.
+2. Pushing f2-f3 and e3-e4 (or sometimes e3-e4
+directly) gaining central space and creating
+tension.
+Given any position, ic is likely chat only one of
+chese plans will work well. This will depend on
+how the pieces are arranged, and how Black's
+queenside scruccure is sec up. For example, che
+character of che game can change dramacically if
+Black's pawns are sec up as a7-b6-c7 instead of
+che more typical a6-b7-c6. In addition, Whice's
+queenside plan is less likely co work if che lighcsquared
+bishop has been developed on g2.
+
+Black's plans
+1 . The main plan is to place a knight on e4 and co
+create a kingside attack, but chis is noc always
+possible. For example, White mighc choose a
+set-up in which f2-f3 is included
+2. The most common auxiliary plan is co play
+. . . b7-b6 and . . . c6-c5 in order co transpose
+into a hanging pawns position. Or sometimes
+jusc . . . c6-c5 is played directly, hence dxc5
+transposes into an isolani.
+3 . An important though far less common plan is
+to play . . . b7-b5 once White has played b2-b4,
+in order to obtain a firm outpost for a knight
+placed on c4. This plan is less common because
+. . . b7-b5 also creates a weakness - a backward
+c6-pawn, which could cause chis plan co
+backfire.

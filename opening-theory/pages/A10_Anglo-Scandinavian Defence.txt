@@ -1,0 +1,16 @@
+English Opening: Anglo-Scandinavian Defence
+
+May transpose into the Queen's Gambit or the Réti Opening. Capturing the pawn gives White a small advantage.
+
+Theory table
+
+.
+
+1.c4 d5
+
+2
+Malvinas Variation | cxd5 Qxd5 | Nc3 Qa5 | +=
+Loehn Gambit | ... e6 | +=
+Schulz Gambit | ... Nf6 | +=
+Queen's Gambit | d4 ... | =
+Réti Opening | Nf3 ... | =

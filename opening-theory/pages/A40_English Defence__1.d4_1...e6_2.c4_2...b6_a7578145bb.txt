@@ -1,0 +1,16 @@
+English Defence
+
+The system of having b6 and e6 was developed by English player P.N. Wallis, and was taken up by several leading English players including Tony Miles and Jon Speelman.
+
+Theory table
+
+.
+
+- 1. d4 e6 2. c4 b6
+
+3 | 4 | 5 | 6
+e4 Bb7 | Qc2 Qh4 | Nd2 Bb4 | Bd3 f5 | +=
+Nc3 Bb4 | e3 Bb7 | a3 Bxc3 | bxc3 f5 | =
+d5 Qh4 | Nc3 Bb4 | Bd2 Nf6 | =
+
+References

@@ -1,0 +1,16 @@
+7...Nxd4?
+
+This seemingly obvious move is a mistake. Black just lost his knight to a discovered attack threat.
+
+Theory table
+
+{
+-
+!8!! 9
+!
+-
+Nxd4
+Qxd4
+Bb5+
++-
+}

@@ -1,0 +1,13 @@
+6. Bc4 · Sozin Attack
+
+White enters the Sozin Attack, a direct and aggressive system named after Russian master Veniamin Sozin. By placing the bishop on c4, White eyes the vulnerable f7 square and sets the stage for a fast kingside assault. This move fits perfectly against the Scheveningen setup, where Black’s e6 pawn can make the light squares around the king more tender.
+
+Typical ideas for White include Qe2, Bb3, 0–0, and f4–f5, often leading to sharp play. In response, Black must tread carefully—failing to play ...Be7 and ...0–0 promptly can invite devastating attacks. The Sozin is a favorite of players seeking initiative and imbalances, and was famously wielded by Bobby Fischer with great success.
+
+Theory table
+
+.
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 e6 6.Bc4
+
+References

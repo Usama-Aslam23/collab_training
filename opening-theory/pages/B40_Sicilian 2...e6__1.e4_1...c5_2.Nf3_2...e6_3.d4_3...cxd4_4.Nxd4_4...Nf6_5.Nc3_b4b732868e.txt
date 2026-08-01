@@ -1,0 +1,10 @@
+Sicilian 2...e6
+
+Theory table
+
+1.e4 c5 2.Nf3 e6 3.d4 cxd4 4.Nxd4 Nf6 5. Nc3
+
+5 | 6 | 7
+Nc3 d6 | Be2 Nc6 | O-O Be7 | =
+
+References

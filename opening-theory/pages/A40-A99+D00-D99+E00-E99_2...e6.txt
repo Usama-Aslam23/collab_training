@@ -1,0 +1,11 @@
+2...e6
+
+2...e6 is a sideline. Black refrains from advancing in the centre yet and opens a line for their bishop. This position may also arise by transposition if White plays the London into Black's Horwitz defence: 1. d4 e6 2. Bf4 Nf6.
+
+White usually continues 3. e3, though London system move orders are flexible and other moves like 3. Nf3 can be played and later transpose.
+
+2...e6 is a move order variation that usually commits Black to playing against the London with ...d5 ...e6 and ...Nf6. This is because the pawn on e6 restricts the queen side bishop and prevents Bf5, as in the Steinitz Countergambit lines, and after e6 Black surely doesn't wish to reverse-course and play ...g6 and ...Bg7 for a King's Indian approach, leaving their d6 square weakened. Once Black plays ...d5 then play transposes. Black plans ...Bd6 to contest White's London bishop's control of e5. One move order is 3. e3 c5 4. c3 Nc6 5. Nd2 d5 6. Ngf3 Bd6 7. Bg3 O-O.
+
+An alternative for Black is to play in a Queen's Indian defence fashion, with ...b6 and ...Bb7.
+
+Theory table

@@ -1,0 +1,3 @@
+The main line here is 11. Qh5+. White has the bread and butter of two extra pawns, and wants the jam as well (stopping Black from castling). Black can offer an exchange sacrifice in response, but White shouldn't accept it; the realisation that White isn't obliged to accept it was responsible for 11. Qh5+ taking over as the main line from:
+
+11. Nb5, which seems like it should be enough for a solid advantage. Two pawns are two pawns! But it actually scores rather badly for White. There's a caveat, as there always is with opening statistics: if top players know 11.Qh5+ is playable but weaker players aren't in on the secret, then 11.Nb5 will end up being played by weaker players, and weaker players are more likely to lose.

@@ -1,0 +1,27 @@
+5...Be7 · Closed Spanish
+
+If Black had chosen to capture White's e-pawn on the previous move (5...Nxe4, the Open Spanish), White could have recovered the pawn tactically by exploiting Black's multiple vulnerabilities on the half-open e-file. 5...Be7 removes one of these vulnerabilities by guarding Black's king. Consequently, Black now threatens to win the pawn outright via 6...b5 (removing White's remaining tactical opportunity to win Black's e-pawn in exchange for his own) 7. Bb3 Nxe4.
+
+How does White answer this threat? Usually with 6. Re1. With White's e-pawn finally defended, the threat of Bxc6 & Nxe4 is now critical, as Black can no longer recover the pawn tactically with ...dxc6 & ...Qd4.
+
+6. Qe2 is an alternative, the Worrall Attack. As in the 5. Qe2 line the plan is to hold e4 with the queen and move the rook to d1 in preparation for d2-d4. Again this has the drawback of putting the queen on the file most likely to be opened by Black.
+
+Other ways of defending, 6. Nc3, the Morphy attack or 6. d3, the Martinez variation, interfere with White's plan of c3 and d4.
+
+White can also opt for 6. Bxc6!?, the fantastically named Delayed Exchange Ruy Lopez Deferred (deferred with 4. Ba4 and delayed with 5. O-O, or something like that). Compared to the main line of the Exchange Variation, White has lost a tempo, but Black can no longer play ...f6 to hold the e-pawn. White can also argue that Black's bishop on e7 is awkwardly developed compared to the normal Exchange Variation.
+
+6. d4 is the Centre attack.
+
+Theory table
+
+.
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7
+
+6 | 7 | 8 | 9
+Main Line | Re1 b5 | Bb3 d6 | c3 O-O | h3 Bb7 | =
+Bxc6 dxc6 | d3 Nd7 | Nbd2 O-O | Nc4 f6 | =
+Worrall Attack | Qe2 b5 | Bb3 O-O | c3 d5 | d3 Bb7 | =
+Modern Line | d3 b5 | Bb3 d6 | =
+Center Attack | d4 exd4 | =
+c3 0-0 | Bc2 d5 | Re1 Bc5 | d4 exd4 | cxd4 Ba7 | e5 Ng4 | h3 Nxf2!? | Kxf2 Nxd4!? | =/=

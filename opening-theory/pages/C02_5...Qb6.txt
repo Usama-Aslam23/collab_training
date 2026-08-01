@@ -1,0 +1,12 @@
+5...Qb6
+
+Here Black has built up quite some pressure on White's d4-pawn, luckily there are still enough defenders.
+
+White has several options. They can:
+- Prepare a gambit by playing ''.
+- Develop their pieces, but without the intention of sacrificing a pawn ('').
+- Prepare an expansion on the queenside ('').
+
+Theory table
+
+References

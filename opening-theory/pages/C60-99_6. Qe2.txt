@@ -1,0 +1,3 @@
+6...d5 is a beautiful freeing move in most 1.e4 e5 openings, and here Black gets it for free thanks to the awkward knight on e4.
+
+6...Qe7 makes less sense, because if the queen is planning to capture on f6 then it's a waste of a tempo, and if the g-pawn is planning to capture on f6 then the queen isn't needed on e7 to defend the e-pawn because the new f-pawn will be defending it.

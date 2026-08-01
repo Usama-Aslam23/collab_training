@@ -1,0 +1,83 @@
+Bishop's Opening - Sideline 2... Qg5?
+
+2…Qg5? does not have a variation name. It is a very suspicious move with the idea to threaten the White pawn g2.
+
+However, involving the Black queen so early in the opening violates the most basic principles of opening strategy, such as developing before the knights and the bishops as well as castling the king to a safe place.
+
+White must act energetically to punish the Black wrong opening conception. Thus, by playing 3. Nf3!, White achieves a significant advantage because the Black queen will be threatened and attacked by the White pieces. Losing precious time, Black will soon get inferior and strategically lost.
+
+Theory table
+
+.
+
+1. e4 e5 2. Bc4 Qg5?
+{| class="wikitable" cellspacing="0" cellpadding="4"
+!
+! style="text-align: left" |3
+! style="text-align: left" |4
+! style="text-align: left" |5
+! style="text-align: left" |6
+! style="text-align: left" |7
+! style="text-align: left" |8
+! style="text-align: left" |9
+! style="text-align: left" |10
+! style="text-align: left"
+-
+! rowspan="4" |Sideline
+2... Qg5?
+Nf3
+Qe7
+d4
+d6
+Nc3
+Nf6
+Ng5
+Bg4
+Qd3
+Bh5
+g4
+Bg6
+dxe5
+dxe5
+f4
++ −
+-
+...
+Qg6
+Nc3
+d6
+d4
+exd4
+Ng5
+dxc3
+Bxf7+
++ −
+-
+...
+...
+...
+...
+...
+...
+...
+Nh6
+Nd5
+Kd8
+h4
+f6
+Nf4
+Qe8
+Nge6+
++ −
+-
+...
+Qxg2?
+Rg1!
+Qh3
+Bxf7+!
+Kd8
+d4
+Nh6
+Rg3
++ −
+}

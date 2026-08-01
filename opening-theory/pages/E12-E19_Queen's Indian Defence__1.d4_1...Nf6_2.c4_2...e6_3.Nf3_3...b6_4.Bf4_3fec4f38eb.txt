@@ -1,0 +1,27 @@
+Queen's Indian Defence - London System (Miles Variation)
+
+In essence, in this variation, White seeks central control and space, with potential kingside attacking ideas, while Black adopts a hypermodern defense, allowing White's central occupation but preparing to challenge and undermine it later.
+
+White's Strategy:
+
+- Central Control: With 1. d4 and 2. c4, White immediately asserts control over the center. The aim is to gain space and restrict Black's central pawn breaks.
+- Piece Development: The knight on f3 and the bishop on f4 represent optimal development. The Nf3 knight supports the d4 pawn and prepares for e2-e3, while the Bf4 bishop is developed outside the pawn chain, exerting pressure on the c7 pawn.
+- Flexibility: White's setup allows for various pawn structures and middle game plans, ranging from the traditional d4-c4 pawn duo, a potential d5 push, or even transitioning into other Queen's Pawn openings.
+- Kingside Potential: With the bishop developed to f4 early, White can consider ideas like e2-e3 followed by Bd3, potentially supporting a later kingside pawn storm with moves like g2-g4, especially if Black has already castled kingside.
+
+Black's Strategy:
+
+- Hypermodern Approach: With ...Nf6, ...e6, and ...b6, Black takes a hypermodern approach, allowing White to occupy the center initially with the aim of counter-attacking and undermining White's center later.
+- Flexible Pawn Structure: Black's setup, especially with ...b6, hints at the idea of fianchettoing the queen's bishop with ...Bb7. This places pressure on the e4 square and supports potential central pawn breaks like ...d5 or ...c5.
+- Central Counterplay: Despite allowing White to occupy the center, Black aims for counterplay with moves like ...d5 or ...c5. The knight on f6 and the potential bishop on b7 work in tandem to challenge White's center.
+- King Safety: Black often aims for a short castle, ensuring the king's safety while also connecting the rooks. Depending on the course of the game, Black might even consider a queenside castle if the situation allows.
+- Active Piece Play: Black will look to develop the remaining minor pieces (e.g., ...Bb4+ or ...Bd6, and ...Nc6 or ...Nd7) to maximize their activity and coordinate potential counter-attacks.
+
+Theory table
+
+1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. Bf4
+
+4 | 5 | 6
+Miles Variation | ... Bb7 | e3 Bb4+ | Nfd2 O-O | =
+
+References

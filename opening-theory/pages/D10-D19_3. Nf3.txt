@@ -1,0 +1,13 @@
+3. Nf3
+
+With the most common move in the Slav, 3. Nf3, White develops their knight and exerts more control over the e5-square. Similar to 3. Nc3, Black should avoid 3...Bf5 as 4. cxd5 cxd5 5. Qb3 effectively wins a pawn. However, unlike 3. Nc3, 3...dxc4 should also be avoided as White is better after 4. e3 and 5. a4 since White will win back the pawn as the knight on f3 is not vulnerable to a b5-b4 pawn push. As such, Black only has 2 main responses.
+
+' is by far Black's most common reply, and play from White typically transposes into a Semi-Slav' with 4. Nc3, although some unique lines exist such as 4. e3, the Quiet Slav, where Nc3 is delayed or not played at all.
+
+'' is occasionally seen, and play typically transposes back to 3...Nf6 variations, with some exceptions.
+
+'' is also a solid option for Black, albeit rarely seen. Play typically transposes to the main line of the Chebanenko variation of the Slav, although White can opt for a Catalan-style setup with 4. g3 instead.
+
+Theory table
+
+References

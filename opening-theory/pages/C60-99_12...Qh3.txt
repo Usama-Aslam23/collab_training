@@ -1,0 +1,3 @@
+The b5-bishop is finally forced to move, and 13. Bc4 threatens to revoke Black's castling privileges with a check on f7.
+
+13.Nxc6 would be refuted by the same ...a6 and ...Bd7 trick, pinning and winning the knight, that we saw earlier.

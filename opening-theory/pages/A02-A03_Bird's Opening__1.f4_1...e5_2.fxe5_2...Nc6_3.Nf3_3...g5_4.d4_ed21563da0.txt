@@ -1,0 +1,22 @@
+4.d4
+
+This is a common move in the From's Gambit for White, defending e5 and attacking g5 at the same time. 4.h3 was weakening, but also playable. However, it was not in the spirit of the From's Gambit.
+
+Black can now continue his plan with 4...g4.
+
+Theory table
+
+{
++
+!4
+!5
+!
+-
+d4
+g4
+Ng5
+d6
++/=
+}
+
+References

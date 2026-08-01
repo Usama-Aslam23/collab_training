@@ -1,0 +1,18 @@
+Nxe5
+
+This  is the obvious response. It seems that black has won 2 pieces, but white will regain one. He will then be a piece down for two pawns with no compensation, however.
+Since Black has many replies after 6.d4, all of which retain a winning position, the most popular move is 6.Qh5+.
+
+Theory
+
+{| class="wikitable"
++
+!
+Qh5+
+Ke6!?
+!
+-/+
+-
+d4
+-/+
+}

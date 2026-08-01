@@ -1,0 +1,7 @@
+Bird Opening
+
+2. g4
+
+This move is a blunder, as it allows the fastest possible checkmate in chess, with Black playing 2...Qh4#. This is a variation of the Fool's Mate.
+
+References

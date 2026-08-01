@@ -1,0 +1,15 @@
+Benko Opening
+
+1...b6
+
+With this rather rare choice, Black is trying to put their queen’s bishop on the very same diagonal that White is trying to control with Bg2. Of course, 2. Bg2 Bb7?? is out of the question since White can respond simply with 3. Bxb7, winning a free bishop (and rook!). However, with a move like 2…Nc6, Black can safely fianchetto the bishop. A thematic struggle on the a8-h1 diagonal is to be expected.
+
+Theory table
+
+.
+
+1.g3 b6
+
+Uncommon Opening | Bg2 Nc6
+
+References

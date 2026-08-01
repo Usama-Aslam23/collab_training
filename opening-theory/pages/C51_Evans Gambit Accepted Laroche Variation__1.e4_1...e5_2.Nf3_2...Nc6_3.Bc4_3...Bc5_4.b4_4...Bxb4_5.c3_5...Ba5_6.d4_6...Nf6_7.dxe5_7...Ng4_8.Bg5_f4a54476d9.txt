@@ -1,0 +1,3 @@
+8. Bg5
+
+White attacks Black's queen. The only good way to block the attack without losing material is . Although 8...Ne7? does not lose material, it unnecessarily cramps Black's position.

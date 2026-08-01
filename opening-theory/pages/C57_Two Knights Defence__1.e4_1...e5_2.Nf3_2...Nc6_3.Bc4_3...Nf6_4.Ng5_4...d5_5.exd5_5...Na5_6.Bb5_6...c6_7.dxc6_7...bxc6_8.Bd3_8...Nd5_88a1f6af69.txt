@@ -1,0 +1,25 @@
+Two Knights Defence
+
+8...Nd5
+
+Black's most common move, moving the knight to the center of the board which simulatenously attacking the knight on g5. Black also prepares Nf4 in the future.
+
+White should move the knight to f3, as moving it to e4 could result in the knight being a tempo gainer after an eventual f5 by Black.
+
+Theory table
+
+{| cellpadding="4" cellspacing="0" border="0"
+!
+! align="left" |8
+! align="left" |9
+! align="left" |10
+-
+! align="left"
+Nd5
+Nf3
+Bd6
+O-O
+O-O
+}
+
+References

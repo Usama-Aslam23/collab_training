@@ -1,0 +1,13 @@
+Rybasov Gambit
+
+10... Nxe4!
+
+Black bravely sacrifices the bishop on g4 for the e file to be opened. Accepting the sacrifice would be a fatal error because of the move 11... Ng3+! with a forced mate in 6. It's much better to go 11. Be3! and after the same 11... Ng3 either the bishop on e3 or the rook on h1 will be captured the next move.
+
+Theory table
+
+.
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.d4 Nxd4 5.Nxe5 Qe7 6. Nxf7 d5 7. Bxd5 Nf6 8. Nxh8 Bg4 9. Bf7+ Kf8 10. f3 Nxe4
+
+References

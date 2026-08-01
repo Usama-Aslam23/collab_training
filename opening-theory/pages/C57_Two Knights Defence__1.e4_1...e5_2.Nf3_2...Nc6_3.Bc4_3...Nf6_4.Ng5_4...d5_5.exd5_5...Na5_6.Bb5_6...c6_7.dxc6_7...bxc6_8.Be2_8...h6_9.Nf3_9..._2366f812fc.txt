@@ -1,0 +1,18 @@
+Two Knights Defence
+
+12...Qc7
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.Bb5+ c6 7. dxc6 bxc6 8. Be2 h6 9. Nf3 e4 10. Ne5 Bd6 11. d4 exd3 12. Nxd3
+
+13 | 14
+b3 O-O | Bb2 Ne4
+
+Statistics
+
+Estimated next move likelihood
+b3 66%, h3 24%, f4 7%, O-O 3%
+
+References

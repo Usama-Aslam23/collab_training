@@ -1,0 +1,13 @@
+2...f6? · Damiano defence
+
+Seeing the threat of Nf3, Black imagines they can protect their e pawn with 2...f6?. Unfortunately, f6's protection is only that: imaginary.
+
+3. Nxe5 snaps off the pawn and opens up White's queen. Then if 3...fxe5? the typical refutation is 4. Qh5+! g6 5. Qxe5+ forking the king and Black's rook on h8.
+
+Black can set a trap with 3...Qe7, hoping that White only half-remembers the refutation and proceeds 4. Qh5+? anyway, but this time 4...g6 and White has nowhere to go. (5. Nxg6 Qxe4+ 6. Be2 Qxg6 and Black is up a knight for a pawn.) Instead White should simply retreat the knight and give back the pawn, and be happy with their development lead. 4. Nf3 Qxe4 5. Be7
+
+History
+
+The Damiano defence is an instructive illustration of the weakness of the e8-h5 and e1-h4 diagonals. As Ben Finegold instructs us, "Never play f6/f3." It is hyperbole to say never, but good practice to always think twice, three times before one does―and especially if one's king is still in the centre.
+
+Theory table

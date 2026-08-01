@@ -1,0 +1,22 @@
+2. e4 · Blackmar-Diemer gambit
+
+White offers their e4 pawn in exchange for quick development and open lines. At the professional level this move is considered somewhat suspect, but Black must be careful if they choose to take the pawn as there are many traps in this opening.
+
+2...dxe4 accepts the gambit.
+
+Black has three ways to decline the gambit.
+- 2...e6 transposes to the French Defence
+- 2...c6 transposes to the Caro-Kann Defence
+- 2...Nc6 transposes to the Nimzowitsch Defence
+- 2...c5 is a largely unexplored countergambit.
+
+Theory table
+
+1. d4 d5 2. e4
+
+2 | 3
+... dxe4 | Nc3 e5 | =
+French Defence (by transposition) | ... e6 | =
+Caro-Kann Defence (by transposition) | ... c6 | =
+Nimzowitsch Defence (by transposition) | ... Nc6 | =
+... c5 | =

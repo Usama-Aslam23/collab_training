@@ -1,0 +1,44 @@
+King's Indian Defence: Orthodox Variation, 6...e5
+
+The move e5 from Black attacks the center and gains space. The main line continues by White castling kingside to get the king away from the center, then Black plays Nc6 to gain space and develop a piece, which White immediately kicks with d5, forcing it to e7. From there, the game can branch off in several different ways.
+
+b4 makes a pawn storm on the queenside, with the rooks developing to support in the attack. In some games, Black's kingside knight goes to h5 then back to f6 on its own volition to push the f-pawn to f5 to destabilize the center and prepare g4.
+
+Ne1 eventually rotates the knight to the center after Nd3 where it can defend better against Black's counterattack, be protected from g4as well as attack in the future. Black's kingside knight also moves to allow f5.
+
+d5 immediately locks the center, reaching a thematic position from the King's Indian Defense mainlines, with black trying to continue with the pawn storm using f5, h6, g5, and so on, whereas white tries to go for a similar pawn storm on the queenside, seeking to dislodge Black's attack.
+
+Castling is not a bad move, preserving the tension in the center, however black can later equalize with exd4, so white will have to show their cards soon.
+
+Theory Table
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5
+{| border="0" cellspacing="0" cellpadding="5"
+!
+! align="left" |7
+! align="left" |8
+!9
+!10
+-
+! align="right"
+O-O
+Nc6
+d5
+Ne7
+Ne1
+Nd7
+Be3
+f5
++/=
+-
+!
+...
+...
+...
+Nd4
+Nxd4
+exd4
+Qxd4
+Nd7
++/=
+}

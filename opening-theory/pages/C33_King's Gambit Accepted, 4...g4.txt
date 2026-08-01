@@ -1,0 +1,22 @@
+King's Gambit Accepted, 4...g4
+
+With this move, Black reveals the full purpose of 3...g5 — not only did the g pawn protect Black's extra f pawn, it also threatened to dislodge White's sole defender of the h4 square, the knight on f3. White must now reconcile the dual threats of 5...gxf3 and 5...Qh4+.
+
+White can safely ignore the threat with 5.O-O!, sacrificing his knight in order to move his king to safety, develop his rook to the semi-open f file, and rapidly develop his queen to f3. If White so chooses, he can sacrifice a second piece to move the Black king to the f-file, giving White excellent practical chances.
+
+Because the Muzio and double Muzio gambits give Black an overwhelming number of problems to solve over the board, most players avoid this line completely and simply play 4...Bg7 with a good game.
+
+White's alternative fifth moves, 5.Nc3!? and 5.Bxf7+, are relics of a bygone era and thus rarely seen in tournament play, also Ne5 allows Qh4+.
+
+Theory table
+
+.
+
+1.e4 e5 2.f4 exf4 3.Nf3 g5 4.Bc4 g4
+
+5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14
+Muzio Gambit | O-O! gxf3 | Qxf3 Qf6 | e5!? Qxe5 | d3 Bh6 | Nc3 Ne7 | Bd2 Nbc6 | Rae1 Qf5 | Nd5 Kd8 | Qe2 Qe6 | Qf2 Qf5 | =
+Double Muzio Gambit | ... ... | ... ... | ... ... | Bxf7+ Kxf7 | d4 Qf5 | g4 Qg6 | Bxf4 Nf6 | =+
+McDonnell Gambit | Nc3!? gxf3 | ∞
+Wild Muzio (Lolli) Gambit | Bxf7+!? Kxf7 | ∞
+Salvio Gambit | Ne5!? Qh4+ | ∞

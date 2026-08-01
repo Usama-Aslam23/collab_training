@@ -1,0 +1,3 @@
+7.Qh5
+
+This move forks e5 and f7. Since Black cannot allow Qxf7, the only sane move is 7...g6, allowing Qxe5. White is a pawn up, though the game is far from over.

@@ -1,0 +1,9 @@
+Ruy Lopez:Riga Variation
+
+8. Nxd4 keeps the threats coming while recovering a pawn (White is two pawns down, remember).
+
+8. Bg5 aims to eliminate the f8-bishop. It allows Black to break at least one of the pins against her king, but may still be good enough for an edge. ...f6 in response can get complicated.
+
+8. c4 tries to pressure the center and eliminate one of black's d pawns. If black chooses to take en passant with ...dxc3, white can respond Nxc3, putting another attacker on the pinned e4 knight. The response 8...Bb4 9.cxd5 Bxe1 10.Qxe1 Qxd5 11.Bb3 Qf5 is more advisable for black.
+
+References

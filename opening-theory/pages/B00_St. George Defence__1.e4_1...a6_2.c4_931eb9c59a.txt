@@ -1,0 +1,19 @@
+St. George Defence
+
+2. c4
+
+At first sight, it looks like a refutation of St Georges Defence. But Black keeps the powerful ability to play , transposing into an open game where White have a misplaced pawn on c4.
+
+ looks compromised as Black will lose one of the main benefit of the St Georges : the power at the queen side.
+
+Theory table
+
+.
+
+'1.e4 a6 2.c4'
+
+2
+... e5 | =/+
+... b5 | +/=
+
+References

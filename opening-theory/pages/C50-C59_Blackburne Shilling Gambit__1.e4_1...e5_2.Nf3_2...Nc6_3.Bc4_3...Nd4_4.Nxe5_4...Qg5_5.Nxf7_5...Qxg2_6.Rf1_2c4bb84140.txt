@@ -1,0 +1,26 @@
+6. Rf1
+
+Rf1 seems like a defense to the Gambit, but Black can play 6...Qxe4+ in which White must give away her queen or allow checkmate.
+
+Actually better was 6. Ng5 which gives away the rook but moves the knight to safety and protects the e4-pawn. After 6...Qxh1+ White can play 7. Bf1!
+
+Theory table
+
+{| class="wikitable"
++
+!6
+!7
+!
+-
+...
+Qxe4+
+Qe2
+Nxe2
+-/+
+-
+...
+...
+Be2??
+Nf3#
+0-1
+}

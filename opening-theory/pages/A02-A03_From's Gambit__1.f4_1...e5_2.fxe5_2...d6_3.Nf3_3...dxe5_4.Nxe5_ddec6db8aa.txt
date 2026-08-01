@@ -1,0 +1,18 @@
+4. Nxe5
+
+This move is the From's Gambit accepted. The only way to get compensation for the lost pawn and transpose back into mainline theory is 4...Bd6.
+
+Theory table
+
+{
++
+!4
+!5
+!
+-
+...
+Bd6
+Nf3
+g5
++/=
+}

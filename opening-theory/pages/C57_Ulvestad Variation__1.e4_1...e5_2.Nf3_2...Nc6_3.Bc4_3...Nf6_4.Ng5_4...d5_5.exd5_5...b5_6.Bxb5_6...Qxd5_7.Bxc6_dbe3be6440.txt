@@ -1,0 +1,13 @@
+Ulvestad Variation
+
+7 Bxc6.Exchanging the attacked Bishop.
+
+Theory Table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 b5 6.Bxb5 Qxd5 7 Bxc6
+
+7
+1 | Bxc6 Qxc6
+
+References

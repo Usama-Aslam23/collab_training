@@ -1,0 +1,9 @@
+8. Bg3
+
+White retreats their bishop to g3.
+
+Black's pawn on c4 is still hanging, so they should defend it with ''.
+
+Theory table
+
+References

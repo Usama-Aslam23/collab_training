@@ -1,0 +1,17 @@
+3. d4 · Open Sicilian with ...Nc6
+
+White takes space in the centre. White invites Black to take the d-pawn. Black can hardly allow White to advance to e5, taking more space and displacing their knight.
+
+3...cxd4 eliminates the pawn and White can recapture 4. Nxd4. White's advantage is that they now have open lines for all their pieces to develop. Black's advantage is that they have both central pawns to White's one.
+
+3...Nxd4?! is legal but barely warrants mentioning. 4. Nxd4 cxd4 5. Qxd4 only gives White a helping hand with their attack.
+
+3...e6? to increase control of the e5 square does not prevent White from playing e5.
+
+Theory table
+
+1.e4 c5 2.Nf3 Nc6 3.d4
+
+3
+Main Line | ... cxd4 | +=
+... e6 | Nc3

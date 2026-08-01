@@ -1,0 +1,21 @@
+Torre Attack
+
+e3 continues white's plan for a kingside assault, with the bishop on d3 and knight on e5 as targets. Black has failed to disrupt white, and needs to play carefully now.
+
+At this point, perhaps c5 is the best response, although white already has a solid advantage.
+
+Theory table
+
+.
+
+1. d4 Nf6 2. Nf3 d5 3. Bg5 e6
+
+4
+Be7
+c5
+Nbd7
+h6
+c6
+b6
+
+References

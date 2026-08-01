@@ -1,0 +1,13 @@
+3. Bg2
+
+Black can try to mirror White with  or play a bit more aggressively with . The unusual  transposes to
+the French Variation of the King's Indian Attack.
+
+Theory table
+
+1. Nf3 c5 2. g3 Nc6 3. Bg2
+
+3 | 4
+... g6 | O-O Bg7 | =
+... e5 | c4 g6 | =
+Reversed Grünfeld | ... d5 | d4 Nf6 | =

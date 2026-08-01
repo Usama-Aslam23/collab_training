@@ -1,0 +1,13 @@
+English Opening: Halibut Gambit
+
+The Halibut gambit is a wing gambit. Black sacrifices a pawn on b5 to move white's central pawn to the outermost flank, while also helping black develop his pieces after 3.bxa6 with either then 3...Bxa6, 3...Nxa6, or even 3...e5 ignoring the pawn like in the Benko Gambit and grabbing space in the center.
+
+Theory table
+
+.
+
+1.c4 b5
+
+2 | 3 | 4 | 5 | 6
+cxb5 a6 | e4! Bb7 | Nc3 Nf6 | e5 Nd5 | Nf3 e6 | +=
+... ... | ... d5 | exd5 Nf6 | d4 Nxd5 | Nf3 e6 | +=

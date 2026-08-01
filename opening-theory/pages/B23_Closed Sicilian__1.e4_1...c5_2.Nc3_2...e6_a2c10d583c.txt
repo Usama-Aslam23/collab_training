@@ -1,0 +1,14 @@
+Closed Sicilian
+
+Prepares the move ...d5. White often transposes to an Open Sicilian with d4.
+
+Theory table
+
+1. e4 c5 2. Nc3 e6
+
+3
+Sicilian, Taimanov | Nf3 Nc6 | to 2. Nf3 e6 3. Nc3
+g3 Nc6
+Sicilian, Closed | f4 Nc6
+
+References

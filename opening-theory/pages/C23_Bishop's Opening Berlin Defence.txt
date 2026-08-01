@@ -1,0 +1,24 @@
+Bishop's Opening: Berlin Defence
+
+2... Nf6
+
+Black develops the king's knight and in doing so threatens the e4-pawn and makes it possible to play d5.  This move also preempts Scholar's Mate by preventing 3. Qh5, and blocking the queen's path in the 3. Qf3 version of the mate.
+
+White's options:
+- is the most common continuation.
+- can go either to Ponziani-Urusov Gambit or to the Two Knights Defence by transposition.
+- transposes to the Vienna Game (Falkbeer Defence), with an opportunity to use a center fork trick.
+- transposes to Petrov's Defence.
+- should not be played
+- offers a transposition to the King's Gambit after 3...exf4.
+
+Theory table
+
+.
+
+1. e4 e5 2. Bc4 Nf6
+3 | 4
+Modern Bishop's Opening | d3 Nc6 | Nf3 Be7
+Ponziani/Urusov Gambit | d4!? | =
+Vienna Game by transposition | Nc3
+Petrov's Defence by transposition | Nf3

@@ -1,0 +1,19 @@
+Caro-Kann Defence:Classical Variation
+
+White's list of options is now large. h4, putting pressure on the weak bishop, is most common.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6
+
+6
+h4
+Nf3
+Bc4
+N1e2
+Nh3
+f4
+c3
+h3

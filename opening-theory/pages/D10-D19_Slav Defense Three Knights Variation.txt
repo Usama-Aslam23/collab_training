@@ -1,0 +1,3 @@
+4...Bf5?!
+
+This move looks natural, but it allows the annoying cxd5 cxd5 Qb3, losing a pawn if the bishop does not retreat to c8.

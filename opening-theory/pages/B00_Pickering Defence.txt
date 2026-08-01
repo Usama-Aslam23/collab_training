@@ -1,0 +1,16 @@
+Goldsmith Defense/Pickering Defence/Rook Gambit/Reversed Kadas Variation
+
+1...h5?!
+
+The Goldsmith Defence, also known as Rook Gambit, is a rare and weak response to 1. e4. This is a rather useless move that does nothing to control the centre and seriously weakens Black’s kingside. It threatens to bring the h-Rook into the game but can be easily stopped with 2.d4, and White is already in control of the centre and has a better activity on pieces.
+
+Overall, this defence is not good and is never seen in serious play, but this opening can be funny and useful for trolling in a chess game.
+
+Theory table
+
+1. e4 h5?!
+
+2
+Pickering Defence | d4 Nf6 | +/=
+
+References

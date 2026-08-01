@@ -1,0 +1,13 @@
+3. d4
+
+Black's knight is safe for now, which gives them the opportunity to start the counterattack on White's advanced pawns.
+
+3...d6 is the main move. This threatens ...dxe5 and opens a line for Black's bishop to develop. This is the best direction to develop the bishop in because Black anticipates that White may kick their knight again soon, and they certainly don't want to play ...b6 & ...Bg7 and take away the knight's retreating square. The main responses are 4. c4 Nb6 5. f4, the four pawns attack, where White intends to recapture on e5 with the f-pawn, and 4. Nc3, intending to recapture on e5 with the knight.
+
+3...b5?! is the dubious but tricky O'Sullivan gambit. After White takes the free pawn, 4. Bxb5, the idea is 4...c5, a tempo move to open the queen where 5. dxc5?? loses to 5...Qa5+ 6. c3 Qxb5 winning the bishop, and 7. Qxd5?? to take the "hanging" knight runs afoul of 7...Bb7!, skewering the queen to g2 and the undefended rook.
+
+Attacking the base of White's pawn chain, 3...c5?, is not ideal because 4. dxc5 takes away the b6 square while discovering an attack on the knight.
+
+Theory table
+
+References

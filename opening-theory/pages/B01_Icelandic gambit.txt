@@ -1,0 +1,15 @@
+3...e6 · Icelandic gambit
+
+With 3...e6 Black offers White a pawn.
+
+If White accepts, 4. dxe6, Black can recapture 4...Bxe6. In exchange for being down a pawn, Black has two minor pieces developed and, by removing the pawn that was guarding c6, will have an easier time developing their knight.  Black's game is then to make use of their development lead and the open lines in the middle of the board to press their attack.
+
+Declining the gambit is less common but playable. After 4. d4 exd5 White has given back the pawn they won on move two and the game is even.
+
+History
+
+An early appearance of the gambit was in the 1970 British Championship.
+
+Its two names, the Icelandic-Palme gambit, have been attributed to "Icelandic masters" and Rudolf Palme (1910―2005). While a record of a game where Palme played it is not readily available, it was played by Icelandic GM Throstur Thorhallsson in several tournaments in the 1980s, including the 1986 Rekjavik Open.
+
+Theory table

@@ -1,0 +1,14 @@
+Petrov's Defence
+
+After White retreats the knight, Black can safely capture the pawn on e4.
+
+Theory Table
+
+.
+
+1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3
+
+4
+... Nxe4 | =
+
+References

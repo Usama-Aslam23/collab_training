@@ -1,0 +1,15 @@
+Traxler Counterattack
+
+7...d6
+
+- Allowing the Queenside Bishop to enter the game, the pawn moving forward now protects e5. The downside is that the exchange on c6 can no longer be taken with the d-pawn opening the d-file for the Black Queen.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5. Bxf7+ Ke7 6. Bd5 Rf8
+
+8 | 9 | 10 | 11 | 12
+1 | c3 Bg4 | Qb3 Bb6 | Bxc6 bxc6 | h3 h6 | hxg4 hxg5 | d4 Qd7
+
+References

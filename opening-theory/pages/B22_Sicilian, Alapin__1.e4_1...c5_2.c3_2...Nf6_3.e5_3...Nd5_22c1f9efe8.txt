@@ -1,0 +1,20 @@
+3...Nd5
+
+This is obviously the only good move, as 3...Ne4?? 4.d3! forfeits the knight, whilst 3...Ng8? is way too passive and forfeits two tempi. White usually plays 4.d4 or 4.Nf3. If White played 4.Bc4, or 4.g3, Black is fine after e6 and eventually d6.
+
+Theory table
+
+{
++
+!4
+!5
+!6
+!
+-
+d4
+cxd4
+Nf3
+e6
+-
+Nf3
+}

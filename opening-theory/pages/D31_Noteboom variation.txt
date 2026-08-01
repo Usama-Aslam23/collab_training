@@ -1,0 +1,17 @@
+4...dxc4 · Noteboom variation
+
+With this move Black enters the aggressive Noteboom variation.
+
+White can attempt to win back the pawn like in the Alapin Slav with '' but Black can take advantage of that move with 5...Bb4. After 6. e3, attacking the pawn, Black can defend it with 6...b5, making use of the fact that after 7. axb5 cxb5 White's knight on c3 is still pinned and can't capture the pawn on b5.
+
+White's other option is to try to win back the pawn with the immediate '' but Black will respond with 5...b5, defending the pawn. After 6. a4 Black has successfully provoked White into weakening the b4-square, where Black will once again place the dark-squared bishop, transposing into the previous line.
+
+White can also choose to avoid the Noteboom with either ' the anti-Noteboom variation or with ' the anti-Noteboom gambit.
+
+History
+
+This opening was named after the player Daniël Noteboom, who played it in the 1930 Chess Olympiad.
+
+Theory table
+
+References

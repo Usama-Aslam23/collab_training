@@ -1,0 +1,8 @@
+Caro-Kann Defence:Burris Gambit accepted
+
+6 | 7
+Nf3 Qd8 | Qe2 e6 | +/=
+... ... | ... Bxe4 | +/=
+... ... | ... Nf6 | +/=
+
+References

@@ -1,0 +1,11 @@
+5. c5 · Advance System
+
+White plays 5. c5 to control the weak b6 square and forestall any ...dxc4 or ...b5 ideas. If White can make this space advantage permanent, they will have a very comfortable game, so Black needs to start planning a pawn break on either b6 or e5. To support this, the main move is '', developing the queen's knight to its best available square and preparing whichever break Black chooses.
+
+The main alternatives are ', developing the bishop before it gets blocked in by ...Nbd7, and ', preparing a fianchetto.
+
+5...Bg4 is also played occasionally, with the idea of pressuring the e5 square indirectly, but there is no reason White cannot simply occupy it at once with 6. Ne5.
+
+Theory table
+
+References

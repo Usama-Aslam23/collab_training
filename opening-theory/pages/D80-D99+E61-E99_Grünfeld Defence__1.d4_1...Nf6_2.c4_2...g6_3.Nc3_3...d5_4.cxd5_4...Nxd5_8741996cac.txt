@@ -1,0 +1,13 @@
+Grünfeld Defence - Exchange Variation
+
+Theory table
+
+.
+
+1. d4 Nf6 2. c4 g6 3.Nc3 d5 4.cxd5 Nxd5
+
+5 | 6 | 7 | 8
+e4 Nxc3 | bxc3 Bg7 | Nf3 c5 | Rb1 O-O | ∞
+Na4 Bg7 | e4 Nb6 | Be3 O-O | Nf3 Bg4 | =
+
+References

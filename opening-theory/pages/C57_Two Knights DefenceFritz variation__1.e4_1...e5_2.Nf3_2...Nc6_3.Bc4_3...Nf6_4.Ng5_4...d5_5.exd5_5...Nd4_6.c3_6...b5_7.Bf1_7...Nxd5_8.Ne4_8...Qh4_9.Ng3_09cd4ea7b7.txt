@@ -1,0 +1,15 @@
+Two Knights Defence:Fritz variation
+
+9 Ng3  The Knight comes to add protection against the Black Queen. Black's Knight on d4 is now vulnerable, but Black having more development can aggressively create threats. The choice is to move the d4 Knight or create further complications, for a long time 9...Bg4 was consider good but later analysis has indicated that with correct play White has a clear plus.
+
+Theory table
+
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 b5 6.Bf1 Nd4 7.c3 Nxd5 8.Ne4 Qh4
+
+9 | 10 | 11 | 12
+Ng3 Nc6 | Bxb5 Bb7 | O-O O-O-O | ∞
+... Ne6 | Bxb5 Kd8 | d4 Bb7 | dxe5 Kc8 | +/-
+... Bb7 | cxd4 O-O-O | Be2 Nf4 | O-O Rxd4 | +/-
+... Bg4 | f3 e4 | cxd4 Bd6 | Bxb5+ Kd8 | +/-
+
+References

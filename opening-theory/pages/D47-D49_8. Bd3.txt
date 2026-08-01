@@ -1,0 +1,11 @@
+8. Bd3
+
+White returns the bishop to its original position, from where it supports the e4 pawn push. This is considered to be the main line.
+
+The classical response by Black is '', protecting the b4-pawn in order to be able to free the light-squared bishop with c5 later. This does allow White to take control of the center with the immediate 9. e4, after which some very complicated positions can arise.
+
+A slightly more modern and nowadays more popular response is '', the Wade variation. This makes the immediate 9. e4 less desirable for White, who usually responds by castling kingside immediately.
+
+Theory table
+
+References

@@ -1,0 +1,15 @@
+English Opening
+
+2. Nc3
+
+Theory table
+
+.
+
+1.c4 e6 2. Nc3
+1
+1 | Nc3 d5 | =
+2 | ... Nf6
+3 | ... b6
+4 | ... Bb4
+5 | ... c5

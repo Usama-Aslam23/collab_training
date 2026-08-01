@@ -1,0 +1,41 @@
+Structure:
+Black has b7-c6 and e6-f7, white doesnt have an e pawn
+
+White's plans
+The control of the centre opens up multiple
+opportunities for White everywhere on the
+board, such as:
+I . Creating a direct kingside attack. This is often
+accompanied by placing a knight on the e5
+outpost, or targeting the weak h7-pawn with
+the queen and a bishop from d3.
+2. Gaining space with c3-c4, h2-h4 and
+harmoniously placing pieces to control the
+centre.
+3. Playing c4-c5 to restrict Black's release break
+ c6-c5, and to gain control of the d6-square.
+If White manages to keep Black's counterplay
+under control, the game will be slow paced and
+White could even be able to combine some of
+these plans while Black suffers through passive
+defence.
+
+Black's plans
+The main objective is to dispute White's centre
+and transform the structure. This can be achieved
+by:
+I . Breaking in the centre with . . . c6-c5 which
+usually produces a black 4-2 (kingside/
+queenside) versus a white 3-3 pawn structure
+with roughly level chances.
+2. Breaking up the centre with . . . e6-e5 in order
+to obtain a symmetrical position after White
+captures with dxe5. This plan is rather unlikely
+to succeed as many of White's pieces control
+e5 from their natural squares (d4-pawn, knight
+on f3 , rook on e l , queen on e2) .
+3. Putting pressure on the d4-pawn once c3-c4
+has been played.
+4. Challenging White's control of the d5-square
+by playing . . . b7-b5 once White has played
+c2-c4.

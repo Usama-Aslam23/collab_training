@@ -1,0 +1,13 @@
+Modern Defence
+
+Theory table
+
+1. e4 d6 2. d4 g6
+
+3 | 4 | 5
+Modern Defence | Nc3 Bg7 | Be3 a6 | Qd2 b5 | =
+Pirc Defence by transposition | ... Nf6 | Nf3 Bg7 | Be2 O-O | =
+Nf3 Bg7 | Nc3 a6 | Be2 Nf6 | =
+King's Indian Defence by transposition | c4 Bg7 | Nc3 Nf6 | Nf3 O-O | =
+
+References

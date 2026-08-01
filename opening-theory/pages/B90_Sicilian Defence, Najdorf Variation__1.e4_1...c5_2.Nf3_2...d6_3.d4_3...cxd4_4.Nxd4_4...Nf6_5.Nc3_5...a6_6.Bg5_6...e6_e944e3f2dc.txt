@@ -1,0 +1,18 @@
+Sicilian Defence, Najdorf Variation
+
+Moves: 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6.Bg5 e6
+
+White's offensive should go on with , the most popular move. Queen's moves are also possible as well as  but are considered less ambitious.
+
+Theory table
+
+.
+
+1.e4 c5 2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6 6.Bg5 e6
+
+7
+f4 - | =
+Qf3 - | =
+Qd2 - | =
+Qd3 - | =
+Be2 - | =

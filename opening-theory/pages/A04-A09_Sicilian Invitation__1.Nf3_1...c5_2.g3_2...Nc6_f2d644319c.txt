@@ -1,0 +1,14 @@
+2...Nc6
+
+White will most likely play  to justify the g3 push. Transpositions with  and  are possible.
+
+Theory table
+
+.
+
+1. Nf3 c5 2. g3 Nc6
+
+3 | 4
+Bg2 g6 | O-O Bg7 | =
+c4 g6 | Bg2 Bg7 | =
+e4 g6 | Bg2 Bg7 | =

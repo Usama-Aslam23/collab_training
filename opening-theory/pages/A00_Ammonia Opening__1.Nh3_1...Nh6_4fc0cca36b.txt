@@ -1,0 +1,16 @@
+__NOTOC__
+
+1...Nh6!? - Ammonia Opening
+
+1...Nh6!?
+
+A really odd move. It is almost never seen as it does not help black exploit white's mistake. White can continue with moves such as:
+
+- 2. e4 controls the center and fixes the mistake that white made on move 1, while exploiting black's own mistake of putting the knight on h6.
+- 2. d4 controls the center and fixes the mistake that white made on move 1, while exploiting black's own mistake of butting the knight on h6 by attacking it with the bishop and threatening to double their pawn structure.
+- 2. g3 'justifies' 1. Nh3 as it prepares to put the bishop on g2 and allows white to castle safely.
+- 2. f3!? tries to prepare g4 threatening to attack the knight on h6, but black can play 2...e5! and is now threatening 3...Qh4+.
+- 2. g4!? immediately tries to threaten the knight on h6, however black can just take the g4 pawn and then white can choose between 3. f3 and 3. Bg2. 3. Bg2 is better because it prepares to castle, and develops a piece on the long diagonal, and tries to compensate for the pawn. 3. f3 attacking the knight immediately is bad because black can play 3... e5!! and white cannot take due to ...Qh4+.
+- 2. Nc3 is a passive option that develops a knight to a natural square but doesn't take advantage of black's mistake of putting the knight on h6.
+
+1.Nh3 Nh6!?

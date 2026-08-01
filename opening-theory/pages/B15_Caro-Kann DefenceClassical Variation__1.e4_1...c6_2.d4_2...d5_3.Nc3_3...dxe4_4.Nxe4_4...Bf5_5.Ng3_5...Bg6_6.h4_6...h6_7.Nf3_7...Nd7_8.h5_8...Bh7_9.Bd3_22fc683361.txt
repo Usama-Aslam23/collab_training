@@ -1,0 +1,14 @@
+Caro-Kann Defence:Classical Variation
+
+Black's almost invariable response of 9...Bxd3 is almost forced, although 9...Ngf6 and even 9...e6 have both been attempted, without much success.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4 h6 7. Nf3 Nd7 8. h5 Bh7 9. Bd3
+
+9
+... Bxd3
+... Ngf6
+... e6

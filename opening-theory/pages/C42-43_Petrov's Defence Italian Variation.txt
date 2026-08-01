@@ -1,0 +1,21 @@
+Petrov's Defence: Italian Variation
+
+3. Bc4
+
+This move is usually played by beginners, who are used to the Italian Game, however this does leave the e4 pawn hanging.
+
+Black can take the undefended e4 pawn with 3...Nxe4, but could also just transpose to the Two Knights Defence with 3...Nc6.
+
+Theory table
+
+.
+
+1. e4 e5 2. Bc4 Nf6 3.Nf3
+or
+1. e4 e5 2. Nf3 Nf6 3.Bc4
+
+3 | 4 | 5
+Boden-Kieseritzky Gambit | ... Nxe4 | Nc3 Nxc3 | dxc3 f6
+Trébuchet Gambit | ... ... | Bxf7+ Kxf7 | Nxe5+ Kg8
+Two Knights Defence by transposition | ... Nc6 | d3
+... Bc5? | Nxe5

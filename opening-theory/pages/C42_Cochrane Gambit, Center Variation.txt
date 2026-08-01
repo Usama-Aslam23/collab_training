@@ -1,0 +1,5 @@
+5...c5
+
+This move destroys White's center using the c-pawn. It also avoids Nxe4? Qh5+ when Black will lose a piece and still have an exposed King.
+
+References

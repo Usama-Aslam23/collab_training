@@ -1,0 +1,19 @@
+Accelerated Panov Attack, Pseudo-Scandinavian
+
+3... Qxd5??
+
+This loses a queen in one move, but somehow this is listed on the lichess opening database as "Caro-Kann Defense: Accelerated Panov Attack, Pseudo-Scandinavian"
+
+Theory Table
+
+.
+
+1.e4 c6 2.c4 d5 3. exd5
+{| border="0" cellspacing="0" cellpadding="4"
+                !
+                ! align="left" |3
+                ! align="left" |4
+        |-
+                ! align="right" |Pseudo-Scandinavian
+                |Qxd5??cxd5
+        |}

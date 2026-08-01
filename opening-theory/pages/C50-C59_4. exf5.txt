@@ -1,0 +1,15 @@
+Rousseau Gambit Accepted
+
+White accepts the gambit.  This is usually a mistake, but White's position is still sound.
+
+Theory table
+
+.
+
+1.e4 e5 2.Nf3 Nc6 3.Bc4 f5 4.exf5
+
+4 | 5 | 6
+1 | exf5 e4 | Nd4 Nf6 | Nxc6 dxc6 | =
+2 | ... ... | ... Nxd4? | Qh5+ - | +/-
+
+References

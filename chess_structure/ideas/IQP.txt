@@ -1,0 +1,41 @@
+Structure:
+Isolated d pawn with no friendly pawns on e or c file
+
+White's plan:
+1. Create a kingside attack. Most standard plans
+will include the moves llle5, ig5 and the
+battery \Wd3-ic2. In some cases a piece sacrifice
+on the kingside is needed to break through the
+defence. Rooks are typically placed on e 1 and
+dl (or c l ) , and a rook transfer via the third
+rank is possible.
+2. Break in the centre with d4-d 5 , trading pawns
+and opening lines with an overwhelming
+initiative (or even sacrificing a pawn with the
+same purpose).
+
+Black's plans
+1 . Trade pieces to win an endgame. In particular,
+exchange White's good bishop (the lightsquared
+bishop) .
+2. Place a knight on d5. This prevents the central
+break d4-d5 , and controls some key squares.
+In an endgame a rook, bishop or even a king
+would be strong on this square.
+As we have seen, the plans in this structure are
+logical and easy to understand. Playing these
+positions, on the other hand, can be tricky. Great
+precision is required when calculating, and a
+good positional understanding is necessary in
+order to j udge when the isolani provides good
+attacking chances (or other compensation) and
+when it is simply a weakness.
+The games in this chapter show all of these
+common plans in some form or another. The
+last two games illustrate an interesting rule for
+evaluating whether the isolani provides enough
+attacking chances. As we will learn, the key is
+whether the player who has the isolani possesses
+his good bishop. The chapter finishes with a
+short fragment explaining the power of an isolani
+which has advanced to the fifth rank.

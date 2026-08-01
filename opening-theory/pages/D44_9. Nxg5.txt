@@ -1,0 +1,7 @@
+9. Nxg5
+
+White sacrifices their knight temporarily. Black should simply recapture with ''.
+
+? doesn't work because of White's response 10. Nxf7! and Black can't avoid losing material.
+
+Theory table

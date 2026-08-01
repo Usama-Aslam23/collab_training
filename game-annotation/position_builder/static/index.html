@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Position Builder — game-annotation</title>
+  <link rel="stylesheet"
+        href="https://unpkg.com/@chrisoakman/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.css" />
+  <style>
+    :root {
+      --bg: #0f1117; --panel: #1a1d27; --panel2: #12151c; --text: #e8eaed;
+      --muted: #9aa0a6; --accent: #6ea8fe; --tag: #2d3348; --ok: #3dd68c; --bad: #ff6b6b;
+      --border: #2a2f3a;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+           background: var(--bg); color: var(--text); line-height: 1.5; }
+    header { padding: 1rem 1.5rem; border-bottom: 1px solid var(--border); background: var(--panel); }
+    header h1 { margin: 0; font-size: 1.25rem; }
+    header p { margin: .25rem 0 0; color: var(--muted); font-size: .9rem; }
+    .layout { display: grid; grid-template-columns: 400px 1fr; gap: 1.5rem; padding: 1.5rem;
+              height: calc(100vh - 92px); box-sizing: border-box; }
+    .col { overflow-y: auto; min-height: 0; padding-right: .35rem; }
+    .col.left { overflow-y: auto; }
+    @media (max-width: 900px) {
+      .layout { grid-template-columns: 1fr; height: auto; }
+      .col { overflow: visible; }
+    }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+            padding: 1rem; margin-bottom: 1rem; }
+    h2 { font-size: .95rem; margin: 0 0 .75rem; text-transform: uppercase; letter-spacing: .04em;
+         color: var(--muted); }
+    #board { width: 368px; margin: 0 auto; }
+    .row { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-top: .75rem; }
+    button { background: var(--panel2); color: var(--text); border: 1px solid #343a46;
+             border-radius: 8px; padding: .45rem .7rem; font-size: .85rem; cursor: pointer; }
+    button:hover { border-color: var(--accent); }
+    button.primary { background: var(--accent); color: #06152e; border-color: var(--accent);
+                     font-weight: 600; }
+    button.danger { border-color: #5a2a2a; color: #ff9a9a; }
+    input[type=text] { background: var(--panel2); color: var(--text); border: 1px solid #343a46;
+                       border-radius: 8px; padding: .45rem .6rem; font-size: .82rem; width: 100%;
+                       font-family: ui-monospace, monospace; }
+    label.opt { font-size: .85rem; color: var(--text); display: inline-flex; align-items: center;
+                gap: .3rem; cursor: pointer; }
+    .fenbox { display: flex; gap: .5rem; margin-top: .5rem; }
+    .hint { color: var(--muted); font-size: .78rem; margin-top: .35rem; }
+    .status { margin-top: .75rem; font-size: .88rem; min-height: 1.2em; }
+    .status.ok { color: var(--ok); } .status.bad { color: var(--bad); }
+
+    /* palette */
+    details.group { border: 1px solid var(--border); border-radius: 10px; margin-bottom: .6rem;
+                    background: var(--panel2); }
+    details.group > summary { cursor: pointer; padding: .55rem .75rem; font-weight: 600;
+                             font-size: .88rem; list-style: none; display: flex; justify-content: space-between; }
+    details.group > summary::-webkit-details-marker { display: none; }
+    .group-count { color: var(--accent); font-weight: 600; }
+    .palette { display: flex; flex-direction: column; gap: .2rem; padding: .5rem .6rem .7rem; }
+    .addlabel { text-align: left; display: flex; flex-direction: column; gap: .05rem;
+                background: transparent; border: 1px solid transparent; border-radius: 8px;
+                padding: .35rem .45rem; }
+    .addlabel:hover { background: rgba(110,168,254,.08); border-color: #343a46; }
+    .addlabel .al-t { font-size: .84rem; display: flex; align-items: center; gap: .4rem; }
+    .addlabel .lh { color: var(--muted); font-size: .72rem; }
+    .addlabel .rep { color: var(--accent); font-size: .64rem; border: 1px solid #33405e;
+                     border-radius: 999px; padding: 0 .35rem; }
+    .addlabel.added { opacity: .45; }
+    .addlabel.added .al-t::after { content: " ✓ added"; color: var(--ok); font-size: .7rem; }
+
+    /* selected instance cards */
+    .instances { display: flex; flex-direction: column; gap: .5rem; }
+    .inst { background: var(--panel2); border: 1px solid var(--border); border-radius: 10px;
+            padding: .5rem .6rem; }
+    .inst-h { display: flex; justify-content: space-between; align-items: center; font-size: .85rem;
+              font-weight: 600; }
+    .inst-h .x { background: none; border: none; color: var(--muted); font-size: 1.1rem; line-height: 1;
+                 padding: 0 .2rem; cursor: pointer; }
+    .inst-h .x:hover { color: var(--bad); }
+    .inst .params { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .4rem; }
+    .pfield { display: flex; flex-direction: column; gap: .15rem; font-size: .7rem; color: var(--muted); }
+    .pfield select, .pfield input { background: var(--bg); color: var(--text); border: 1px solid #343a46;
+             border-radius: 6px; padding: .25rem .35rem; font-size: .78rem; min-width: 78px; }
+
+    /* submissions */
+    .sub { border: 1px solid var(--border); border-radius: 10px; padding: .6rem .75rem; margin-bottom: .6rem;
+           background: var(--panel2); }
+    .sub .fen { font-family: ui-monospace, monospace; font-size: .74rem; color: var(--muted);
+                word-break: break-all; }
+    .sub .meta { display: flex; justify-content: space-between; align-items: center; gap: .5rem; }
+    .sub .tags { margin: .35rem 0; display: flex; flex-wrap: wrap; gap: .3rem; }
+    .chip { background: var(--tag); color: #c5cae9; font-size: .72rem; padding: .2rem .5rem;
+            border-radius: 999px; display: inline-flex; gap: .35rem; align-items: center; }
+    .chip .qual { color: var(--accent); }
+    .muted { color: var(--muted); font-size: .82rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Position Builder</h1>
+    <p>Set up the board on the left. Click feature labels to add them (add the same one more than once for multiple files/pawns), set which file / color / square each refers to, then submit.</p>
+  </header>
+
+  <div class="layout">
+    <!-- LEFT: board + setup (locked) -->
+    <div class="col left">
+      <div class="card">
+        <h2>Board setup</h2>
+        <div id="board"></div>
+        <div class="row">
+          <button id="btnStart">Start</button>
+          <button id="btnEmpty">Empty</button>
+          <button id="btnFlip">Flip</button>
+        </div>
+        <div class="row">
+          <span class="muted">Side to move:</span>
+          <label class="opt"><input type="radio" name="side" value="w" checked /> White</label>
+          <label class="opt"><input type="radio" name="side" value="b" /> Black</label>
+        </div>
+        <div class="row">
+          <span class="muted">Castling:</span>
+          <label class="opt"><input type="checkbox" class="castle" value="K" /> K</label>
+          <label class="opt"><input type="checkbox" class="castle" value="Q" /> Q</label>
+          <label class="opt"><input type="checkbox" class="castle" value="k" /> k</label>
+          <label class="opt"><input type="checkbox" class="castle" value="q" /> q</label>
+        </div>
+        <div class="row" style="flex-wrap:nowrap;">
+          <span class="muted">EP:</span>
+          <input type="text" id="ep" placeholder="e.g. e6 (optional)" style="width:120px;" />
+        </div>
+        <div class="fenbox">
+          <input type="text" id="fen" spellcheck="false" />
+          <button id="btnLoad">Load</button>
+        </div>
+        <div class="hint">Edit the FEN and click Load to set the board from text.</div>
+      </div>
+
+      <div class="card">
+        <h2>Notes (optional)</h2>
+        <input type="text" id="note" placeholder="Anything worth remembering about this position" />
+        <div class="row">
+          <button id="btnSubmit" class="primary">Submit position</button>
+          <button id="btnClearLabels">Clear labels</button>
+        </div>
+        <div id="status" class="status"></div>
+      </div>
+    </div>
+
+    <!-- RIGHT: labels + submissions (scrollable) -->
+    <div class="col right">
+      <div class="card">
+        <h2>Selected labels (<span id="selCount">0</span>)</h2>
+        <div id="selectedChips" class="instances"></div>
+      </div>
+
+      <div class="card">
+        <h2>Feature labels — click to add</h2>
+        <div id="labelGroups"></div>
+      </div>
+
+      <div class="card">
+        <h2>Submissions (<span id="subCount">0</span>)</h2>
+        <div id="submissions"><span class="muted">Loading…</span></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://unpkg.com/@chrisoakman/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.js"></script>
+  <script>
+    const PIECE_THEME = 'https://chessboardjs.com/img/chesspieces/wikipedia/{piece}.png';
+    let board = null;
+    let instances = [];       // [{uid, id, params:{...}}]
+    let uidc = 1;
+    const labelIndex = {};     // id -> {label, hint, params}
+
+    function isRepeatable(l) { return (l.params || []).some(p => p.key === 'file' || p.key === 'square'); }
+
+    function currentFen() {
+      const placement = board.fen();
+      const side = document.querySelector('input[name=side]:checked').value;
+      const castle = Array.from(document.querySelectorAll('.castle:checked')).map(c => c.value).join('') || '-';
+      const ep = (document.getElementById('ep').value.trim() || '-');
+      return `${placement} ${side} ${castle} ${ep} 0 1`;
+    }
+    function refreshFenBox() { document.getElementById('fen').value = currentFen(); }
+    function onChange() { setTimeout(refreshFenBox, 20); }
+
+    function initBoard() {
+      board = Chessboard('board', {
+        draggable: true, dropOffBoard: 'trash', sparePieces: true,
+        position: 'start', pieceTheme: PIECE_THEME, onChange: onChange
+      });
+      refreshFenBox();
+    }
+
+    function paramFieldHtml(uid, p, val) {
+      val = val || '';
+      if (p.type === 'select') {
+        const opts = ['<option value="">—</option>']
+          .concat(p.options.map(o => `<option value="${o}" ${o === val ? 'selected' : ''}>${o}</option>`)).join('');
+        return `<label class="pfield">${p.label}
+          <select data-uid="${uid}" data-key="${p.key}">${opts}</select></label>`;
+      }
+      return `<label class="pfield">${p.label}
+        <input type="text" data-uid="${uid}" data-key="${p.key}" value="${val}" placeholder="${p.placeholder || ''}" /></label>`;
+    }
+
+    function renderSelected() {
+      document.getElementById('selCount').textContent = instances.length;
+      const box = document.getElementById('selectedChips');
+      if (!instances.length) {
+        box.innerHTML = '<span class="muted">None yet. Click labels below to add them (click again to add another).</span>';
+      } else {
+        box.innerHTML = '';
+        instances.forEach(inst => {
+          const l = labelIndex[inst.id];
+          const fields = (l.params || []).map(p => paramFieldHtml(inst.uid, p, inst.params[p.key])).join('');
+          const card = document.createElement('div');
+          card.className = 'inst';
+          card.innerHTML = `<div class="inst-h"><span>${l.label}</span>` +
+            `<button class="x" data-deluid="${inst.uid}" title="Remove">&times;</button></div>` +
+            (fields ? `<div class="params">${fields}</div>` : '');
+          box.appendChild(card);
+        });
+        box.querySelectorAll('[data-deluid]').forEach(b => b.addEventListener('click', () => {
+          instances = instances.filter(i => String(i.uid) !== b.dataset.deluid);
+          renderSelected();
+        }));
+        box.querySelectorAll('[data-uid]').forEach(el => el.addEventListener('change', () => {
+          const inst = instances.find(i => String(i.uid) === el.dataset.uid);
+          if (!inst) return;
+          const v = (el.value || '').trim();
+          if (v) inst.params[el.dataset.key] = v; else delete inst.params[el.dataset.key];
+        }));
+      }
+      // dim singletons already added
+      document.querySelectorAll('.addlabel').forEach(btn => {
+        const l = labelIndex[btn.dataset.id];
+        btn.classList.toggle('added', !isRepeatable(l) && instances.some(i => i.id === btn.dataset.id));
+      });
+    }
+
+    function addLabel(id) {
+      const l = labelIndex[id];
+      if (!isRepeatable(l) && instances.some(i => i.id === id)) return; // no duplicate singletons
+      instances.push({ uid: uidc++, id, params: {} });
+      renderSelected();
+    }
+
+    async function loadLabels() {
+      const res = await fetch('/labels');
+      const data = await res.json();
+      const host = document.getElementById('labelGroups');
+      host.innerHTML = '';
+      data.groups.forEach((grp, gi) => {
+        const det = document.createElement('details');
+        det.className = 'group';
+        if (gi < 3) det.open = true;
+        det.innerHTML = `<summary>${grp.group}<span class="group-count">${grp.labels.length}</span></summary>`;
+        const wrap = document.createElement('div');
+        wrap.className = 'palette';
+        grp.labels.forEach(l => {
+          labelIndex[l.id] = l;
+          const btn = document.createElement('button');
+          btn.className = 'addlabel';
+          btn.dataset.id = l.id;
+          const rep = isRepeatable(l) ? '<span class="rep">+ multiple</span>' : '';
+          btn.innerHTML = `<span class="al-t">${l.label}${rep}</span><span class="lh">${l.hint}</span>`;
+          btn.addEventListener('click', () => addLabel(l.id));
+          wrap.appendChild(btn);
+        });
+        det.appendChild(wrap);
+        host.appendChild(det);
+      });
+      renderSelected();
+    }
+
+    function setStatus(msg, ok) {
+      const el = document.getElementById('status');
+      el.textContent = msg;
+      el.className = 'status ' + (ok ? 'ok' : 'bad');
+    }
+
+    function labelChipHtml(item) {
+      const id = typeof item === 'string' ? item : item.id;
+      const params = (typeof item === 'object' && item.params) || {};
+      const summary = Object.values(params).join(' · ');
+      return `<span class="chip">${labelIndex[id]?.label || id}` +
+        (summary ? ` <span class="qual">${summary}</span>` : '') + `</span>`;
+    }
+
+    async function loadSubmissions() {
+      const res = await fetch('/submissions');
+      const data = await res.json();
+      const host = document.getElementById('submissions');
+      document.getElementById('subCount').textContent = data.submissions.length;
+      if (!data.submissions.length) { host.innerHTML = '<span class="muted">No submissions yet.</span>'; return; }
+      host.innerHTML = '';
+      data.submissions.forEach(s => {
+        const div = document.createElement('div');
+        div.className = 'sub';
+        const when = new Date(s.ts * 1000).toLocaleString();
+        const payload = JSON.stringify({ fen: s.fen, labels: s.labels }).replace(/'/g, '&#39;');
+        div.innerHTML = `
+          <div class="meta">
+            <span class="muted">${s.side_to_move} to move · ${when}</span>
+            <span>
+              <button data-load='${payload}'>Load</button>
+              <button class="danger" data-del="${s.id}">Delete</button>
+            </span>
+          </div>
+          <div class="tags">${(s.labels || []).map(labelChipHtml).join('')}</div>
+          ${s.note ? `<div class="muted">${s.note}</div>` : ''}
+          <div class="fen">${s.fen}</div>`;
+        host.appendChild(div);
+      });
+      host.querySelectorAll('[data-del]').forEach(b => b.addEventListener('click', () => deleteSubmission(b.dataset.del)));
+      host.querySelectorAll('[data-load]').forEach(b => b.addEventListener('click', () => {
+        const obj = JSON.parse(b.dataset.load);
+        loadFenString(obj.fen);
+        applyLabels(obj.labels || []);
+      }));
+    }
+
+    function loadFenString(fen) {
+      const parts = fen.trim().split(/\s+/);
+      board.position(parts[0], false);
+      if (parts[1]) { const r = document.querySelector(`input[name=side][value="${parts[1]}"]`); if (r) r.checked = true; }
+      const castle = parts[2] || '-';
+      document.querySelectorAll('.castle').forEach(c => c.checked = castle.includes(c.value));
+      document.getElementById('ep').value = (parts[3] && parts[3] !== '-') ? parts[3] : '';
+      refreshFenBox();
+    }
+
+    function applyLabels(arr) {
+      instances = arr.map(item => ({
+        uid: uidc++,
+        id: typeof item === 'string' ? item : item.id,
+        params: (typeof item === 'object' && item.params) ? { ...item.params } : {}
+      }));
+      renderSelected();
+    }
+
+    async function submitPosition() {
+      if (!instances.length) { setStatus('Add at least one label first.', false); return; }
+      const labels = instances.map(i => ({ id: i.id, params: { ...i.params } }));
+      const payload = { fen: currentFen(), labels, note: document.getElementById('note').value };
+      const res = await fetch('/submit', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload)
+      });
+      const data = await res.json();
+      if (data.ok) { setStatus('Saved. ' + data.entry.fen, true); loadSubmissions(); }
+      else { setStatus(data.error || 'Submit failed.', false); }
+    }
+
+    async function deleteSubmission(id) {
+      await fetch('/delete', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id }) });
+      loadSubmissions();
+    }
+
+    document.getElementById('btnStart').addEventListener('click', () => { board.start(false); refreshFenBox(); });
+    document.getElementById('btnEmpty').addEventListener('click', () => { board.clear(false); refreshFenBox(); });
+    document.getElementById('btnFlip').addEventListener('click', () => board.flip());
+    document.getElementById('btnLoad').addEventListener('click', () => loadFenString(document.getElementById('fen').value));
+    document.getElementById('btnSubmit').addEventListener('click', submitPosition);
+    document.getElementById('btnClearLabels').addEventListener('click', () => { instances = []; renderSelected(); });
+    document.querySelectorAll('input[name=side], .castle, #ep').forEach(el => el.addEventListener('change', refreshFenBox));
+
+    initBoard();
+    loadLabels().then(loadSubmissions);
+  </script>
+</body>
+</html>

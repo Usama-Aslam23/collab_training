@@ -1,0 +1,13 @@
+Caro-Kann Defence - Advance Variation
+
+White can play 6. Be3, to prevent c5, which would open black's play. 6. Nc3 was played in the seminal 1927 defeat that Aron Nimzowitsch (playing as White) suffered at the hands of José Capablanca in one of their games at the New York 1927 tournament, and which led to the Advance variation falling from favour for white for a long time.
+
+Theory table
+
+.
+
+1.e4 c6 2.d4 d5 3.e5 Bf5 4.Bd3 Bxd3 5.Qxd3 e6
+
+6
+Be3
+Nc3

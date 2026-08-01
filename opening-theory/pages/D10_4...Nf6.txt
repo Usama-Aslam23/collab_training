@@ -1,0 +1,15 @@
+4...Nf6
+
+The most common move for Black. White now has to reveal their opening plan.
+
+'' is the most common move, delaying Nf3 and developing the bishop.
+
+'' is the second-most common move. This allows a completely equal position and is often used if playing for a draw, especially the variation 5...Nc6 6. Bf4 Bf5 7. e3 e6 8. Bd3 Bxd3 9. Qxd3 Bd6 10. Bxd6 Qxd6
+
+'' is the Boor attack, a rare sideline where White tries to take over the center by preparing e4.
+
+After both 5. Bf4 and 5. Nf3 Black can try to continue copying their opponent or break the symmetry with the waiting move 6...a6 (played after 5...Nc6). This is a multi-purpose move: it prevents White's light-squared bishop from developing to b5, pinning the knight, and it is useful as a waiting move. If White plays both Nf3 and e3, Black can usefully develop the light-squared bishop to g4 where it pins White's knight to the queen.
+
+Theory table
+
+References

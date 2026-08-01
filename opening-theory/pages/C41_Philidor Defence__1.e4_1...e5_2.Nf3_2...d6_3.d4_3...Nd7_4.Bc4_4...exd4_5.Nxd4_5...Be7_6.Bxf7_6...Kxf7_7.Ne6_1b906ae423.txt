@@ -1,0 +1,28 @@
+7.Ne6!!
+
+This move appears to lose a knight, but it wins Black's queen.
+
+Theory table
+
+{
++
+!7
+!8
+!9
+!
+-
+Ne6
+Kxe6?
+Qd5+
+Kf6
+Qf5#
+1-0
+-
+Ne6
+Qe8
+Nxc7
+Qd8
+-
+Ne6
+Ngf6
+}

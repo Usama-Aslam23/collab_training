@@ -1,0 +1,8 @@
+Caro-Kann Defence:Burris Gambit accepted
+
+Black does not drop the piece.
+
+8 | 9 | 10
+Nxf6+ gxf6 | Bxf5 Qa5+ | Bd2 Qxf5 | =
+
+References

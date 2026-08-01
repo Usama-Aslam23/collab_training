@@ -1,0 +1,37 @@
+Sicilian Defense, Dragon Variation, Belezky Line
+
+The Belezky Line is a Yugoslav Attack sideline where black plays Nc6 instead of castling. White may continue with 8. Bc4, also trying to develop all their pieces before castling. This may be used as a weapon to make white question if black is going to castle at all.
+
+Theory Table
+
+{| class="wikitable"
++
+8
+9
+10
+-
+Belezky Line
+Bc4
+Bd7
+Qd2
+O-O
+O-O-O
+Nxd4
+∞
+-
+Yugoslav Attack
+O-O-O
+O-O
+Qd2
+Rc8
+O-O-O
+Rc8
+∞
+-
+Yugoslav Attack
+Be2
+Bd7
+O-O-O
+O-O
+∞
+}

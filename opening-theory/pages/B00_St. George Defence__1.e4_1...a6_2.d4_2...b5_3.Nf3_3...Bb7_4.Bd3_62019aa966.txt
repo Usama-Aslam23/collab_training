@@ -1,0 +1,19 @@
+St. George Defence
+
+At that point, Black will usually play e6 and Nf6 in any order.
+
+ adds up pressure and forces 5. Qe2 (5. e5 would free the bishop line of fire).
+
+ builds Black pawn center and takes control of key squares.
+
+Theory table
+
+.
+
+'1.e4 a6 2.d4 b5 3.Nf3 Bb7 4.Bd3'
+
+4
+... e6 | =
+... Nf6 | =
+
+References

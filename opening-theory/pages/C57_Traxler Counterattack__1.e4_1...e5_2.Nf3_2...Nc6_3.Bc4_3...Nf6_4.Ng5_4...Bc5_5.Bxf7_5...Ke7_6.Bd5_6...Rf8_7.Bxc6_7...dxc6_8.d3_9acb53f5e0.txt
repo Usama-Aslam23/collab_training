@@ -1,0 +1,15 @@
+Traxler Counterattack
+
+8. d3
+
+While this is currently a theory move, it appears to be a mistake. White has difficulty to maintain an edge in this line. So perhaps appropriate is 8. d3?!
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 Bc5 5. Bxf7+ Ke7 6. Bd5 Rf8 7. Bxc6 dxc6
+
+8 | 9 | 10
+1 | d3 Ng4 | Nh3 Nxf2 | Bg5+ Kd7 | Qe2 Qe8
+
+References

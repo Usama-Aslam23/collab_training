@@ -1,0 +1,5 @@
+a5?! Is a weak move for Black, and cuts off all Bishop's Opening theory permanently.
+
+FEN:rnbqkbnr/1ppp1ppp/8/p3p3/2B1P3/8/PPPP1PPP/RNBQK1NR w KQkq - 0 3
+
+Played 115,536 times

@@ -1,0 +1,45 @@
+__NOTOC__
+
+1...c5 · English variation
+
+1...c5 is a sideline pursued by Black when they assume White will be more booked up with the theory following 1...e5 or 1...d5.
+
+Having commited to b3 already, White's continuation is invariably 2. Bb2, but, since 1...c5 does not control e4 or c4, Black invites White to later play e4 themselves, transposing into a b3 Sicillian, or c4, transposing into a Symmetrical English, which Black hopes to be more comfortable playing.
+
+Most commonly, White declines this invitiation and keeps things in Nimzo-Larsen territory with 3. e3. Then, Black can choose to play e5 or d5 with the additional central control afforded by having already played c5.
+
+Theory table
+
+1.b3 c5
+{| border="0" cellspacing="0" cellpadding="4"
+-
+!
+! align="left" | 2
+! align="left" | 3
+! align="left" | 4
+! align="left" | 5
+! align="left" | 6
+! align="left" | 7
+! align="left" | 8
+! align="left" | 9
+-
+! align="right" | Nimzowitsch-Larsen Attack, English Variation
+Bb2Nc6 || e3Nf6 || Nf3g6 || Be2Bg7 || 0-0b6 || d3Bb7 || Nbd2e6 || a3Qe7
+=
+-
+! align="right"
+...... || ...e5 || || || || || |
+=
+-
+! align="right"
+...... || ...d5 || || || || || |
+=
+-
+! align="right" | b3 Sicilian
+...... || e4 ||  || || || || |
+=
+-
+! align="right" | Symmetrical English
+...... || c4 ||  || || || || |
+=
+}

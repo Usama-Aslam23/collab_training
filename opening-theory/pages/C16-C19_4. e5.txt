@@ -1,0 +1,7 @@
+4. e5
+
+This is the main line of the Winawer variation. White pushes their e-pawn forward, gaining space and defending it with the d4 pawn. The pawn structure now is the same as the Advance variation, with White gaining extra space on the kingside. Black's usual response is '', threatening White's pawn chain at its base. Note that since White's knight is already on c3, the standard Advance variation reply of c3 is unavailable. Thus, since c5 also cuts off the bishop's escape route, White usually chooses to boot the bishop with 5. a3, leading to an exchange of pieces with 5...Bxc3+ 6. bxc3.
+
+Theory table
+
+References

@@ -1,0 +1,14 @@
+2. c4
+
+This will transpose into the Slav Defence once black plays 2...d5.
+
+Theory table
+
+1. d4 c6 2.c4
+
+2 | 3 | 4 | 5 | 6 | 7
+Slav Defence | c4 d5 | Nf3 Nf6 | Nc3 dxc4 | a4 Bf5 | e3 e6 | Bxc4 Bb4 | =
+Indian Defence | ... Nf6 | Nc3 d5 | =
+Dutch Defence | ... f5 | Nc3 Nf6 | ∞
+
+References

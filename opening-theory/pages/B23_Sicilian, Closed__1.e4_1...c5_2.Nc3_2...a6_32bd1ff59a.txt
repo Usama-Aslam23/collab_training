@@ -1,0 +1,20 @@
+Sicilian, Closed
+
+2...a6
+
+Statistics
+
+Estimated next move popularity: Nf3 36%, g3 30%, f4 16%, Nge2 8%, a4 7%, d3 1%, g4 1%, Bc4 1%, other moves less than 0.4%.
+
+Theory table
+
+.
+
+- 1. e4 c5 2. Nc3 a6
+
+3
+Sicilian, Kan, 5.Nc3 | Nf3 e6 | to 2. Nf3 a6 3. Nc3
+g3 b5
+
+- Nunn's Chess Openings. 1999. John Nunn (Editor), Graham Burgess, John Emms, Joe Gallagher. .
+- Modern Chess Openings: MCO-14. 1999. Nick de Firmian, Walter Korn. .

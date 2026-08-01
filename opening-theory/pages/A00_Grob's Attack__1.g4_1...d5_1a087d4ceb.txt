@@ -1,0 +1,17 @@
+Grob's Attack
+
+1...d5
+
+Black responds by taking up central space as well as threatening capture on g4. This is a sound response to 1. g4, as opposed to the more instinctual 1...e5. Although White’s g4 pawn is at risk, they can also just sacrifice it, in return receiving an improvement in their position through development, though Black will still be in a much better position. As a result, 2. Bg2 is commonly played, to which Black most commonly responds 2...c6, protecting the d5-pawn although it it is already protected by Black's queen, or 2...Bxg4, gaining the pawn at the cost of a slight loss of time as well as developing the queenside bishop.
+
+Statistics
+
+No stats as 1. g4 occurs rarely among serious chess players.
+
+Theory table
+
+1.g4
+
+2 | 3 | 4 | 5
+Bg2 c6 | h3 e5 | d4 e4 | c4 Bd6 | =/+
+h3

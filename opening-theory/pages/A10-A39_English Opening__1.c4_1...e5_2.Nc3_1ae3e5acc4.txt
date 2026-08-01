@@ -1,0 +1,22 @@
+English Opening
+
+2.Nc3
+
+An instant way of reinforcing the attack on d5, Nc3 is the standard second move of the independent lines of the English opening. This move is also useful because it allows 3.Nf3, although some players prefer to play the Bremen System with 3.g3 preparing for 4.Bg2, and thus increasing control over d5 and keeping two good options for the development of the king's knight (a standard Nf3 or Ne2, which keeps the long diagonal open and offers some protection against the pinning and possible exchange of the other knight).
+
+The flexibility of the English opening also applies for the black side which must choose how to develop after this move. While 2...Nf6 is flexible and provides some control over d5, 2...Nc6 is also possible, leading to sharp variations where white will have the initiative on the q-side with moves such as e3, Nge2, d4, Rb1 and b4, while black will have some counterplay on the opposite wing by advancing his k-side pawns, threatening to put the white king in some serious jeopardy.
+
+Another black option is 2... Bb4, which allows Nd5 chasing the bishop, but the resulting position is unclear, so most players choose to play a more passive move such as 3. e3 or 3. Nf3, which allows black to take and try to place pawns on dark squares to create an imbalanced and double-edged position.
+
+Theory Table
+
+.
+
+1.c4 e5 2.Nc3
+
+2 | 3
+English | ... Nf6 | Nf3 | +/=
+English | ... Nc6 | g3 | +/=
+Kramnik-Shirov Attack | ... Bb4 | Nd5 a5 | ∞
+
+References

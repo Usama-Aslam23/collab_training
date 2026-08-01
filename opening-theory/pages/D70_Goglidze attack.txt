@@ -1,0 +1,9 @@
+3...d5 · Goglidze attack
+
+Black continues playing in a Grünfeld style. The immediate 4. e4? prepared by f3 would simply blunder the pawn, so White should either remove one of Black's attackers or prepare it with another piece.
+
+White's main move is '', exchanging in the centre. This is different from the usual Grünfeld since after 4...Nxd5 5. e4 Black's knight doesn't have the option of taking on c3, so it must move to b6 or f6 (b6 being the better option). Play usually continues with Black castling short and White developing the queenside pieces and castling long.
+
+Alternatively, White can play '' transposing into the Lutikov variation of the Grünfeld.
+
+Theory table

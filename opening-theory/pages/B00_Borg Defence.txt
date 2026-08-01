@@ -1,0 +1,14 @@
+Borg Defence
+
+1...g5?
+
+The Borg (Grob spelt backwards) or Basmaniac Defence. A rare defence that Michael Basman employed in the 1980 British Championship. Although this move is generally considered inferior and weakens the kingside severely, according to Modern Chess Openings, Black is only somewhat worse.
+
+Theory table
+
+1. e4 g5?!
+
+2 | 3 | 4
+d4 h6 | Bd3 d6 | Ne2 c5 | +/=
+
+References

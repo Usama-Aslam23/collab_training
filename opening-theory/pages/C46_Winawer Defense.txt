@@ -1,0 +1,14 @@
+Winawer Defense
+
+3...f5
+
+The Winawer Defense, also known as the Gothic Defense, is a surprising response by Black instead of transposing into a Four Knight's Game.
+Black gambits the pawn on f5; if white accepts, the gambit creates an equalizing position for black and black often plays 4...Nf6.
+
+Theory table
+
+1. e4 e5 2. Nf3 Nc6 3. Nc3 f5
+
+Winawer Defense | 4 Bb5 fxe4 | 5 Nxe4 Nf6 | +/=
+
+References

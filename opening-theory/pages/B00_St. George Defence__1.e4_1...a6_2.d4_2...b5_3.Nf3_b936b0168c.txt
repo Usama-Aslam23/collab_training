@@ -1,0 +1,15 @@
+St. George Defence
+
+Development keeps going. Black should now play , putting pressure on the e pawn (remember that White cannot play Nc3 to protect the pawn !).  can also be played (and will anyway be played at some point in the opening), but why giving White more liberty when it's possible to force the following moves ?
+
+Theory table
+
+.
+
+'1.e4 a6 2.d4 b5 3.Nf3'
+
+3
+... Bb7 | =
+... e6 | =
+
+References

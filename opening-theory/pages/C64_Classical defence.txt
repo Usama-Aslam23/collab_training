@@ -1,0 +1,21 @@
+3...Bc5 · Classical defence
+
+3...Bc5 is the Classical defence, one of the oldest continuations. Sensing there is no immediate danger to e5, Black brings out their bishop to its most active square. However, this does not address the long-term threat to e5, and while Black's bishop is on c5 it may find itself kicked by White's c3, d4 manoeuvre. Therefore, even though 3...Bc5 appears to be a sensible developing move, it is only a minor sideline today and more common in amateur games.
+
+4. c3, the Central variation, is the sharpest response. White intends to expand in the centre straight away with c3 and d4. Black usually replies 4...Nf6, though they also have the option of the gambit 4...f5.
+
+Alternatively, White may wish to castle first. After 4. O-O they are ready to defend their e4 pawn with their rook. However, White has castled straight into the pin from Black's bishop, and White may need to leave their rook guarding f2.
+
+4. Nxe5!? is a trap line where White goes for a centre fork trick, though in this position it is possible for Black to navigate it safely.
+
+Theory table
+
+.
+- 1. e4 e5 2. Nf3 Nc6 3. Bb5 Bc5
+
+4 | 5 | 6 | 7
+O-O Nd4 | Nxd4 Bxd4 | c3 Bb6 | d4 c6 | +=
+c3 f5 | d4 fxe4 | +=
+Nc3 Nd4 | =
+
+References

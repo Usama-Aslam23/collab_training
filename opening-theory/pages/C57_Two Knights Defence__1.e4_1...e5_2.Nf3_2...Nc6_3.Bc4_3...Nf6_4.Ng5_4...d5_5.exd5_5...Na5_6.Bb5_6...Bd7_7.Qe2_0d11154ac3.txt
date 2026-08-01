@@ -1,0 +1,14 @@
+Two Knights Defence
+
+Defends the bishop and develops the queen.
+
+Theory table
+
+.
+- 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Na5 6.Bb5+ Bd7
+
+7 | 8 | 9 | 10
+1 | Qe2 Bd6 | Nc3 O-O | Bxd7 Qxd7 | O-O - | +/=
+1 | ... Be7 | Nc3 O-O | ~
+
+References

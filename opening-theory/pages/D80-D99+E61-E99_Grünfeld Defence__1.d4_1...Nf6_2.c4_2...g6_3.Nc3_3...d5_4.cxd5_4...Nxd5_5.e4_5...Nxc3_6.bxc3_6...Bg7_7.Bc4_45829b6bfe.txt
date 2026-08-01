@@ -1,0 +1,29 @@
+7. Bc4
+
+This move places the bishop on a good, active post. However, the drawback is that Nf3 will become unplayable, since Bg4! will put unbearable pressure on d4. It's either Be2/Nf3, Bc4/Ne2 or Bc4/Nf3/h3. In this setup, the bishop will be more active, while in the other setup, the knight will be so. That other setup has increasingly popular since the 1980's.
+
+Theory table
+
+{
++
+!7
+!8
+!9
+!
+-
+Bc4
+c5
+Ne2
+O-O
+O-O
+Nc6
+=
+-
+Bc4
+O-O
+Ne2
+c5
+O-O
+Nc6
+=
+}

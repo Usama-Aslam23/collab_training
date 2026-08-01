@@ -1,0 +1,16 @@
+6...Kf8
+
+This move declines the sacrifice, but actually makes white's winning combination easier. The simple Ne6+ forks the king and queen.
+
+Theory table
+
+{
+!7
+!8
+!
+-
+Ne6+
+Kxf7
+Nxd8+
++-
+}

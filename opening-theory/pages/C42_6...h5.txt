@@ -1,0 +1,20 @@
+6...h5
+
+Black defends g4 with the h-pawn. The idea is not so much to support a piece there but to open the h-file.
+
+7. O-O?? may be tempting, if White thinks that their king will be safer away from the centre. However, it only serves to send the king into the danger. 7...Ng4 8. Bxg4 and rather than retake with the bishop, Black plays 8...hxg4 to open the h-file and bring their rook into the attack (though 8...Bxg4?! can also be tricky).
+
+If 8. h3?! Qd6! threatens ...Qh2#. If White tries to defend checkmate by trading off the knight, 9. Bxg4? hxg4 opens up the h-file 10. e5 Qg6  Black has crushing pressure on White's kingside.
+
+7. c3 is the critical move. This supports White playing ...d4, cutting Black's bishop off from attacking f2, thus ending the threat of ...Ng4.
+
+If 7...Ng4? (threatening ...Nxf2) 8. d4 and:
+
+- 8...Bb6 and White is in time to play 9. h3. Black's knight has to retreat, else 9...Qh3, to pin the h pawn, fails to 10. g3! Qf6 and then White can pick up the free knight.
+- 8...Qh4, ignoring the attack on the bishop, plans for 9. dxc5? Qxf2+ 10. Kd2 Bf5! 11. exf5?? O-O-O+, winning the queen. Instead, White must start with 9. g3 Qf6 (threatens ...Qxf2+ again) 10. f3.
+
+Alternatively, 7...Bb6?! prevents d4 from coming with tempo, so if White plays it anyway they blunder a pawn. 8. d4? Nxe4 9. O-O and White is still ahead, but their edge has been cut considerably. Instead, White needs to prepare d4 by first defending the e pawn, 8. Nd2, or in the order 8. a4 (threatening a5 and trapping the bishop) a5 9. Bg5 (pinning the knight) Qd6 10. Nd2.
+
+7. h3, to prevent the knight from coming to g4, is playable but sharp. 7...Qd4 (threatens Qxf2#) 8. O-O (8. Rf1 also playable, perhaps safer) Ng4 9. hxg4 hxg4 and 10. Bxg4?? is a mistake. 10...Qe5 and there are too many threats on the castled king, e.g. 11. Bh3?? Bxh3 12. gxh3 Rxh3 13. Re1 Qh2+ 14. Kf1 Qxf2#. White can stabilise after 10. g3 instead.
+
+Theory table

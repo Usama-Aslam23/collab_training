@@ -1,0 +1,17 @@
+Alekhine Defence:Krejcik Variation
+
+White forks the Black king and knight, regaining their lost material.
+
+Black can now block and damage their pawn structure even more with 5...e6 or move the king back with 5...Ke8.
+
+Theory table
+
+.
+
+'1.e4 Nf6 2.Bc4 Nxe4 3.Bxf7+ Kxf7 4.Qh5+ g6 5.Qd5+'
+
+5...
+... e6 | =
+... Ke8 | +/=
+
+References

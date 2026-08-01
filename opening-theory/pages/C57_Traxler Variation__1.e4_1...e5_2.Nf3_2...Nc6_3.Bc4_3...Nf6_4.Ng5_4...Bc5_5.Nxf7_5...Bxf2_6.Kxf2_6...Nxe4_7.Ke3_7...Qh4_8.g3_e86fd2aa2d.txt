@@ -1,0 +1,3 @@
+8. g3
+
+The Black queen and knight are double attacked. However, Black has Nxg3, opening a discovery attack on the c4 bishop.

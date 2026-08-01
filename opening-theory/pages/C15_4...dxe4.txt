@@ -1,0 +1,7 @@
+4...dxe4
+
+White's pawn is practically gambited, since the immediate recapture 5. Nxe4?! loses another pawn to 5...Qxd4, giving up the advantage to Black.
+
+With no way to recapture the pawn yet, White must play actively: '' is the best way to do so. White prepares to castle queenside quickly while pressuring Black's kingside.
+
+Theory table

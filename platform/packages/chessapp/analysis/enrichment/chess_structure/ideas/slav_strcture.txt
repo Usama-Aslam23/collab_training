@@ -1,0 +1,42 @@
+Structure:
+Black has b7-c6 and e6-f7, white doesnt have a c pawn
+
+The control of the centre opens up multiple
+opportunities for White everywhere on the
+board. Similarly ro the previous chapter, White
+has the plans:
+1. Creating a kingside attack, this time with h2-
+h4-h5-h6 (or hxg6 if applicable) and possibly
+e3-e4-e5 .
+2. Placing knights on the strong outposts e5 and
+c5, controlling the centre.
+3. Playing e4-e5 to fix the centre and control
+the d6-square (similar to c4-c5 in the previous
+chapter) .
+Unlike the previous chapter, White also has the
+possibility of:
+4. Carrying out a minority attack with a2-a4 and
+b2-b4-b 5 , in order to create a weakness on the
+queenside.
+5. Simply gaining space with b2-b4, as well
+as preventing the . . . c6-c5 break. This is far
+more likely than playing f2-f4 in the CaroKann
+structure, simply because f2-f4 weakens
+White's king somewhat.
+
+Black's plans
+The main objective is to dispute White's centre
+and transform the structure. This can be achieved
+by:
+1 . Breaking in the centre with . . . c6-c5, probably
+obtaining a symmetrical position after dxc5, or
+an isolani after . . . c5xd4.
+2. Breaking in the centre with . . . e6-e5 will
+probably produce a 4-2 versus 3-3 pawn
+structure with roughly level chances.
+3 . Exerting pressure on the d4-pawn once e3-e4
+has been played.
+4. Disrupting White's centre with . . . f7-f5 . This
+is analogous to the plan . . . b7-b5 in the CaroKann
+structure.
+

@@ -1,0 +1,1 @@
+11...Qxd7 is necessary to avoid losing another pawn to 12.Qb5+. It appears to lose a rook instead by unprotecting e5, but accepting the gift turns out to be fraught with danger.

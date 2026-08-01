@@ -1,0 +1,14 @@
+Center Attack
+
+6. cxd4
+
+White plays the natural recapture. Now the bishop will have to move to b4 or b6; in most cases, Black plays 6...Bb4+.
+
+Theory table
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d4 exd4 6. cxd4
+
+6 | 7 | 8 | 9
+... Bb4+ | Bd2 Bxd2 | Nxd2 d5 | exd5 Nxd5 | =
+... Bb4+ | Bd2 Nxe4 | Bxb4 Nxb4 | Bxf7+ Kxf7 | =
+... Bb4+ | Nc3 Nxe4 | O-O Bxc3 | d5 Bf6 | =/+

@@ -1,0 +1,16 @@
+Bishop's Opening: Ponziani-Urusov Gambit
+
+3... exd4!
+
+Black's natural and best response is to accept the gambit with 3...exd4.
+
+With accurate play, Black will reach an equal or even slightly better position.
+
+Theory table
+
+.
+
+1. e4 e5 2. Bc4 Nf6 3.d4!? exd4!
+
+3
+Main Line | ... Nf3 | =

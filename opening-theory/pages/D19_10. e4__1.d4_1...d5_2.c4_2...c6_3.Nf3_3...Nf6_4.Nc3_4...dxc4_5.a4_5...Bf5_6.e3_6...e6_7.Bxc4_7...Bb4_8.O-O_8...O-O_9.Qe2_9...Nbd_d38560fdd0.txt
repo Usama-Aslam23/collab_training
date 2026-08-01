@@ -1,0 +1,9 @@
+10. e4
+
+White has been building up to this move for a while. This central expansion hits Black's light-squared bishop with tempo. Black has two squares to retreat the bishop to.
+
+'' lets the bishop keep an eye on the e4-pawn, which must now either be pushed to e5 or protected by White's bishop.
+
+'' immediately pins White's knight on f3, making the e5 pawn-break possible and also allowing various tactics revolving around the d4-pawn unless defended again.
+
+Theory table

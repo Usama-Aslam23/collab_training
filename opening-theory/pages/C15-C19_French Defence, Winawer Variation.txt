@@ -1,0 +1,14 @@
+French Defence, Winawer Variation, Alekhine Gambit
+
+White's previous move, 4. Nge2!?, leaves the e4-pawn unprotected.
+Most often Black follows the principle 'In order to refute a gambit, one must accept it', and plays dxe4.
+
+Theory table
+
+.
+
+1. e4 e6 2. d4 d5 3. Nc3 Bb4 4. Nge2
+4 | 5
+Main line | (Nge2) dxe4 | a3 Bxc3+ | =
+
+References

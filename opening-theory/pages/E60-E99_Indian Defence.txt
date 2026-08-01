@@ -1,0 +1,20 @@
+Indian Defence
+
+3. Nf3
+
+White develops a piece and continues their fight for the central dark squares.
+This Knight's development, while solid, prevents White's option of playing f3 or f4 and thus gives up options of the aggressive Four Pawns Attack by requiring f4 and the Samisch, which requires f3.
+
+Theory table
+
+.
+
+1. d4 Nf6 2. c4 g6 3. Nf3
+
+3 | 4 | 5 | 6
+King's Indian Defence | Nf3 Bg7 | Nc3 d6 | e4 O-O | Be2 e5 | =
+King's Indian Defence | ... d6 | Nc3 Bg7 | See line above
+Grunfeld Defence | ... d5 | Nc3 Bg7 | cxd5 Nxd5 | e4 Nxc3 | =
+King's Indian with c5 | ... c5 | d5 Bg7 | Nc3 O-O | e4 d6 | ∞
+
+References

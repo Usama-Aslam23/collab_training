@@ -1,0 +1,10 @@
+5. Bxb5
+
+Free pawns should be captured. Both players have gambited a pawn now and probably works out better for White, although the position is very unclear. One other famous game that reaches this position was between Garry Kasparov and Nigel Short (1993).
+
+Theory table
+
+1. e4 e5 2.f4 exf4 3.Bc4 Qh4+ 4. Kf1 b5 5. Bxb5
+
+5
+... Nf6
